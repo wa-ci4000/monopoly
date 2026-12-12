@@ -48,8 +48,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           cache-read-only: false
-      - name: Android SDK einrichten
-        uses: android-actions/setup-android@v3
+      - name: Android SDK prüfen (ist auf dem Runner vorinstalliert)
+        run: |
+          echo "ANDROID_HOME=${ANDROID_HOME:-nicht gesetzt}"
+          ls "${ANDROID_HOME:-/usr/local/lib/android/sdk}/platforms" || true
       - run: npm ci
       - name: Web-App bauen und in das Android-Projekt kopieren
         run: |
