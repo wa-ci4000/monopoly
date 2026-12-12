@@ -83,6 +83,69 @@ def paragraphs(shape):
                         'math': any(k=='math' for k,_ in para_parts(p))})
     return out
 
+
+# ---- Umformulierung: Begründungen/Klammern als eindeutige Zahleneingabe ----
+# Original-Aufgaben verlangen eine Begründung, die man nur selbst bewerten kann.
+# Hier wird jede Aufgabe so gestellt, dass genau eine Zahl die Antwort ist.
+# Die Formeln bleiben (soweit möglich) aus dem Original.
+def _ausklammern(formula_latex, rhs, answer):
+    return {
+        'prompt': 'Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.',
+        'lines': ['\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}',
+                  '\\text{Gib die ausgeklammerte Zahl (positiv) an.}', formula_latex],
+        'answer': answer,
+        'solution': [f'{formula_latex}={rhs}', f'\\text{{Antwort: {answer}}}'],
+    }
+
+def _kaestchen(formula_latex, answer, solution_latex):
+    return {
+        'prompt': 'Welche Zahl steht im Kästchen, damit die Gleichung stimmt?',
+        'lines': ['\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}', formula_latex],
+        'answer': answer,
+        'solution': solution_latex + [f'\\text{{Antwort: {answer}}}'],
+    }
+
+REWRITE = {
+  97: _ausklammern('15x-25', '5\\left(3x-5\\right)', '5'),
+  98: _ausklammern('21x-14', '7\\left(3x-2\\right)', '7'),
+  99: _ausklammern('33+22x', '11\\left(3+2x\\right)', '11'),
+  100: _ausklammern('-17c+51', '17\\left(-c+3\\right)', '17'),
+  101: _ausklammern('-18b-27', '9\\left(-2b-3\\right)', '9'),
+  102: _ausklammern('81a+153', '9\\left(9a+17\\right)', '9'),
+  111: _kaestchen('3\\left(x+\\square\\right)+10=3x-5', '-5', ['3\\left(x-5\\right)+10=3x-15+10=3x-5']),
+  112: _kaestchen('x-\\left(3+\\square\\right)+2x=3x-5', '2', ['x-\\left(3+2\\right)+2x=3x-5']),
+  113: _kaestchen('\\frac{1}{2}\\cdot \\left(10x-4\\right)-\\left(2x+\\square\\right)=3x-5', '3',
+                  ['\\frac{1}{2}\\cdot \\left(10x-4\\right)-\\left(2x+3\\right)=5x-2-2x-3=3x-5']),
+  114: _kaestchen('2\\cdot \\left(6x+\\square\\right)-3\\cdot \\left(3x+5\\right)=3x-5', '5',
+                  ['2\\cdot \\left(6x+5\\right)-3\\cdot \\left(3x+5\\right)=12x+10-9x-15=3x-5']),
+  116: {
+    'prompt': 'Berechne das Produkt aus t und q.',
+    'lines': ['\\text{Die Gleichung gilt für alle x. Berechne das Produkt aus t und q.}',
+              't\\cdot \\left(2x+q\\right)=-6x+12'],
+    'answer': '12',
+    'solution': ['2t=-6 \\Rightarrow t=-3', '\\text{Konstantes Glied: } tq=12 \\Rightarrow q=-4', '\\text{Also } t\\cdot q=12'],
+  },
+  125: _kaestchen('a+\\left(a+1\\right)+\\left(a-1\\right)=\\square\\cdot a', '3',
+                  ['a+\\left(a+1\\right)+\\left(a-1\\right)=a+a+1+a-1=3a']),
+  126: _kaestchen('a+\\left(a+1\\right)+\\left(a+2\\right)+\\left(a+3\\right)=4a+\\square', '6',
+                  ['a+\\left(a+1\\right)+\\left(a+2\\right)+\\left(a+3\\right)=4a+6']),
+  127: _kaestchen('a+\\left(a+1\\right)=2a+\\square', '1', ['a+\\left(a+1\\right)=2a+1']),
+  128: {
+    'prompt': 'Das Wievielfache der Zahl ist das Ergebnis?',
+    'lines': ['\\text{Das Dreifache einer natürlichen Zahl wird mit 2/15 multipliziert, das Ergebnis wird verfünffacht.}',
+              '\\text{Das Wievielfache der Zahl ist das Ergebnis?}'],
+    'answer': '2',
+    'solution': ['\\left(\\left(a\\cdot 3\\right)\\cdot \\frac{2}{15}\\right)\\cdot 5=a\\cdot 2', '\\text{Antwort: 2 (das Doppelte der Zahl)}'],
+  },
+  129: {
+    'prompt': 'Das Wievielfache der Ausgangszahl ist das Ergebnis?',
+    'lines': ['\\text{Eine Zahl wird verdreifacht, 1 subtrahiert, durch 3 geteilt und anschließend 1/3 addiert.}',
+              '\\text{Das Wievielfache der Ausgangszahl ist das Ergebnis?}'],
+    'answer': '1',
+    'solution': ['\\frac{3a-1}{3}+\\frac{1}{3}=\\frac{3a}{3}=a', '\\text{Antwort: 1 (das Ergebnis ist immer die Ausgangszahl)}'],
+  },
+}
+
 # ---------- slides ----------
 def load(n): return etree.parse(f'{BASE}/ppt/slides/slide{n}.xml').getroot()
 def rels(n):
@@ -236,6 +299,17 @@ for slide_no, ring_idx in sorted(TOWN_SLIDES.items(), key=lambda kv: kv[1]):
                 raise SystemExit(f'Keine Lösung für Folie {qn}')
         if kind == 'proof' and not sol_paras:
             raise SystemExit(f'Beweis ohne Lösung auf Folie {qn}')
+        umformuliert = None
+        if qn in REWRITE:
+            rw = REWRITE[qn]
+            umformuliert = instr
+            kind = 'calc'
+            instr = rw['prompt']
+            prompt_lines = rw['lines']
+            formula_ml = []
+            answer = rw['answer']
+            sol_latex = rw['solution']
+            hint = []
         # Bild (Figur) für Aufgaben mit Abbildung
         fig = f'fig_{qn}.png' if qn in (68,69,70,71,72,73) else None
         if qn in (68,69,70,71,72,73): pass
@@ -245,6 +319,7 @@ for slide_no, ring_idx in sorted(TOWN_SLIDES.items(), key=lambda kv: kv[1]):
             'answer': answer, 'solution': sol_latex, 'hint': hint or None,
             'figure': fig, 'corrected': note if (qn in CORRECTIONS or qn in COMPUTED) else None,
             'originalSolution': orig,
+            'umformuliert': umformuliert,
         })
 
 # ---------- events ----------

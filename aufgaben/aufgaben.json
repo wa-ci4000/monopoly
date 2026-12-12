@@ -1590,24 +1590,23 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Ausklammern",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 15x-25",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
-    "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
     "15x-25"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "5",
    "loesungTex": [
-    "5 oder-5\\div",
-    "5\\cdot \\left(3x-5\\right)",
-    "\\text{oder}",
-    "\\left(-5\\right)\\cdot (-3x+5)"
+    "15x-25=5\\left(3x-5\\right)",
+    "\\text{Antwort: 5}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P98",
@@ -1615,24 +1614,23 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Ausklammern",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 21x-14",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
-    "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
     "21x-14"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "7",
    "loesungTex": [
-    "7 oder -7\\div",
-    "7\\cdot \\left(3x-2\\right)",
-    "\\text{Oder}",
-    "\\left(-7\\right)\\cdot (-3x+2)"
+    "21x-14=7\\left(3x-2\\right)",
+    "\\text{Antwort: 7}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P99",
@@ -1640,24 +1638,23 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Ausklammern",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 33+22x",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
-    "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
     "33+22x"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "11",
    "loesungTex": [
-    "11 oder -11\\div",
-    "11\\cdot (3+2x)",
-    "\\text{oder}",
-    "\\left(-11\\right)\\cdot (-3-2x)"
+    "33+22x=11\\left(3+2x\\right)",
+    "\\text{Antwort: 11}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P100",
@@ -1665,24 +1662,23 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Ausklammern",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. -17c+51",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
-    "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
     "-17c+51"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "17",
    "loesungTex": [
-    "17 oder -17\\div",
-    "17\\cdot (-c+3)",
-    "\\text{oder}",
-    "\\left(-17\\right)\\cdot (c-3)"
+    "-17c+51=17\\left(-c+3\\right)",
+    "\\text{Antwort: 17}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P101",
@@ -1690,24 +1686,23 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Ausklammern",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. -18b-27",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
-    "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
     "-18b-27"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "9",
    "loesungTex": [
-    "9 oder -9\\div",
-    "9\\cdot \\left(-2b-3\\right)",
-    "\\text{oder }",
-    "\\left(-9\\right)\\cdot \\left(2b+3\\right)"
+    "-18b-27=9\\left(-2b-3\\right)",
+    "\\text{Antwort: 9}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P102",
@@ -1715,23 +1710,23 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Ausklammern",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 81a+153",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
-    "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
     "81a+153"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "9",
    "loesungTex": [
-    "9 oder -9\\div",
-    "9\\cdot \\left(9a+17\\right)",
-    "\\text{oder }\\left(-9\\right)\\cdot (-9a-17)"
+    "81a+153=9\\left(9a+17\\right)",
+    "\\text{Antwort: 9}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P104",
@@ -1887,21 +1882,22 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Klammern setzen und Terme aufstellen",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. 3x-5+10",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
-    "\\text{Setze Klammern so, dass der Term zu }3x-5\\text{ vereinfacht werden kann.}",
-    "3x-5+10"
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "3\\left(x+\\square\\right)+10=3x-5"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "-5",
    "loesungTex": [
-    "3\\left(x-5\\right)+10=3x-15+10=3x-5"
+    "3\\left(x-5\\right)+10=3x-15+10=3x-5",
+    "\\text{Antwort: -5}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P112",
@@ -1909,21 +1905,22 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Klammern setzen und Terme aufstellen",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. x-3+2+2x",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
-    "\\text{Setze Klammern so, dass der Term zu }3x-5\\text{ vereinfacht werden kann.}",
-    "x-3+2+2x"
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "x-\\left(3+\\square\\right)+2x=3x-5"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "2",
    "loesungTex": [
-    "x-\\left(3+2\\right)+2x=3x-5"
+    "x-\\left(3+2\\right)+2x=3x-5",
+    "\\text{Antwort: 2}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P113",
@@ -1931,21 +1928,22 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Klammern setzen und Terme aufstellen",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. ((1)/(2))*10x-4-2x+3",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
-    "\\text{Setze Klammern so, dass der Term zu }3x-5\\text{ vereinfacht werden kann.}",
-    "\\frac{1}{2}\\cdot 10x-4-2x+3"
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "\\frac{1}{2}\\cdot \\left(10x-4\\right)-\\left(2x+\\square\\right)=3x-5"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "3",
    "loesungTex": [
-    "\\frac{1}{2}\\cdot \\left(10x-4\\right)-\\left(2x+3\\right)"
+    "\\frac{1}{2}\\cdot \\left(10x-4\\right)-\\left(2x+3\\right)=5x-2-2x-3=3x-5",
+    "\\text{Antwort: 3}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P114",
@@ -1953,21 +1951,22 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Klammern setzen und Terme aufstellen",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. 2*6x+5-3*3x+5",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
-    "\\text{Setze Klammern so, dass der Term zu }3x-5\\text{ vereinfacht werden kann.}",
-    "2\\cdot 6x+5-3\\cdot 3x+5"
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "2\\cdot \\left(6x+\\square\\right)-3\\cdot \\left(3x+5\\right)=3x-5"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "5",
    "loesungTex": [
-    "2\\cdot (6x+5)-3\\cdot (3x+5)"
+    "2\\cdot \\left(6x+5\\right)-3\\cdot \\left(3x+5\\right)=12x+10-9x-15=3x-5",
+    "\\text{Antwort: 5}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P115",
@@ -1996,22 +1995,23 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Terme – Koeffizienten vergleichen",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Welche Zahlen kann man für t und q einsetzen? t*(2x+ q) = -6x+12",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne das Produkt aus t und q.",
    "aufgabeTex": [
-    "\\text{Welche Zahlen kann man für }\\text{t}\\text{ und }\\text{q}\\text{ einsetzen?}",
-    "\\text{t}\\cdot (2x+ \\text{q})= -6x+12"
+    "\\text{Die Gleichung gilt für alle x. Berechne das Produkt aus t und q.}",
+    "t\\cdot \\left(2x+q\\right)=-6x+12"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "12",
    "loesungTex": [
-    "\\text{q }=-4",
-    "\\text{t }=-3"
+    "2t=-6 \\Rightarrow t=-3",
+    "\\text{Konstantes Glied: } tq=12 \\Rightarrow q=-4",
+    "\\text{Also } t\\cdot q=12"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P118",
@@ -2169,20 +2169,22 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Begründen und Beweisen mit Variablen",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Begründe: Die Summe aus einer beliebigen Zahl, dem Nachfolger dieser Zahl und dem Vorgänger der Zahl ist durch 3 teilbar.",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
-    "\\text{Begründe: Die Summe aus einer beliebigen Zahl, dem Nachfolger dieser Zahl und dem Vorgänger der Zahl ist durch 3 teilbar.}"
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "a+\\left(a+1\\right)+\\left(a-1\\right)=\\square\\cdot a"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "3",
    "loesungTex": [
-    "a+\\left(a+1\\right)+\\left(a-1\\right)=a+a+a=3\\cdot a\\text{ ist durch 3 teilbar für jede Zahl }a\\text{.}"
+    "a+\\left(a+1\\right)+\\left(a-1\\right)=a+a+1+a-1=3a",
+    "\\text{Antwort: 3}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P126",
@@ -2190,21 +2192,22 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Begründen und Beweisen mit Variablen",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Begründe: Die Summe von vier aufeinanderfolgenden Zahlen ist nicht durch 4 teilbar.",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
-    "\\text{Begründe: Die Summe von vier aufeinanderfolgenden Zahlen ist nicht durch 4 teilbar.}"
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "a+\\left(a+1\\right)+\\left(a+2\\right)+\\left(a+3\\right)=4a+\\square"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "6",
    "loesungTex": [
-    "a+\\left(a+1\\right)+\\left(a+2\\right)+\\left(a+3\\right)=a+a+a+a+6=4a+6",
-    "\\text{Der Wert des Terms ist nicht durch 4 teilbar, da sonst jeder Summand durch 4 teilbar sein müsste. 6 ist aber nicht durch 4 teilbar.}"
+    "a+\\left(a+1\\right)+\\left(a+2\\right)+\\left(a+3\\right)=4a+6",
+    "\\text{Antwort: 6}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P127",
@@ -2212,21 +2215,22 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Begründen und Beweisen mit Variablen",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Begründe: Die Summe aus einer Zahl und ihrem Nachfolger ist ungerade.",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
-    "\\text{Begründe: Die Summe aus einer Zahl und ihrem Nachfolger ist ungerade.}"
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "a+\\left(a+1\\right)=2a+\\square"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "1",
    "loesungTex": [
     "a+\\left(a+1\\right)=2a+1",
-    "2a\\text{ ist immer eine gerade Zahl. Wenn man zu einer geraden Zahl 1 addiert, erhält man eine ungerade Zahl.}"
+    "\\text{Antwort: 1}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P128",
@@ -2234,21 +2238,22 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Begründen und Beweisen mit Variablen",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Das Dreifache einer natürlichen Zahl wird mit ((2)/(15)) multipliziert, das Ergebnis wird verfünffacht. Zeige, dass die entstehende Zahl stets eine gerade natürliche Zahl ist.",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Das Wievielfache der Zahl ist das Ergebnis?",
    "aufgabeTex": [
-    "\\text{Das Dreifache einer natürlichen Zahl wird mit }\\frac{2}{15}\\text{ multipliziert, das Ergebnis wird verfünffacht. Zeige, dass die entstehende Zahl stets eine gerade natürliche Zahl ist.}"
+    "\\text{Das Dreifache einer natürlichen Zahl wird mit 2/15 multipliziert, das Ergebnis wird verfünffacht.}",
+    "\\text{Das Wievielfache der Zahl ist das Ergebnis?}"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "2",
    "loesungTex": [
-    "\\left(\\left(a\\cdot 3\\right)\\cdot \\frac{2}{15}\\right)\\cdot 5=a\\cdot 3\\cdot \\frac{2}{15}\\cdot 5=a\\cdot 2",
-    "\\text{Da }a\\text{ eine natürliche Zahl ist, ist }a\\cdot 2\\text{ auch eine natürliche Zahl (das Doppelte).}"
+    "\\left(\\left(a\\cdot 3\\right)\\cdot \\frac{2}{15}\\right)\\cdot 5=a\\cdot 2",
+    "\\text{Antwort: 2 (das Doppelte der Zahl)}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P129",
@@ -2256,22 +2261,22 @@
    "leitidee": "Zahl – Variable – Operation",
    "thema": "Begründen und Beweisen mit Variablen",
    "kapitel": null,
-   "typ": "begruenden",
-   "schwierigkeit": 2,
-   "aufgabe": "Begründe, dass das Ergebnis immer die Ausgangszahl ist, wenn man eine Zahl verdreifacht, 1 subtrahiert, das Ergebnis durch 3 teilt und anschließend ((1)/(3)) addiert.",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Das Wievielfache der Ausgangszahl ist das Ergebnis?",
    "aufgabeTex": [
-    "\\text{Begründe, dass das Ergebnis immer die Ausgangszahl ist, wenn man eine Zahl verdreifacht, 1 subtrahiert, das Ergebnis durch 3 teilt und anschließend }\\frac{1}{3}\\text{ addiert.}"
+    "\\text{Eine Zahl wird verdreifacht, 1 subtrahiert, durch 3 geteilt und anschließend 1/3 addiert.}",
+    "\\text{Das Wievielfache der Ausgangszahl ist das Ergebnis?}"
    ],
    "figur": null,
    "formel": null,
-   "antwort": null,
+   "antwort": "1",
    "loesungTex": [
-    "\\frac{a\\cdot 3-1}{3}+\\frac{1}{3} =\\frac{a\\cdot 3-1+1}{3}",
-    "=\\frac{a\\cdot 3}{3}",
-    "=a"
+    "\\frac{3a-1}{3}+\\frac{1}{3}=\\frac{3a}{3}=a",
+    "\\text{Antwort: 1 (das Ergebnis ist immer die Ausgangszahl)}"
    ],
    "hinweis": null,
-   "status": "aus Präsentation, geprüft"
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
   },
   {
    "id": "P130",

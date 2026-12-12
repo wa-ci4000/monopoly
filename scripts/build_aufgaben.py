@@ -40,6 +40,8 @@ TOWN_CAT = {
 TYP = {'calc': 'rechnen', 'term': 'term', 'proof': 'begruenden'}
 
 def status_of(q):
+    if q.get('umformuliert'):
+        return 'aus Präsentation, für eindeutige Eingabe umformuliert'
     note = q.get('corrected') or ''
     if 'fehlt die Lösung' in note:
         return 'aus Präsentation, Lösung fehlte (nachgerechnet)'

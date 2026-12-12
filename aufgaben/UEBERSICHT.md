@@ -95,12 +95,12 @@ Insgesamt **144 Aufgaben** (102 aus der Terme-Monopoly-PowerPoint, 42 eigene).
 - `P95` (term, Stufe 2): Vereinfache den Term. 4/3(-z-0,9)-2(1,9+2/3z)
 
 ### Terme – Ausklammern (6)
-- `P97` (begruenden, Stufe 2): Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 15x-25
-- `P98` (begruenden, Stufe 2): Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 21x-14
-- `P99` (begruenden, Stufe 2): Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 33+22x
-- `P100` (begruenden, Stufe 2): Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. -17c+51
-- `P101` (begruenden, Stufe 2): Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. -18b-27
-- `P102` (begruenden, Stufe 2): Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 81a+153
+- `P97` (rechnen, Stufe 1): Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.
+- `P98` (rechnen, Stufe 1): Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.
+- `P99` (rechnen, Stufe 1): Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.
+- `P100` (rechnen, Stufe 1): Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.
+- `P101` (rechnen, Stufe 1): Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.
+- `P102` (rechnen, Stufe 1): Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.
 
 ### Terme – vereinfachen mit Ausklammern (6)
 - `P104` (term, Stufe 2): Vereinfache den Term. ((12x+6)/(3))
@@ -111,23 +111,23 @@ Insgesamt **144 Aufgaben** (102 aus der Terme-Monopoly-PowerPoint, 42 eigene).
 - `P109` (term, Stufe 2): Vereinfache den Term. 7a-1/4*(8-4a)
 
 ### Terme – Klammern setzen und Terme aufstellen (4)
-- `P111` (begruenden, Stufe 2): Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. 3x-5+10
-- `P112` (begruenden, Stufe 2): Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. x-3+2+2x
-- `P113` (begruenden, Stufe 2): Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. 1/2*10x-4-2x+3
-- `P114` (begruenden, Stufe 2): Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. 2*6x+5-3*3x+5
+- `P111` (rechnen, Stufe 1): Welche Zahl steht im Kästchen, damit die Gleichung stimmt?
+- `P112` (rechnen, Stufe 1): Welche Zahl steht im Kästchen, damit die Gleichung stimmt?
+- `P113` (rechnen, Stufe 1): Welche Zahl steht im Kästchen, damit die Gleichung stimmt?
+- `P114` (rechnen, Stufe 1): Welche Zahl steht im Kästchen, damit die Gleichung stimmt?
 
 ### Terme aufstellen – Sachkontext (1)
 - `P115` (term, Stufe 2): Eine Taxifahrt hat eine Grundgebühr von 3,50€. Jeder Kilometer kostet 1,50€. Stelle einen Term für die Kost…
 
 ### Terme – Koeffizienten vergleichen (1)
-- `P116` (begruenden, Stufe 2): Welche Zahlen kann man für t und q einsetzen? t*(2x+ q) = -6x+12
+- `P116` (rechnen, Stufe 1): Berechne das Produkt aus t und q.
 
 ### Begründen und Beweisen mit Variablen (8)
-- `P125` (begruenden, Stufe 2): Begründe: Die Summe aus einer beliebigen Zahl, dem Nachfolger dieser Zahl und dem Vorgänger der Zahl ist du…
-- `P126` (begruenden, Stufe 2): Begründe: Die Summe von vier aufeinanderfolgenden Zahlen ist nicht durch 4 teilbar.
-- `P127` (begruenden, Stufe 2): Begründe: Die Summe aus einer Zahl und ihrem Nachfolger ist ungerade.
-- `P128` (begruenden, Stufe 2): Das Dreifache einer natürlichen Zahl wird mit 2/15 multipliziert, das Ergebnis wird verfünffacht. Zeige, da…
-- `P129` (begruenden, Stufe 2): Begründe, dass das Ergebnis immer die Ausgangszahl ist, wenn man eine Zahl verdreifacht, 1 subtrahiert, das…
+- `P125` (rechnen, Stufe 1): Welche Zahl steht im Kästchen, damit die Gleichung stimmt?
+- `P126` (rechnen, Stufe 1): Welche Zahl steht im Kästchen, damit die Gleichung stimmt?
+- `P127` (rechnen, Stufe 1): Welche Zahl steht im Kästchen, damit die Gleichung stimmt?
+- `P128` (rechnen, Stufe 1): Das Wievielfache der Zahl ist das Ergebnis?
+- `P129` (rechnen, Stufe 1): Das Wievielfache der Ausgangszahl ist das Ergebnis?
 - `P130` (rechnen, Stufe 1): Zu einer natürlichen Zahl wird das Dreifache und das Sechsfache der Zahl addiert. Welche Einerziffer hat di…
 - `N38` (begruenden, Stufe 2): Begründe: Das Produkt zweier aufeinanderfolgender ungerader Zahlen ist ungerade.
 - `N39` (begruenden, Stufe 3): Begründe: (2n + 1)² − 1 ist für jede natürliche Zahl n durch 4 teilbar.
