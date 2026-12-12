@@ -34,6 +34,7 @@ export interface QuestionData {
   figure: string | null;
   corrected: string | null;
   originalSolution: string | null;
+  umformuliert?: string | null; // ursprünglicher Aufgabentext, wenn für eindeutige Eingabe umformuliert
 }
 
 export interface EventEffect {
