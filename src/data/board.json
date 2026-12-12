@@ -1,0 +1,770 @@
+{
+ "ring": [
+  {
+   "id": "los",
+   "name": "Los",
+   "type": "corner-start"
+  },
+  {
+   "id": "zimmern",
+   "name": "Zimmern",
+   "type": "town",
+   "color": "orange",
+   "slide": 11
+  },
+  {
+   "id": "ereignis",
+   "name": "Ereignisfeld",
+   "type": "event"
+  },
+  {
+   "id": "grossdeinbach",
+   "name": "Großdeinbach",
+   "type": "town",
+   "color": "orange",
+   "slide": 18
+  },
+  {
+   "id": "durlangen",
+   "name": "Durlangen",
+   "type": "town",
+   "color": "blue",
+   "slide": 25
+  },
+  {
+   "id": "alfdorf",
+   "name": "Alfdorf",
+   "type": "town",
+   "color": "blue",
+   "slide": 32
+  },
+  {
+   "id": "rechberg",
+   "name": "Rechberg",
+   "type": "town",
+   "color": "blue",
+   "slide": 39
+  },
+  {
+   "id": "gefaengnis",
+   "name": "Gefängnis",
+   "type": "jail"
+  },
+  {
+   "id": "rehnenhof",
+   "name": "Rehnenhof-Wetzgau",
+   "type": "town",
+   "color": "purple",
+   "slide": 46
+  },
+  {
+   "id": "lindach",
+   "name": "Lindach",
+   "type": "town",
+   "color": "purple",
+   "slide": 53
+  },
+  {
+   "id": "mutlangen",
+   "name": "Mutlangen",
+   "type": "town",
+   "color": "purple",
+   "slide": 60
+  },
+  {
+   "id": "frei",
+   "name": "Frei Parken",
+   "type": "free"
+  },
+  {
+   "id": "hussenhofen",
+   "name": "Hussenhofen",
+   "type": "town",
+   "color": "red",
+   "slide": 67
+  },
+  {
+   "id": "herlighofen",
+   "name": "Herlighofen",
+   "type": "town",
+   "color": "red",
+   "slide": 75
+  },
+  {
+   "id": "bettringen",
+   "name": "Bettringen",
+   "type": "town",
+   "color": "red",
+   "slide": 82
+  },
+  {
+   "id": "bargau",
+   "name": "Bargau",
+   "type": "town",
+   "color": "yellow",
+   "slide": 89
+  },
+  {
+   "id": "degenfeld",
+   "name": "Degenfeld",
+   "type": "town",
+   "color": "yellow",
+   "slide": 96
+  },
+  {
+   "id": "spraitbach",
+   "name": "Spraitbach",
+   "type": "town",
+   "color": "yellow",
+   "slide": 103
+  },
+  {
+   "id": "goto-jail",
+   "name": "Gehen Sie ins Gefängnis",
+   "type": "goto-jail"
+  },
+  {
+   "id": "waldstetten",
+   "name": "Waldstetten",
+   "type": "town",
+   "color": "green",
+   "slide": 110
+  },
+  {
+   "id": "strassdorf",
+   "name": "Straßdorf",
+   "type": "town",
+   "color": "green",
+   "slide": 117
+  },
+  {
+   "id": "schwaebisch",
+   "name": "Schwäbisch Gmünd",
+   "type": "town",
+   "color": "green",
+   "slide": 124
+  }
+ ],
+ "towns": [
+  {
+   "id": "zimmern",
+   "name": "Zimmern",
+   "color": "orange",
+   "ring": 1,
+   "info": [
+    [
+     "Höhe:",
+     "363 m"
+    ],
+    [
+     "Fläche:",
+     "4 km²"
+    ],
+    [
+     "Einwohner:",
+     "653 (2012)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "163 Einwohner/ km²"
+    ],
+    [
+     "Postleitzahl:",
+     "73527"
+    ]
+   ],
+   "dice": {
+    "1": 12,
+    "2": 13,
+    "3": 14,
+    "4": 15,
+    "5": 16,
+    "6": 17
+   }
+  },
+  {
+   "id": "grossdeinbach",
+   "name": "Großdeinbach",
+   "color": "orange",
+   "ring": 3,
+   "info": [
+    [
+     "Höhe:",
+     "448 m"
+    ],
+    [
+     "Fläche:",
+     "14,29 km²"
+    ],
+    [
+     "Einwohner:",
+     "3976 (31. Okt. 2017)"
+    ],
+    [
+     "Postleitzahl:",
+     "73527"
+    ]
+   ],
+   "dice": {
+    "1": 19,
+    "2": 20,
+    "3": 21,
+    "4": 22,
+    "5": 23,
+    "6": 24
+   }
+  },
+  {
+   "id": "durlangen",
+   "name": "Durlangen",
+   "color": "blue",
+   "ring": 4,
+   "info": [
+    [
+     "Höhe:",
+     "470 m ü. NHN"
+    ],
+    [
+     "Fläche:",
+     "10,43 km2"
+    ],
+    [
+     "Einwohner:",
+     "2898 (31. Dez.  2016)"
+    ],
+    [
+     "Postleit- zahlen:",
+     "73568, 73565"
+    ]
+   ],
+   "dice": {
+    "1": 26,
+    "2": 27,
+    "3": 28,
+    "4": 29,
+    "5": 30,
+    "6": 31
+   }
+  },
+  {
+   "id": "alfdorf",
+   "name": "Alfdorf",
+   "color": "blue",
+   "ring": 5,
+   "info": [
+    [
+     "Höhe:",
+     "487 m ü. NHN"
+    ],
+    [
+     "Fläche:",
+     "68,52 km2"
+    ],
+    [
+     "Einwohner:",
+     "7271 (31. Dez.  2016)"
+    ],
+    [
+     "Postleit- zahlen:",
+     "73553, 73655"
+    ]
+   ],
+   "dice": {
+    "1": 33,
+    "2": 34,
+    "3": 35,
+    "4": 36,
+    "5": 37,
+    "6": 38
+   }
+  },
+  {
+   "id": "rechberg",
+   "name": "Rechberg",
+   "color": "blue",
+   "ring": 6,
+   "info": [
+    [
+     "Höhe:",
+     "580  (410–707) m"
+    ],
+    [
+     "Fläche:",
+     "7,08 km²"
+    ],
+    [
+     "Einwohner:",
+     "1324 (2012)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "187 Einwohner/ km²"
+    ],
+    [
+     "Eingemein-dung:",
+     "1. Januar 1975"
+    ],
+    [
+     "Postleitzahl:",
+     "73529"
+    ]
+   ],
+   "dice": {
+    "1": 40,
+    "2": 41,
+    "3": 42,
+    "4": 43,
+    "5": 44,
+    "6": 45
+   }
+  },
+  {
+   "id": "rehnenhof",
+   "name": "Rehnenhof-Wetzgau",
+   "color": "purple",
+   "ring": 8,
+   "info": [
+    [
+     "Höhe:",
+     "448–466 m"
+    ],
+    [
+     "Einwohner:",
+     "3845 (2012)"
+    ],
+    [
+     "Eingemein-dung:",
+     "1. April 1938"
+    ],
+    [
+     "Postleitzahl:",
+     "73527"
+    ]
+   ],
+   "dice": {
+    "1": 47,
+    "2": 48,
+    "3": 49,
+    "4": 50,
+    "5": 51,
+    "6": 52
+   }
+  },
+  {
+   "id": "lindach",
+   "name": "Lindach",
+   "color": "purple",
+   "ring": 9,
+   "info": [
+    [
+     "Höhe:",
+     "463  (461–477) m"
+    ],
+    [
+     "Fläche:",
+     "4,78 km²"
+    ],
+    [
+     "Einwohner:",
+     "3090 (31. Mrz. 2017)"
+    ],
+    [
+     "Bevölkerungsdichte:",
+     "646 Einwohner/km²"
+    ],
+    [
+     "Eingemein-dung:",
+     "1. Juli 1971"
+    ],
+    [
+     "Postleitzahl:",
+     "73527"
+    ]
+   ],
+   "dice": {
+    "1": 54,
+    "2": 55,
+    "3": 56,
+    "4": 57,
+    "5": 58,
+    "6": 59
+   }
+  },
+  {
+   "id": "mutlangen",
+   "name": "Mutlangen",
+   "color": "purple",
+   "ring": 10,
+   "info": [
+    [
+     "Höhe:",
+     "450 m ü. NHN"
+    ],
+    [
+     "Fläche:",
+     "8,78 km2"
+    ],
+    [
+     "Einwohner:",
+     "6582 (31. Dez. 2016)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "750 Einwohner je km2"
+    ],
+    [
+     "Postleitzahl:",
+     "73557"
+    ]
+   ],
+   "dice": {
+    "1": 61,
+    "2": 62,
+    "3": 63,
+    "4": 64,
+    "5": 65,
+    "6": 66
+   }
+  },
+  {
+   "id": "hussenhofen",
+   "name": "Hussenhofen",
+   "color": "red",
+   "ring": 12,
+   "info": [
+    [
+     "Höhe:",
+     "345 m"
+    ],
+    [
+     "Fläche:",
+     "7,09 km²"
+    ],
+    [
+     "Einwohner:",
+     "2675 (2012)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "377 Einwohner/ km²"
+    ],
+    [
+     "Postleitzahl:",
+     "73527"
+    ]
+   ],
+   "dice": {
+    "1": 68,
+    "2": 69,
+    "3": 70,
+    "4": 71,
+    "5": 72,
+    "6": 73
+   }
+  },
+  {
+   "id": "herlighofen",
+   "name": "Herlighofen",
+   "color": "red",
+   "ring": 13,
+   "info": [
+    [
+     "Höhe:",
+     "441 m"
+    ],
+    [
+     "Fläche:",
+     "5,35 km²"
+    ],
+    [
+     "Einwohner:",
+     "3317 (2012)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "620 Einwohner/km²"
+    ],
+    [
+     "Postleitzahl:",
+     "73527"
+    ]
+   ],
+   "dice": {
+    "1": 76,
+    "2": 77,
+    "3": 78,
+    "4": 79,
+    "5": 80,
+    "6": 81
+   }
+  },
+  {
+   "id": "bettringen",
+   "name": "Bettringen",
+   "color": "red",
+   "ring": 14,
+   "info": [
+    [
+     "Höhe:",
+     "350–549 m ü. NN"
+    ],
+    [
+     "Fläche:",
+     "10,86 km²"
+    ],
+    [
+     "Einwohner:",
+     "8967 (31. Okt. 2014)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "826 Einwohner/ km²"
+    ],
+    [
+     "Eingemein-dung:",
+     "1. April 1959"
+    ],
+    [
+     "Postleitzahl:",
+     "73529"
+    ]
+   ],
+   "dice": {
+    "1": 83,
+    "2": 84,
+    "3": 85,
+    "4": 86,
+    "5": 87,
+    "6": 88
+   }
+  },
+  {
+   "id": "bargau",
+   "name": "Bargau",
+   "color": "yellow",
+   "ring": 15,
+   "info": [
+    [
+     "Höhe:",
+     "432 m ü. NN"
+    ],
+    [
+     "Fläche:",
+     "8,51 km²"
+    ],
+    [
+     "Einwohner:",
+     "2665 (30. Jun. 2017)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "313 Einwohner/ km²"
+    ],
+    [
+     "Eingemein-dung:",
+     "1. Januar 1971"
+    ],
+    [
+     "Postleitzahl:",
+     "73529"
+    ]
+   ],
+   "dice": {
+    "1": 90,
+    "2": 91,
+    "3": 92,
+    "4": 93,
+    "5": 94,
+    "6": 95
+   }
+  },
+  {
+   "id": "degenfeld",
+   "name": "Degenfeld",
+   "color": "yellow",
+   "ring": 16,
+   "info": [
+    [
+     "Höhe:",
+     "526  (504–770) m"
+    ],
+    [
+     "Fläche:",
+     "9,26 km²"
+    ],
+    [
+     "Einwohner:",
+     "455 (31. Okt. 2014)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "49 Einwohner/ km²"
+    ],
+    [
+     "Eingemein-dung:",
+     "1. Januar 1971"
+    ],
+    [
+     "Postleitzahl:",
+     "73529"
+    ]
+   ],
+   "dice": {
+    "1": 97,
+    "2": 98,
+    "3": 99,
+    "4": 100,
+    "5": 101,
+    "6": 102
+   }
+  },
+  {
+   "id": "spraitbach",
+   "name": "Spraitbach",
+   "color": "yellow",
+   "ring": 17,
+   "info": [
+    [
+     "Höhe:",
+     "539 m ü. NHN"
+    ],
+    [
+     "Fläche:",
+     "12,39 km2"
+    ],
+    [
+     "Einwohner:",
+     "3339 (31. Dez.  2016)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "269 Einwoh-ner je km2"
+    ],
+    [
+     "Postleit-zahlen:",
+     "73565, 73568, 73577"
+    ]
+   ],
+   "dice": {
+    "1": 104,
+    "2": 105,
+    "3": 106,
+    "4": 107,
+    "5": 108,
+    "6": 109
+   }
+  },
+  {
+   "id": "waldstetten",
+   "name": "Waldstetten",
+   "color": "green",
+   "ring": 19,
+   "info": [
+    [
+     "Höhe:",
+     "387 m ü. NHN"
+    ],
+    [
+     "Fläche:",
+     "20,95 km2"
+    ],
+    [
+     "Einwohner:",
+     "7081 (31. Dez.  2016)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "338 Einwoh-ner je km2"
+    ],
+    [
+     "Postleitzahl:",
+     "73550"
+    ]
+   ],
+   "dice": {
+    "1": 111,
+    "2": 112,
+    "3": 113,
+    "4": 114,
+    "5": 115,
+    "6": 116
+   }
+  },
+  {
+   "id": "strassdorf",
+   "name": "Straßdorf",
+   "color": "green",
+   "ring": 20,
+   "info": [
+    [
+     "Höhe:",
+     "406 m"
+    ],
+    [
+     "Fläche:",
+     "13,7 km²"
+    ],
+    [
+     "Einwohner:",
+     "3721  (31.12.2014)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "272 Einwohner/ km²"
+    ],
+    [
+     "Eingemein-dung:",
+     "1. April 1972"
+    ],
+    [
+     "Postleitzahl:",
+     "73529"
+    ]
+   ],
+   "dice": {
+    "1": 118,
+    "2": 119,
+    "3": 120,
+    "4": 121,
+    "5": 122,
+    "6": 123
+   }
+  },
+  {
+   "id": "schwaebisch",
+   "name": "Schwäbisch Gmünd",
+   "color": "green",
+   "ring": 21,
+   "info": [
+    [
+     "Höhe:",
+     "321 m ü. NHN"
+    ],
+    [
+     "Fläche:",
+     "113,78 km2"
+    ],
+    [
+     "Einwohner:",
+     "60.349 (31. Dez.  2016)"
+    ],
+    [
+     "Bevölke-rungsdichte:",
+     "530 Einwoh-ner je km2"
+    ],
+    [
+     "Postleit-zahlen:",
+     "73525, 73527, 73529, 73072, 73550, 73553"
+    ]
+   ],
+   "dice": {
+    "1": 125,
+    "2": 126,
+    "3": 127,
+    "4": 128,
+    "5": 129,
+    "6": 130
+   }
+  }
+ ]
+}

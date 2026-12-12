@@ -1,0 +1,2391 @@
+[
+ {
+  "id": "zimmern-1",
+  "town": "zimmern",
+  "dice": 1,
+  "slide": 12,
+  "kind": "calc",
+  "prompt": "Berechne. 0,4+((1)/(5))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "0,4+\\frac{1}{5}"
+  ],
+  "formulaMl": [
+   "0,4+((1)/(5))"
+  ],
+  "answer": "((3)/(5))",
+  "solution": [
+   "0,6\\text{ oder }\\frac{3}{5}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "zimmern-2",
+  "town": "zimmern",
+  "dice": 2,
+  "slide": 13,
+  "kind": "calc",
+  "prompt": "Berechne. 2,5 :((5)/(6))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "2,5 \\div \\frac{5}{6}"
+  ],
+  "formulaMl": [
+   "2,5 :((5)/(6))"
+  ],
+  "answer": "3",
+  "solution": [
+   "3"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Im Original fehlt die Lösung; hier nachgerechnet.",
+  "originalSolution": null
+ },
+ {
+  "id": "zimmern-3",
+  "town": "zimmern",
+  "dice": 3,
+  "slide": 14,
+  "kind": "calc",
+  "prompt": "Berechne. ((1)/(8))*1,6",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{1}{8}\\cdot 1,6"
+  ],
+  "formulaMl": [
+   "((1)/(8))*1,6"
+  ],
+  "answer": "((1)/(5))",
+  "solution": [
+   "0,2\\text{ oder }\\frac{1}{5}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "zimmern-4",
+  "town": "zimmern",
+  "dice": 4,
+  "slide": 15,
+  "kind": "calc",
+  "prompt": "Berechne. 0,0032:0,008",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "0,0032\\div 0,008"
+  ],
+  "formulaMl": [
+   "0,0032:0,008"
+  ],
+  "answer": "0.4",
+  "solution": [
+   "0,4"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "zimmern-5",
+  "town": "zimmern",
+  "dice": 5,
+  "slide": 16,
+  "kind": "calc",
+  "prompt": "Berechne. 3200:0,4",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "3200\\div 0,4"
+  ],
+  "formulaMl": [
+   "3200:0,4"
+  ],
+  "answer": "8000",
+  "solution": [
+   "8000"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "zimmern-6",
+  "town": "zimmern",
+  "dice": 6,
+  "slide": 17,
+  "kind": "calc",
+  "prompt": "Berechne. ((2)/(3)):((3)/(2))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{2}{3}\\div \\frac{3}{2}"
+  ],
+  "formulaMl": [
+   "((2)/(3)):((3)/(2))"
+  ],
+  "answer": "((4)/(9))",
+  "solution": [
+   "\\frac{4}{9}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "grossdeinbach-1",
+  "town": "grossdeinbach",
+  "dice": 1,
+  "slide": 19,
+  "kind": "calc",
+  "prompt": "Addiere -((2)/(3)) und -0,4.",
+  "promptLines": [
+   "\\text{Addiere }-\\frac{2}{3}\\text{ und }-0,4\\text{. }"
+  ],
+  "formulaMl": [
+   "Addiere -((2)/(3)) und -0,4."
+  ],
+  "answer": "-((16)/(15))",
+  "solution": [
+   "-\\frac{16}{15}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "grossdeinbach-2",
+  "town": "grossdeinbach",
+  "dice": 2,
+  "slide": 20,
+  "kind": "calc",
+  "prompt": "Subtrahiere -((2)/(5)) von -1,25.",
+  "promptLines": [
+   "\\text{Subtrahiere }-\\frac{2}{5}\\text{ von }-1,25\\text{.}"
+  ],
+  "formulaMl": [
+   "Subtrahiere -((2)/(5)) von -1,25."
+  ],
+  "answer": "-0.85",
+  "solution": [
+   "-0,85"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "grossdeinbach-3",
+  "town": "grossdeinbach",
+  "dice": 3,
+  "slide": 21,
+  "kind": "calc",
+  "prompt": "Bilde das Produkt von 2,4 und ((5)/(6)).",
+  "promptLines": [
+   "\\text{Bilde das Produkt von }2,4\\text{ und }\\frac{5}{6}\\text{.}"
+  ],
+  "formulaMl": [
+   "Bilde das Produkt von 2,4 und ((5)/(6))."
+  ],
+  "answer": "2",
+  "solution": [
+   "2"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Im Original fehlt die Lösung; hier nachgerechnet.",
+  "originalSolution": null
+ },
+ {
+  "id": "grossdeinbach-4",
+  "town": "grossdeinbach",
+  "dice": 4,
+  "slide": 22,
+  "kind": "calc",
+  "prompt": "Dividiere ((9)/(10)) durch 0,3.",
+  "promptLines": [
+   "\\text{Dividiere }\\frac{9}{10}\\text{ durch }0,3\\text{.}"
+  ],
+  "formulaMl": [
+   "Dividiere ((9)/(10)) durch 0,3."
+  ],
+  "answer": "3",
+  "solution": [
+   "3"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Im Original fehlt die Lösung; hier nachgerechnet.",
+  "originalSolution": null
+ },
+ {
+  "id": "grossdeinbach-5",
+  "town": "grossdeinbach",
+  "dice": 5,
+  "slide": 23,
+  "kind": "calc",
+  "prompt": "Subtrahiere -((2)/(7)) von ((23)/(14)).",
+  "promptLines": [
+   "\\text{Subtrahiere }-\\frac{2}{7}\\text{ von }\\frac{23}{14}\\text{.}"
+  ],
+  "formulaMl": [
+   "Subtrahiere -((2)/(7)) von ((23)/(14))."
+  ],
+  "answer": "((27)/(14))",
+  "solution": [
+   "\\frac{27}{14}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "grossdeinbach-6",
+  "town": "grossdeinbach",
+  "dice": 6,
+  "slide": 24,
+  "kind": "calc",
+  "prompt": "Multipliziere 0,2 zum Quotienten aus 3 und 5.",
+  "promptLines": [
+   "\\text{Multipliziere }0,2\\text{ zum Quotienten aus }3\\text{ und }5\\text{.}"
+  ],
+  "formulaMl": [
+   "Multipliziere 0,2 zum Quotienten aus 3 und 5."
+  ],
+  "answer": "((3)/(25))",
+  "solution": [
+   "0,2\\cdot \\frac{3}{5}=\\frac{3}{25}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "durlangen-1",
+  "town": "durlangen",
+  "dice": 1,
+  "slide": 26,
+  "kind": "calc",
+  "prompt": "Berechne. ((11)/(8))-((3)/(8))+((5)/(8))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{11}{8}-\\frac{3}{8}+\\frac{5}{8}"
+  ],
+  "formulaMl": [
+   "((11)/(8))-((3)/(8))+((5)/(8))"
+  ],
+  "answer": "((13)/(8))",
+  "solution": [
+   "\\frac{13}{8}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "durlangen-2",
+  "town": "durlangen",
+  "dice": 2,
+  "slide": 27,
+  "kind": "calc",
+  "prompt": "Berechne. ((3)/(7))*7*((2)/(3))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{3}{7}\\cdot 7\\cdot \\frac{2}{3}"
+  ],
+  "formulaMl": [
+   "((3)/(7))*7*((2)/(3))"
+  ],
+  "answer": "2",
+  "solution": [
+   "2"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Im Original fehlt die Lösung; hier nachgerechnet.",
+  "originalSolution": null
+ },
+ {
+  "id": "durlangen-3",
+  "town": "durlangen",
+  "dice": 3,
+  "slide": 28,
+  "kind": "calc",
+  "prompt": "Berechne. ((1)/(2))-((7)/(4))+((5)/(4))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{1}{2}-\\frac{7}{4}+\\frac{5}{4}"
+  ],
+  "formulaMl": [
+   "((1)/(2))-((7)/(4))+((5)/(4))"
+  ],
+  "answer": "0",
+  "solution": [
+   "\\text{0}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "durlangen-4",
+  "town": "durlangen",
+  "dice": 4,
+  "slide": 29,
+  "kind": "calc",
+  "prompt": "Berechne. ((3)/(2))-((3)/(5))-((7)/(10))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{3}{2}-\\frac{3}{5}-\\frac{7}{10}"
+  ],
+  "formulaMl": [
+   "((3)/(2))-((3)/(5))-((7)/(10))"
+  ],
+  "answer": "((1)/(5))",
+  "solution": [
+   "\\frac{1}{5}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "durlangen-5",
+  "town": "durlangen",
+  "dice": 5,
+  "slide": 30,
+  "kind": "calc",
+  "prompt": "Berechne. ((2)/(3))+4*((5)/(6))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{2}{3}+4\\cdot \\frac{5}{6}"
+  ],
+  "formulaMl": [
+   "((2)/(3))+4*((5)/(6))"
+  ],
+  "answer": "4",
+  "solution": [
+   "4"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Im Original fehlt die Lösung; hier nachgerechnet.",
+  "originalSolution": null
+ },
+ {
+  "id": "durlangen-6",
+  "town": "durlangen",
+  "dice": 6,
+  "slide": 31,
+  "kind": "calc",
+  "prompt": "Berechne. ((7)/(5))-((3)/(5))-((3)/(5))-((1)/(10))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{7}{5}-\\frac{3}{5}-\\frac{3}{5}-\\frac{1}{10}"
+  ],
+  "formulaMl": [
+   "((7)/(5))-((3)/(5))-((3)/(5))-((1)/(10))"
+  ],
+  "answer": "((1)/(10))",
+  "solution": [
+   "\\frac{1}{10}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "alfdorf-1",
+  "town": "alfdorf",
+  "dice": 1,
+  "slide": 33,
+  "kind": "calc",
+  "prompt": "Berechne. ((3)/(5))*(((3)/(2))+((7)/(2)))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{3}{5}\\cdot \\left(\\frac{3}{2}+\\frac{7}{2}\\right)"
+  ],
+  "formulaMl": [
+   "((3)/(5))*(((3)/(2))+((7)/(2)))"
+  ],
+  "answer": "3",
+  "solution": [
+   "\\text{Originallösung 6/5. Nachrechnung: 3/5 · (3/2 + 7/2) = 3/5 · 5 = 3.}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Originallösung 6/5. Nachrechnung: 3/5 · (3/2 + 7/2) = 3/5 · 5 = 3.",
+  "originalSolution": "((6)/(5))"
+ },
+ {
+  "id": "alfdorf-2",
+  "town": "alfdorf",
+  "dice": 2,
+  "slide": 34,
+  "kind": "calc",
+  "prompt": "Berechne. ((18)/(7)):(((5)/(7))+((4)/(7)))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{18}{7}\\div \\left(\\frac{5}{7}+\\frac{4}{7}\\right)"
+  ],
+  "formulaMl": [
+   "((18)/(7)):(((5)/(7))+((4)/(7)))"
+  ],
+  "answer": "2",
+  "solution": [
+   "2"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Im Original fehlt die Lösung; hier nachgerechnet.",
+  "originalSolution": null
+ },
+ {
+  "id": "alfdorf-3",
+  "town": "alfdorf",
+  "dice": 3,
+  "slide": 35,
+  "kind": "calc",
+  "prompt": "Berechne. 5*((8)/(5))-((7)/(5))*10",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "5\\cdot \\frac{8}{5}-\\frac{7}{5}\\cdot 10"
+  ],
+  "formulaMl": [
+   "5*((8)/(5))-((7)/(5))*10"
+  ],
+  "answer": "-6",
+  "solution": [
+   "-6"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "alfdorf-4",
+  "town": "alfdorf",
+  "dice": 4,
+  "slide": 36,
+  "kind": "calc",
+  "prompt": "Berechne. -5-4*(-2)",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "-5-4\\cdot (-2)"
+  ],
+  "formulaMl": [
+   "-5-4*(-2)"
+  ],
+  "answer": "3",
+  "solution": [
+   "3"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Im Original fehlt die Lösung; hier nachgerechnet.",
+  "originalSolution": null
+ },
+ {
+  "id": "alfdorf-5",
+  "town": "alfdorf",
+  "dice": 5,
+  "slide": 37,
+  "kind": "calc",
+  "prompt": "Berechne. (((3)/(5))-((1)/(5))*3)*(-11)",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\left(\\frac{3}{5}-\\frac{1}{5}\\cdot 3\\right)\\cdot \\left(-11\\right)"
+  ],
+  "formulaMl": [
+   "(((3)/(5))-((1)/(5))*3)*(-11)"
+  ],
+  "answer": "0",
+  "solution": [
+   "0"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "alfdorf-6",
+  "town": "alfdorf",
+  "dice": 6,
+  "slide": 38,
+  "kind": "calc",
+  "prompt": "Berechne. 4,3-0,1*(-7)+7",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "4,3-0,1\\cdot \\left(-7\\right)+7"
+  ],
+  "formulaMl": [
+   "4,3-0,1*(-7)+7"
+  ],
+  "answer": "12",
+  "solution": [
+   "12"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "rechberg-1",
+  "town": "rechberg",
+  "dice": 1,
+  "slide": 40,
+  "kind": "calc",
+  "prompt": "Berechne. -1,2-((2)^(2))*(2,7-((3)/(2)))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "-1,2-{2}^{2}\\cdot \\left(2,7-\\frac{3}{2}\\right)"
+  ],
+  "formulaMl": [
+   "-1,2-((2)^(2))*(2,7-((3)/(2)))"
+  ],
+  "answer": "-6",
+  "solution": [
+   "-6"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "rechberg-2",
+  "town": "rechberg",
+  "dice": 2,
+  "slide": 41,
+  "kind": "calc",
+  "prompt": "Berechne. ((4)/(3))*5+3*(((((4)/(3))))^(2))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{4}{3}\\cdot 5+3\\cdot {\\left(\\frac{4}{3}\\right)}^{2}"
+  ],
+  "formulaMl": [
+   "((4)/(3))*5+3*(((((4)/(3))))^(2))"
+  ],
+  "answer": "12",
+  "solution": [
+   "\\frac{36}{3}=12"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "rechberg-3",
+  "town": "rechberg",
+  "dice": 3,
+  "slide": 42,
+  "kind": "calc",
+  "prompt": "Berechne. ((((((3)/(2))))^(2))-((2)/(3)))*(12,5-((1)/(2)))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\left({\\left(\\frac{3}{2}\\right)}^{2}-\\frac{2}{3}\\right)\\cdot \\left(12,5-\\frac{1}{2}\\right)"
+  ],
+  "formulaMl": [
+   "((((((3)/(2))))^(2))-((2)/(3)))*(12,5-((1)/(2)))"
+  ],
+  "answer": "19",
+  "solution": [
+   "\\text{Originallösung 15. Nachrechnung: (9/4 − 2/3) · (25/2 − 1/2) = 19/12 · 12 = 19.}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Originallösung 15. Nachrechnung: (9/4 − 2/3) · (25/2 − 1/2) = 19/12 · 12 = 19.",
+  "originalSolution": "15"
+ },
+ {
+  "id": "rechberg-4",
+  "town": "rechberg",
+  "dice": 4,
+  "slide": 43,
+  "kind": "calc",
+  "prompt": "Berechne. ((3)/(7))*(((37)/(3))-((1)/(6))*((2)^(5)))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{3}{7}\\cdot \\left(\\frac{37}{3}-\\frac{1}{6}\\cdot {2}^{5}\\right)"
+  ],
+  "formulaMl": [
+   "((3)/(7))*(((37)/(3))-((1)/(6))*((2)^(5)))"
+  ],
+  "answer": "3",
+  "solution": [
+   "3"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Im Original fehlt die Lösung; hier nachgerechnet.",
+  "originalSolution": null
+ },
+ {
+  "id": "rechberg-5",
+  "town": "rechberg",
+  "dice": 5,
+  "slide": 44,
+  "kind": "calc",
+  "prompt": "Berechne. (2,7+4,1*3):((15)/(8))",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\left(2,7+4,1\\cdot 3\\right)\\div \\frac{15}{8}"
+  ],
+  "formulaMl": [
+   "(2,7+4,1*3):((15)/(8))"
+  ],
+  "answer": "8",
+  "solution": [
+   "8"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "rechberg-6",
+  "town": "rechberg",
+  "dice": 6,
+  "slide": 45,
+  "kind": "calc",
+  "prompt": "Berechne. ((5)/(4))+((5)/(4))*(((2)^(3))-5)",
+  "promptLines": [
+   "\\text{Berechne.}",
+   "\\frac{5}{4}+\\frac{5}{4}\\cdot \\left({2}^{3}-5\\right)"
+  ],
+  "formulaMl": [
+   "((5)/(4))+((5)/(4))*(((2)^(3))-5)"
+  ],
+  "answer": "5",
+  "solution": [
+   "5"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Im Original fehlt die Lösung; hier nachgerechnet.",
+  "originalSolution": null
+ },
+ {
+  "id": "rehnenhof-1",
+  "town": "rehnenhof",
+  "dice": 1,
+  "slide": 47,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. 17+(83+59)",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "17+\\left(83+59\\right)"
+  ],
+  "formulaMl": [
+   "17+(83+59)"
+  ],
+  "answer": "159",
+  "solution": [
+   "\\text{AG+}",
+   "159"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "rehnenhof-2",
+  "town": "rehnenhof",
+  "dice": 2,
+  "slide": 48,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. ((4)/(7))+(7+((3)/(7)))",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "\\frac{4}{7}+\\left(7+\\frac{3}{7}\\right)"
+  ],
+  "formulaMl": [
+   "((4)/(7))+(7+((3)/(7)))"
+  ],
+  "answer": "8",
+  "solution": [
+   "\\text{AG+ und KG+}",
+   "8"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "rehnenhof-3",
+  "town": "rehnenhof",
+  "dice": 3,
+  "slide": 49,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. (3,6+11,8)+6,4",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "\\left(3,6+11,8\\right)+6,4"
+  ],
+  "formulaMl": [
+   "(3,6+11,8)+6,4"
+  ],
+  "answer": "21.8",
+  "solution": [
+   "\\text{AG+ und KG+}21,8"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "rehnenhof-4",
+  "town": "rehnenhof",
+  "dice": 4,
+  "slide": 50,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. -87-36-13",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "-87-36-13"
+  ],
+  "formulaMl": [
+   "-87-36-13"
+  ],
+  "answer": "-136",
+  "solution": [
+   "\\text{KG+}",
+   "-136"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "rehnenhof-5",
+  "town": "rehnenhof",
+  "dice": 5,
+  "slide": 51,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. ((4)/(5))-((1)/(4))+((1)/(5))",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "\\frac{4}{5}-\\frac{1}{4}+\\frac{1}{5}"
+  ],
+  "formulaMl": [
+   "((4)/(5))-((1)/(4))+((1)/(5))"
+  ],
+  "answer": "((3)/(4))",
+  "solution": [
+   "\\text{KG+}",
+   "\\frac{3}{4}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "rehnenhof-6",
+  "town": "rehnenhof",
+  "dice": 6,
+  "slide": 52,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. (3,4*0,2)*5",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "\\left(3,4\\cdot 0,2\\right)\\cdot 5"
+  ],
+  "formulaMl": [
+   "(3,4*0,2)*5"
+  ],
+  "answer": "3.4",
+  "solution": [
+   "\\text{AG+}",
+   "3,4"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "lindach-1",
+  "town": "lindach",
+  "dice": 1,
+  "slide": 54,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. ((5)/(3))*9,4-((5)/(3))*6,4",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "\\frac{5}{3}\\cdot 9,4-\\frac{5}{3}\\cdot 6,4"
+  ],
+  "formulaMl": [
+   "((5)/(3))*9,4-((5)/(3))*6,4"
+  ],
+  "answer": "5",
+  "solution": [
+   "\\text{DG:}\\frac{5}{3}\\cdot \\left(9,4-6,4\\right)=5"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "lindach-2",
+  "town": "lindach",
+  "dice": 2,
+  "slide": 55,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. 5,8-(4,8-17,5)",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "5,8-\\left(4,8-17,5\\right)"
+  ],
+  "formulaMl": [
+   "5,8-(4,8-17,5)"
+  ],
+  "answer": "37/2",
+  "solution": [
+   "\\text{Originallösung −16,5. Nachrechnung: 5,8 − (4,8 − 17,5) = 5,8 + 12,7 = 18,5.}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Originallösung −16,5. Nachrechnung: 5,8 − (4,8 − 17,5) = 5,8 + 12,7 = 18,5.",
+  "originalSolution": "AG+ -16,5"
+ },
+ {
+  "id": "lindach-3",
+  "town": "lindach",
+  "dice": 3,
+  "slide": 56,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. 12,5-(8,3-2,5)",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "12,5-\\left(8,3-2,5\\right)"
+  ],
+  "formulaMl": [
+   "12,5-(8,3-2,5)"
+  ],
+  "answer": "6.7",
+  "solution": [
+   "\\text{KG+ und AG+}",
+   "6,7"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "lindach-4",
+  "town": "lindach",
+  "dice": 4,
+  "slide": 57,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. ((5)/(6))*16-10*((5)/(6))",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "\\frac{5}{6}\\cdot 16-10\\cdot \\frac{5}{6}"
+  ],
+  "formulaMl": [
+   "((5)/(6))*16-10*((5)/(6))"
+  ],
+  "answer": "5",
+  "solution": [
+   "\\text{DG}5"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "lindach-5",
+  "town": "lindach",
+  "dice": 5,
+  "slide": 58,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. -((3)/(4))*(((8)/(3))-12)",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "-\\frac{3}{4}\\cdot \\left(\\frac{8}{3}-12\\right)"
+  ],
+  "formulaMl": [
+   "-((3)/(4))*(((8)/(3))-12)"
+  ],
+  "answer": "7",
+  "solution": [
+   "\\text{DG / Ausmultiplizieren}",
+   "7"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "lindach-6",
+  "town": "lindach",
+  "dice": 6,
+  "slide": 59,
+  "kind": "calc",
+  "prompt": "Berechne geschickt. 7,2*((1)/(3))+((2)/(3))*7,2",
+  "promptLines": [
+   "\\text{Berechne geschickt.}",
+   "7,2\\cdot \\frac{1}{3}+\\frac{2}{3}\\cdot 7,2"
+  ],
+  "formulaMl": [
+   "7,2*((1)/(3))+((2)/(3))*7,2"
+  ],
+  "answer": "7.2",
+  "solution": [
+   "\\text{DG}",
+   "7,2"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "mutlangen-1",
+  "town": "mutlangen",
+  "dice": 1,
+  "slide": 61,
+  "kind": "calc",
+  "prompt": "Berechne den Wert des Terms für x=6. 5*x+10*x",
+  "promptLines": [
+   "\\text{Berechne den Wert des Terms für }x=6.",
+   "5\\cdot x+10\\cdot x"
+  ],
+  "formulaMl": [
+   "Berechne den Wert des Terms für x=6.",
+   "5*x+10*x"
+  ],
+  "answer": "90",
+  "solution": [
+   "90"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "mutlangen-2",
+  "town": "mutlangen",
+  "dice": 2,
+  "slide": 62,
+  "kind": "calc",
+  "prompt": "Berechne den Wert des Terms für x=6. 5*x-x",
+  "promptLines": [
+   "\\text{Berechne den Wert des Terms für }x=6.",
+   "5\\cdot x-x"
+  ],
+  "formulaMl": [
+   "Berechne den Wert des Terms für  x=6.",
+   "5*x-x"
+  ],
+  "answer": "24",
+  "solution": [
+   "24"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "mutlangen-3",
+  "town": "mutlangen",
+  "dice": 3,
+  "slide": 63,
+  "kind": "calc",
+  "prompt": "Berechne den Wert des Terms für x=6. 4*(x-1)+6*x",
+  "promptLines": [
+   "\\text{Berechne den Wert des Terms für }x=6.",
+   "4\\cdot \\left(x-1\\right)+6\\cdot x"
+  ],
+  "formulaMl": [
+   "Berechne den Wert des Terms für  x=6.",
+   "4*(x-1)+6*x"
+  ],
+  "answer": "56",
+  "solution": [
+   "56"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "mutlangen-4",
+  "town": "mutlangen",
+  "dice": 4,
+  "slide": 64,
+  "kind": "calc",
+  "prompt": "Berechne den Wert des Terms für x=6. 5*(x-1)+3",
+  "promptLines": [
+   "\\text{Berechne den Wert des Terms für }x=6.",
+   "5\\cdot \\left(x-1\\right)+3"
+  ],
+  "formulaMl": [
+   "Berechne den Wert des Terms für  x=6.",
+   "5*(x-1)+3"
+  ],
+  "answer": "28",
+  "solution": [
+   "28"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "mutlangen-5",
+  "town": "mutlangen",
+  "dice": 5,
+  "slide": 65,
+  "kind": "calc",
+  "prompt": "Berechne den Wert des Terms für x=9. 5*x+10*x",
+  "promptLines": [
+   "\\text{Berechne den Wert des Terms für }x=9.",
+   "5\\cdot x+10\\cdot x"
+  ],
+  "formulaMl": [
+   "Berechne den Wert des Terms für  x=9.",
+   "5*x+10*x"
+  ],
+  "answer": "135",
+  "solution": [
+   "135"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "mutlangen-6",
+  "town": "mutlangen",
+  "dice": 6,
+  "slide": 66,
+  "kind": "calc",
+  "prompt": "Berechne den Wert des Terms für x=-7. 5*x-10*x",
+  "promptLines": [
+   "\\text{Berechne den Wert des Terms für }x=-7.",
+   "5\\cdot x-10\\cdot x"
+  ],
+  "formulaMl": [
+   "Berechne den Wert des Terms für  x=-7.",
+   "5*x-10*x"
+  ],
+  "answer": "35",
+  "solution": [
+   "35"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "hussenhofen-1",
+  "town": "hussenhofen",
+  "dice": 1,
+  "slide": 68,
+  "kind": "term",
+  "prompt": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
+  "promptLines": [
+   "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
+  ],
+  "formulaMl": [],
+  "answer": "5*x+75",
+  "solution": [
+   "\\text{Originallösung 62,5 + 5x. Nachrechnung: 10·x + 5·(15 − x) = 5x + 75.}"
+  ],
+  "hint": null,
+  "figure": "fig_68.png",
+  "corrected": "Originallösung 62,5 + 5x. Nachrechnung: 10·x + 5·(15 − x) = 5x + 75.",
+  "originalSolution": "62,5+5x"
+ },
+ {
+  "id": "hussenhofen-2",
+  "town": "hussenhofen",
+  "dice": 2,
+  "slide": 69,
+  "kind": "term",
+  "prompt": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
+  "promptLines": [
+   "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
+  ],
+  "formulaMl": [],
+  "answer": "150-10x",
+  "solution": [
+   "150-10x"
+  ],
+  "hint": null,
+  "figure": "fig_69.png",
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "hussenhofen-3",
+  "town": "hussenhofen",
+  "dice": 3,
+  "slide": 70,
+  "kind": "term",
+  "prompt": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
+  "promptLines": [
+   "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
+  ],
+  "formulaMl": [],
+  "answer": "7x+15",
+  "solution": [
+   "7x+15"
+  ],
+  "hint": null,
+  "figure": "fig_70.png",
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "hussenhofen-4",
+  "town": "hussenhofen",
+  "dice": 4,
+  "slide": 71,
+  "kind": "term",
+  "prompt": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
+  "promptLines": [
+   "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
+  ],
+  "formulaMl": [],
+  "answer": "16x-42",
+  "solution": [
+   "9x+7\\cdot \\left(x-6\\right)=16x-42"
+  ],
+  "hint": null,
+  "figure": "fig_71.png",
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "hussenhofen-5",
+  "town": "hussenhofen",
+  "dice": 5,
+  "slide": 72,
+  "kind": "term",
+  "prompt": "Stelle einen Term für das Volumen der Figur rechts auf und vereinfache ihn.",
+  "promptLines": [
+   "\\text{Stelle einen Term für das Volumen der Figur rechts auf und vereinfache ihn.}"
+  ],
+  "formulaMl": [],
+  "answer": "104b-224",
+  "solution": [
+   "104b-224"
+  ],
+  "hint": null,
+  "figure": "fig_72.png",
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "hussenhofen-6",
+  "town": "hussenhofen",
+  "dice": 6,
+  "slide": 73,
+  "kind": "term",
+  "prompt": "Stelle einen Term für den Oberflächeninhalt der Figur rechts auf und vereinfache ihn.",
+  "promptLines": [
+   "\\text{Stelle einen Term für den Oberflächeninhalt der Figur rechts auf und vereinfache ihn.}"
+  ],
+  "formulaMl": [],
+  "answer": "42*b+152",
+  "solution": [
+   "\\text{Mehrere Möglichkeiten für die Berechnung}\\text{Vereinfacht: }42b+152"
+  ],
+  "hint": null,
+  "figure": "fig_73.png",
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "herlighofen-1",
+  "town": "herlighofen",
+  "dice": 1,
+  "slide": 76,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((1)/(2))*x-((2)/(3))+((3)/(4))*x+((5)/(6))",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{1}{2}\\cdot x-\\frac{2}{3}+\\frac{3}{4}\\cdot x+\\frac{5}{6}"
+  ],
+  "formulaMl": [
+   "((1)/(2))*x-((2)/(3))+((3)/(4))*x+((5)/(6))"
+  ],
+  "answer": "((5)/(4))x+((1)/(6))",
+  "solution": [
+   "\\frac{5}{4}x+\\frac{1}{6}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "herlighofen-2",
+  "town": "herlighofen",
+  "dice": 2,
+  "slide": 77,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((1)/(4))*x+((3)/(7))+((1)/(8))*x-((20)/(14))",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{1}{4}\\cdot x+\\frac{3}{7}+\\frac{1}{8}\\cdot x-\\frac{20}{14}"
+  ],
+  "formulaMl": [
+   "((1)/(4))*x+((3)/(7))+((1)/(8))*x-((20)/(14))"
+  ],
+  "answer": "((3)/(8))*x-1",
+  "solution": [
+   "\\frac{3}{8}\\cdot x-1"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "herlighofen-3",
+  "town": "herlighofen",
+  "dice": 3,
+  "slide": 78,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. -1,7*x+((3)/(5))*x+((7)/(5))-2,9*x",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "-1,7\\cdot x+\\frac{3}{5}\\cdot x+\\frac{7}{5}-2,9\\cdot x"
+  ],
+  "formulaMl": [
+   "-1,7*x+((3)/(5))*x+((7)/(5))-2,9*x"
+  ],
+  "answer": "-4*x+7/5",
+  "solution": [
+   "\\text{Originallösung −3x + 7/5. Nachrechnung: (−1,7 + 0,6 − 2,9)·x = −4x, konstant 7/5.}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Originallösung −3x + 7/5. Nachrechnung: (−1,7 + 0,6 − 2,9)·x = −4x, konstant 7/5.",
+  "originalSolution": "-3*x+((7)/(5))"
+ },
+ {
+  "id": "herlighofen-4",
+  "town": "herlighofen",
+  "dice": 4,
+  "slide": 79,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((4)/(5))*x+((7)/(5))+((3)/(4))*x-1,4",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{4}{5}\\cdot x+\\frac{7}{5}+\\frac{3}{4}\\cdot x-1,4"
+  ],
+  "formulaMl": [
+   "((4)/(5))*x+((7)/(5))+((3)/(4))*x-1,4"
+  ],
+  "answer": "((31)/(20))x",
+  "solution": [
+   "\\frac{31}{20}x"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "herlighofen-5",
+  "town": "herlighofen",
+  "dice": 5,
+  "slide": 80,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. 5*y-((3)/(4))+((6)/(5))*y-((11)/(5))*y",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "5\\cdot y-\\frac{3}{4}+\\frac{6}{5}\\cdot y-\\frac{11}{5}\\cdot y"
+  ],
+  "formulaMl": [
+   "5*y-((3)/(4))+((6)/(5))*y-((11)/(5))*y"
+  ],
+  "answer": "4y-((3)/(4))",
+  "solution": [
+   "4y-\\frac{3}{4}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "herlighofen-6",
+  "town": "herlighofen",
+  "dice": 6,
+  "slide": 81,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. 14*x-0,25+1,7*x-((1)/(8))-((7)/(10))*x",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "14\\cdot x-0,25+1,7\\cdot x-\\frac{1}{8}-\\frac{7}{10}\\cdot x"
+  ],
+  "formulaMl": [
+   "14*x-0,25+1,7*x-((1)/(8))-((7)/(10))*x"
+  ],
+  "answer": "15*x-((3)/(8))",
+  "solution": [
+   "15\\cdot x-\\frac{3}{8}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bettringen-1",
+  "town": "bettringen",
+  "dice": 1,
+  "slide": 83,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((x)/(2))*3-0,5x",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{x}{2}\\cdot 3-0,5x"
+  ],
+  "formulaMl": [
+   "((x)/(2))*3-0,5x"
+  ],
+  "answer": "x",
+  "solution": [
+   "x"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bettringen-2",
+  "town": "bettringen",
+  "dice": 2,
+  "slide": 84,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((28)/(3))x:7",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{28}{3}x\\div 7"
+  ],
+  "formulaMl": [
+   "((28)/(3))x:7"
+  ],
+  "answer": "((4)/(3))x",
+  "solution": [
+   "\\frac{4}{3}x"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bettringen-3",
+  "town": "bettringen",
+  "dice": 3,
+  "slide": 85,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((x)/(16))*((8)/(5))",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{x}{16}\\cdot \\frac{8}{5}"
+  ],
+  "formulaMl": [
+   "((x)/(16))*((8)/(5))"
+  ],
+  "answer": "((x)/(10))",
+  "solution": [
+   "\\frac{x}{10}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bettringen-4",
+  "town": "bettringen",
+  "dice": 4,
+  "slide": 86,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((x)/(5))*6-((1)/(5))x",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{x}{5}\\cdot 6-\\frac{1}{5}x"
+  ],
+  "formulaMl": [
+   "((x)/(5))*6-((1)/(5))x"
+  ],
+  "answer": "x",
+  "solution": [
+   "x"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bettringen-5",
+  "town": "bettringen",
+  "dice": 5,
+  "slide": 87,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. (-4x)*2+((3x)/(7))*14",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\left(-4x\\right)\\cdot 2+\\frac{3x}{7}\\cdot 14"
+  ],
+  "formulaMl": [
+   "(-4x)*2+((3x)/(7))*14"
+  ],
+  "answer": "-2x",
+  "solution": [
+   "-2x"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bettringen-6",
+  "town": "bettringen",
+  "dice": 6,
+  "slide": 88,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((4y)/(5))+2+((6)/(5))y",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{4y}{5}+2+\\frac{6}{5}y"
+  ],
+  "formulaMl": [
+   "((4y)/(5))+2+((6)/(5))y"
+  ],
+  "answer": "2y+2",
+  "solution": [
+   "2y+2"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bargau-1",
+  "town": "bargau",
+  "dice": 1,
+  "slide": 90,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. (((1)/(2))x-4)*5+((3)/(2))x",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\left(\\frac{1}{2}x-4\\right)\\cdot 5+\\frac{3}{2}x"
+  ],
+  "formulaMl": [
+   "(((1)/(2))x-4)*5+((3)/(2))x"
+  ],
+  "answer": "4x-20",
+  "solution": [
+   "4x-20"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bargau-2",
+  "town": "bargau",
+  "dice": 2,
+  "slide": 91,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. 3,8r-2*(-0,1r+1)",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "3,8r-2\\cdot (-0,1r+1)"
+  ],
+  "formulaMl": [
+   "3,8r-2*(-0,1r+1)"
+  ],
+  "answer": "4r-2",
+  "solution": [
+   "4r-2"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bargau-3",
+  "town": "bargau",
+  "dice": 3,
+  "slide": 92,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. -((3)/(8))*(-4x-((4)/(3)))",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "-\\frac{3}{8}\\cdot \\left(-4x-\\frac{4}{3}\\right)"
+  ],
+  "formulaMl": [
+   "-((3)/(8))*(-4x-((4)/(3)))"
+  ],
+  "answer": "3/2*x+1/2",
+  "solution": [
+   "\\text{Originallösung 3/4x + 1/2. Nachrechnung: −3/8 · (−4x) = 3/2 x.}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": "Originallösung 3/4x + 1/2. Nachrechnung: −3/8 · (−4x) = 3/2 x.",
+  "originalSolution": "((3)/(4))x+((1)/(2))"
+ },
+ {
+  "id": "bargau-4",
+  "town": "bargau",
+  "dice": 4,
+  "slide": 93,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. 4y-2*(2y-5)",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "4y-2\\cdot \\left(2y-5\\right)"
+  ],
+  "formulaMl": [
+   "4y-2*(2y-5)"
+  ],
+  "answer": "10",
+  "solution": [
+   "10"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bargau-5",
+  "town": "bargau",
+  "dice": 5,
+  "slide": 94,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. s-7*(-((2)/(7))s-2)",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "s-7\\cdot \\left(-\\frac{2}{7}s-2\\right)"
+  ],
+  "formulaMl": [
+   "s-7*(-((2)/(7))s-2)"
+  ],
+  "answer": "3s+14",
+  "solution": [
+   "3s+14"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "bargau-6",
+  "town": "bargau",
+  "dice": 6,
+  "slide": 95,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((4)/(3))(-z-0,9)-2(1,9+((2)/(3))z)",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{4}{3}\\left(-z-0,9\\right)-2\\left(1,9+\\frac{2}{3}z\\right)"
+  ],
+  "formulaMl": [
+   "((4)/(3))(-z-0,9)-2(1,9+((2)/(3))z)"
+  ],
+  "answer": "-((8)/(3))z-5",
+  "solution": [
+   "-\\frac{8}{3}z-5"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "degenfeld-1",
+  "town": "degenfeld",
+  "dice": 1,
+  "slide": 97,
+  "kind": "proof",
+  "prompt": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 15x-25",
+  "promptLines": [
+   "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+   "15x-25"
+  ],
+  "formulaMl": [
+   "15x-25"
+  ],
+  "answer": null,
+  "solution": [
+   "5 oder-5\\div",
+   "5\\cdot \\left(3x-5\\right)",
+   "\\text{oder}",
+   "\\left(-5\\right)\\cdot (-3x+5)"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "degenfeld-2",
+  "town": "degenfeld",
+  "dice": 2,
+  "slide": 98,
+  "kind": "proof",
+  "prompt": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 21x-14",
+  "promptLines": [
+   "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+   "21x-14"
+  ],
+  "formulaMl": [
+   "21x-14"
+  ],
+  "answer": null,
+  "solution": [
+   "7 oder -7\\div",
+   "7\\cdot \\left(3x-2\\right)",
+   "\\text{Oder}",
+   "\\left(-7\\right)\\cdot (-3x+2)"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "degenfeld-3",
+  "town": "degenfeld",
+  "dice": 3,
+  "slide": 99,
+  "kind": "proof",
+  "prompt": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 33+22x",
+  "promptLines": [
+   "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+   "33+22x"
+  ],
+  "formulaMl": [
+   "33+22x"
+  ],
+  "answer": null,
+  "solution": [
+   "11 oder -11\\div",
+   "11\\cdot (3+2x)",
+   "\\text{oder}",
+   "\\left(-11\\right)\\cdot (-3-2x)"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "degenfeld-4",
+  "town": "degenfeld",
+  "dice": 4,
+  "slide": 100,
+  "kind": "proof",
+  "prompt": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. -17c+51",
+  "promptLines": [
+   "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+   "-17c+51"
+  ],
+  "formulaMl": [
+   "-17c+51"
+  ],
+  "answer": null,
+  "solution": [
+   "17 oder -17\\div",
+   "17\\cdot (-c+3)",
+   "\\text{oder}",
+   "\\left(-17\\right)\\cdot (c-3)"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "degenfeld-5",
+  "town": "degenfeld",
+  "dice": 5,
+  "slide": 101,
+  "kind": "proof",
+  "prompt": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. -18b-27",
+  "promptLines": [
+   "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+   "-18b-27"
+  ],
+  "formulaMl": [
+   "-18b-27"
+  ],
+  "answer": null,
+  "solution": [
+   "9 oder -9\\div",
+   "9\\cdot \\left(-2b-3\\right)",
+   "\\text{oder }",
+   "\\left(-9\\right)\\cdot \\left(2b+3\\right)"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "degenfeld-6",
+  "town": "degenfeld",
+  "dice": 6,
+  "slide": 102,
+  "kind": "proof",
+  "prompt": "Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen. 81a+153",
+  "promptLines": [
+   "\\text{Klammere eine Zahl mit möglichst großem Betrag aus, sodass keine Brüche entstehen.}",
+   "81a+153"
+  ],
+  "formulaMl": [
+   "81a+153"
+  ],
+  "answer": null,
+  "solution": [
+   "9 oder -9\\div",
+   "9\\cdot \\left(9a+17\\right)",
+   "\\text{oder }\\left(-9\\right)\\cdot (-9a-17)"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "spraitbach-1",
+  "town": "spraitbach",
+  "dice": 1,
+  "slide": 104,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((12x+6)/(3))",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{12x+6}{3}"
+  ],
+  "formulaMl": [
+   "((12x+6)/(3))"
+  ],
+  "answer": "4x+2",
+  "solution": [
+   "\\frac{3\\cdot (4x+2)}{3}=4x+2"
+  ],
+  "hint": [
+   "Denke an das Ausklammern..."
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "spraitbach-2",
+  "town": "spraitbach",
+  "dice": 2,
+  "slide": 105,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((8-16x)/(4))",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{8-16x}{4}"
+  ],
+  "formulaMl": [
+   "((8-16x)/(4))"
+  ],
+  "answer": "2-4x",
+  "solution": [
+   "\\frac{4\\cdot (2-4x)}{4}=2-4x"
+  ],
+  "hint": [
+   "Denke an das Ausklammern..."
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "spraitbach-3",
+  "town": "spraitbach",
+  "dice": 3,
+  "slide": 106,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. 5u-((18u-3)/(6))",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "5u-\\frac{18u-3}{6}"
+  ],
+  "formulaMl": [
+   "5u-((18u-3)/(6))"
+  ],
+  "answer": "2u+((1)/(2))",
+  "solution": [
+   "5u-\\frac{6\\cdot \\left(3u-\\frac{1}{2}\\right)}{6}=5u-3u+\\frac{1}{2}",
+   "=2u+\\frac{1}{2}"
+  ],
+  "hint": [
+   "Denke an das Ausklammern..."
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "spraitbach-4",
+  "town": "spraitbach",
+  "dice": 4,
+  "slide": 107,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((45w+6)/(9))-3w+((1)/(3))",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{45w+6}{9}-3w+\\frac{1}{3}"
+  ],
+  "formulaMl": [
+   "((45w+6)/(9))-3w+((1)/(3))"
+  ],
+  "answer": "2w+1",
+  "solution": [
+   "\\frac{9\\cdot \\left(5w+\\frac{2}{3}\\right)}{9}-3w+\\frac{1}{3}",
+   "=2w+1"
+  ],
+  "hint": [
+   "Denke an das Ausklammern..."
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "spraitbach-5",
+  "town": "spraitbach",
+  "dice": 5,
+  "slide": 108,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. ((14k-6)/(7))-((1)/(7))",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "\\frac{14k-6}{7}-\\frac{1}{7}"
+  ],
+  "formulaMl": [
+   "((14k-6)/(7))-((1)/(7))"
+  ],
+  "answer": "2k-1",
+  "solution": [
+   "\\frac{7\\cdot \\left(2k-\\frac{6}{7}\\right)}{7}-\\frac{1}{7}",
+   "=2k-1"
+  ],
+  "hint": [
+   "Denke an das Ausklammern..."
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "spraitbach-6",
+  "town": "spraitbach",
+  "dice": 6,
+  "slide": 109,
+  "kind": "term",
+  "prompt": "Vereinfache den Term. 7a-((1)/(4))*(8-4a)",
+  "promptLines": [
+   "\\text{Vereinfache den Term.}",
+   "7a-\\frac{1}{4}\\cdot \\left(8-4a\\right)"
+  ],
+  "formulaMl": [
+   "7a-((1)/(4))*(8-4a)"
+  ],
+  "answer": "8a-2",
+  "solution": [
+   "7a-\\frac{4\\cdot (2-a)}{4}",
+   "=8a-2"
+  ],
+  "hint": [
+   "Denke an das Ausklammern..."
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "waldstetten-1",
+  "town": "waldstetten",
+  "dice": 1,
+  "slide": 111,
+  "kind": "proof",
+  "prompt": "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. 3x-5+10",
+  "promptLines": [
+   "\\text{Setze Klammern so, dass der Term zu }3x-5\\text{ vereinfacht werden kann.}",
+   "3x-5+10"
+  ],
+  "formulaMl": [
+   "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann.",
+   "3x-5+10"
+  ],
+  "answer": null,
+  "solution": [
+   "3\\left(x-5\\right)+10=3x-15+10=3x-5"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "waldstetten-2",
+  "town": "waldstetten",
+  "dice": 2,
+  "slide": 112,
+  "kind": "proof",
+  "prompt": "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. x-3+2+2x",
+  "promptLines": [
+   "\\text{Setze Klammern so, dass der Term zu }3x-5\\text{ vereinfacht werden kann.}",
+   "x-3+2+2x"
+  ],
+  "formulaMl": [
+   "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann.",
+   "x-3+2+2x"
+  ],
+  "answer": null,
+  "solution": [
+   "x-\\left(3+2\\right)+2x=3x-5"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "waldstetten-3",
+  "town": "waldstetten",
+  "dice": 3,
+  "slide": 113,
+  "kind": "proof",
+  "prompt": "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. ((1)/(2))*10x-4-2x+3",
+  "promptLines": [
+   "\\text{Setze Klammern so, dass der Term zu }3x-5\\text{ vereinfacht werden kann.}",
+   "\\frac{1}{2}\\cdot 10x-4-2x+3"
+  ],
+  "formulaMl": [
+   "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann.",
+   "((1)/(2))*10x-4-2x+3"
+  ],
+  "answer": null,
+  "solution": [
+   "\\frac{1}{2}\\cdot \\left(10x-4\\right)-\\left(2x+3\\right)"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "waldstetten-4",
+  "town": "waldstetten",
+  "dice": 4,
+  "slide": 114,
+  "kind": "proof",
+  "prompt": "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann. 2*6x+5-3*3x+5",
+  "promptLines": [
+   "\\text{Setze Klammern so, dass der Term zu }3x-5\\text{ vereinfacht werden kann.}",
+   "2\\cdot 6x+5-3\\cdot 3x+5"
+  ],
+  "formulaMl": [
+   "Setze Klammern so, dass der Term zu 3x-5 vereinfacht werden kann.",
+   "2*6x+5-3*3x+5"
+  ],
+  "answer": null,
+  "solution": [
+   "2\\cdot (6x+5)-3\\cdot (3x+5)"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "waldstetten-5",
+  "town": "waldstetten",
+  "dice": 5,
+  "slide": 115,
+  "kind": "term",
+  "prompt": "Eine Taxifahrt hat eine Grundgebühr von 3,50€. Jeder Kilometer kostet 1,50€. Stelle einen Term für die Kosten einer Taxifahrt mit x Kilometern auf.",
+  "promptLines": [
+   "\\text{Eine Taxifahrt hat eine Grundgebühr von 3,50€. Jeder Kilometer kostet 1,50€. Stelle einen Term für die Kosten einer Taxifahrt mit }x\\text{ Kilometern auf.}"
+  ],
+  "formulaMl": [
+   "Eine Taxifahrt hat eine Grundgebühr von 3,50€. Jeder Kilometer kostet 1,50€. Stelle einen Term für die Kosten einer Taxifahrt mit x Kilometern auf."
+  ],
+  "answer": "3.5+1.5*x",
+  "solution": [
+   "3,5+1,5\\cdot x"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "waldstetten-6",
+  "town": "waldstetten",
+  "dice": 6,
+  "slide": 116,
+  "kind": "proof",
+  "prompt": "Welche Zahlen kann man für t und q einsetzen? t*(2x+ q) = -6x+12",
+  "promptLines": [
+   "\\text{Welche Zahlen kann man für }\\text{t}\\text{ und }\\text{q}\\text{ einsetzen?}",
+   "\\text{t}\\cdot (2x+ \\text{q})= -6x+12"
+  ],
+  "formulaMl": [
+   "t*(2x+ q)  = -6x+12"
+  ],
+  "answer": null,
+  "solution": [
+   "\\text{q }=-4",
+   "\\text{t }=-3"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "strassdorf-1",
+  "town": "strassdorf",
+  "dice": 1,
+  "slide": 118,
+  "kind": "term",
+  "prompt": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 2,4,6,8,10,12,...",
+  "promptLines": [
+   "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+   "2,4,6,8,10,12,\\text{...}"
+  ],
+  "formulaMl": [
+   "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben.",
+   "2,4,6,8,10,12,..."
+  ],
+  "answer": "2n",
+  "solution": [
+   "2n"
+  ],
+  "hint": [
+   "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 2 rauskommen,",
+   "Für n=2 muss 4 rauskommen, usw."
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "strassdorf-2",
+  "town": "strassdorf",
+  "dice": 2,
+  "slide": 119,
+  "kind": "term",
+  "prompt": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 4,7,10,13,16,...",
+  "promptLines": [
+   "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+   "4,7,10,13,16,..."
+  ],
+  "formulaMl": [
+   "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben.",
+   "4,7,10,13,16,..."
+  ],
+  "answer": "4+3*(n-1)",
+  "solution": [
+   "4+3\\cdot (n-1)"
+  ],
+  "hint": [
+   "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 4 rauskommen,",
+   "Für n=2 muss 7 rauskommen, usw"
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "strassdorf-3",
+  "town": "strassdorf",
+  "dice": 3,
+  "slide": 120,
+  "kind": "term",
+  "prompt": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 5,-1,-7,-13,-19,...",
+  "promptLines": [
+   "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+   "5,-1,-7,-13,-19,..."
+  ],
+  "formulaMl": [
+   "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben.",
+   "5,-1,-7,-13,-19,..."
+  ],
+  "answer": "5-6*(n-1)",
+  "solution": [
+   "5-6\\cdot (n-1)"
+  ],
+  "hint": [
+   "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 5 rauskommen,",
+   "Für n=2 muss -1 rauskommen, usw"
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "strassdorf-4",
+  "town": "strassdorf",
+  "dice": 4,
+  "slide": 121,
+  "kind": "term",
+  "prompt": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 3; 3,1; 3,2; 3,3; 3,4; ....",
+  "promptLines": [
+   "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+   "3;  3,1;   3,2;    3,3;   3,4;   ...."
+  ],
+  "formulaMl": [
+   "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben.",
+   "3;  3,1;   3,2;    3,3;   3,4;   ...."
+  ],
+  "answer": "3+0.1*(n-1)",
+  "solution": [
+   "3+0,1\\cdot (n-1)"
+  ],
+  "hint": [
+   "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 3 rauskommen,",
+   "Für n=2 muss 3,1 rauskommen, usw"
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "strassdorf-5",
+  "town": "strassdorf",
+  "dice": 5,
+  "slide": 122,
+  "kind": "term",
+  "prompt": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 19, 27, 35, 43, 51, 59, ...",
+  "promptLines": [
+   "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+   "19, 27, 35, 43, 51, 59, ..."
+  ],
+  "formulaMl": [
+   "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben.",
+   "19, 27, 35, 43, 51, 59, ..."
+  ],
+  "answer": "19+8*(n-1)",
+  "solution": [
+   "19+8\\cdot (n-1)"
+  ],
+  "hint": [
+   "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 19 rauskommen,",
+   "Für n=2 muss 27 rauskommen, usw"
+  ],
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "strassdorf-6",
+  "town": "strassdorf",
+  "dice": 6,
+  "slide": 123,
+  "kind": "term",
+  "prompt": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 0;3;6;9;12;15;18;...",
+  "promptLines": [
+   "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+   "0;3;6;9;12;15;18;..."
+  ],
+  "formulaMl": [
+   "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben.",
+   "0;3;6;9;12;15;18;..."
+  ],
+  "answer": "3*(n-1)",
+  "solution": [
+   "\\text{Originallösung 2·(n−1). Die Zahlenreihe 0, 3, 6, … hat die Differenz 3; Tipp: für n = 2 muss 3 herauskommen.}"
+  ],
+  "hint": [
+   "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 0 rauskommen,",
+   "Für n=2 muss 3 rauskommen, usw"
+  ],
+  "figure": null,
+  "corrected": "Originallösung 2·(n−1). Die Zahlenreihe 0, 3, 6, … hat die Differenz 3; Tipp: für n = 2 muss 3 herauskommen.",
+  "originalSolution": "2*(n-1)"
+ },
+ {
+  "id": "schwaebisch-1",
+  "town": "schwaebisch",
+  "dice": 1,
+  "slide": 125,
+  "kind": "proof",
+  "prompt": "Begründe: Die Summe aus einer beliebigen Zahl, dem Nachfolger dieser Zahl und dem Vorgänger der Zahl ist durch 3 teilbar.",
+  "promptLines": [
+   "\\text{Begründe: Die Summe aus einer beliebigen Zahl, dem Nachfolger dieser Zahl und dem Vorgänger der Zahl ist durch 3 teilbar.}"
+  ],
+  "formulaMl": [],
+  "answer": null,
+  "solution": [
+   "a+\\left(a+1\\right)+\\left(a-1\\right)=a+a+a=3\\cdot a\\text{ ist durch 3 teilbar für jede Zahl }a\\text{.}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "schwaebisch-2",
+  "town": "schwaebisch",
+  "dice": 2,
+  "slide": 126,
+  "kind": "proof",
+  "prompt": "Begründe: Die Summe von vier aufeinanderfolgenden Zahlen ist nicht durch 4 teilbar.",
+  "promptLines": [
+   "\\text{Begründe: Die Summe von vier aufeinanderfolgenden Zahlen ist nicht durch 4 teilbar.}"
+  ],
+  "formulaMl": [],
+  "answer": null,
+  "solution": [
+   "a+\\left(a+1\\right)+\\left(a+2\\right)+\\left(a+3\\right)=a+a+a+a+6=4a+6",
+   "\\text{Der Wert des Terms ist nicht durch 4 teilbar, da sonst jeder Summand durch 4 teilbar sein müsste. 6 ist aber nicht durch 4 teilbar.}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "schwaebisch-3",
+  "town": "schwaebisch",
+  "dice": 3,
+  "slide": 127,
+  "kind": "proof",
+  "prompt": "Begründe: Die Summe aus einer Zahl und ihrem Nachfolger ist ungerade.",
+  "promptLines": [
+   "\\text{Begründe: Die Summe aus einer Zahl und ihrem Nachfolger ist ungerade.}"
+  ],
+  "formulaMl": [],
+  "answer": null,
+  "solution": [
+   "a+\\left(a+1\\right)=2a+1",
+   "2a\\text{ ist immer eine gerade Zahl. Wenn man zu einer geraden Zahl 1 addiert, erhält man eine ungerade Zahl.}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "schwaebisch-4",
+  "town": "schwaebisch",
+  "dice": 4,
+  "slide": 128,
+  "kind": "proof",
+  "prompt": "Das Dreifache einer natürlichen Zahl wird mit ((2)/(15)) multipliziert, das Ergebnis wird verfünffacht. Zeige, dass die entstehende Zahl stets eine gerade natürliche Zahl ist.",
+  "promptLines": [
+   "\\text{Das Dreifache einer natürlichen Zahl wird mit }\\frac{2}{15}\\text{ multipliziert, das Ergebnis wird verfünffacht. Zeige, dass die entstehende Zahl stets eine gerade natürliche Zahl ist.}"
+  ],
+  "formulaMl": [
+   "Das Dreifache einer natürlichen Zahl wird mit ((2)/(15)) multipliziert, das Ergebnis wird verfünffacht. Zeige, dass die entstehende Zahl stets eine gerade natürliche Zahl ist."
+  ],
+  "answer": null,
+  "solution": [
+   "\\left(\\left(a\\cdot 3\\right)\\cdot \\frac{2}{15}\\right)\\cdot 5=a\\cdot 3\\cdot \\frac{2}{15}\\cdot 5=a\\cdot 2",
+   "\\text{Da }a\\text{ eine natürliche Zahl ist, ist }a\\cdot 2\\text{ auch eine natürliche Zahl (das Doppelte).}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "schwaebisch-5",
+  "town": "schwaebisch",
+  "dice": 5,
+  "slide": 129,
+  "kind": "proof",
+  "prompt": "Begründe, dass das Ergebnis immer die Ausgangszahl ist, wenn man eine Zahl verdreifacht, 1 subtrahiert, das Ergebnis durch 3 teilt und anschließend ((1)/(3)) addiert.",
+  "promptLines": [
+   "\\text{Begründe, dass das Ergebnis immer die Ausgangszahl ist, wenn man eine Zahl verdreifacht, 1 subtrahiert, das Ergebnis durch 3 teilt und anschließend }\\frac{1}{3}\\text{ addiert.}"
+  ],
+  "formulaMl": [
+   "Begründe, dass das Ergebnis immer die Ausgangszahl ist, wenn man eine Zahl verdreifacht, 1 subtrahiert, das Ergebnis durch 3 teilt und anschließend ((1)/(3)) addiert."
+  ],
+  "answer": null,
+  "solution": [
+   "\\frac{a\\cdot 3-1}{3}+\\frac{1}{3} =\\frac{a\\cdot 3-1+1}{3}",
+   "=\\frac{a\\cdot 3}{3}",
+   "=a"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ },
+ {
+  "id": "schwaebisch-6",
+  "town": "schwaebisch",
+  "dice": 6,
+  "slide": 130,
+  "kind": "calc",
+  "prompt": "Zu einer natürlichen Zahl wird das Dreifache und das Sechsfache der Zahl addiert. Welche Einerziffer hat die Summe?",
+  "promptLines": [
+   "\\text{Zu einer natürlichen Zahl wird das Dreifache und das Sechsfache der Zahl addiert. Welche }\\text{Einerziffer}\\text{ hat die Summe?}"
+  ],
+  "formulaMl": [],
+  "answer": "0",
+  "solution": [
+   "a+3a+6a=10a",
+   "\\text{Somit hat die Zahl immer die }0\\text{ als }\\text{Einerziffer}\\text{.}"
+  ],
+  "hint": null,
+  "figure": null,
+  "corrected": null,
+  "originalSolution": null
+ }
+]

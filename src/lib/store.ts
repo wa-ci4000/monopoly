@@ -1,0 +1,45 @@
+import type { GameState } from '../engine/game';
+
+/** Einfache Speicherung im Gerät (localStorage). Fehler werden still ignoriert. */
+
+export const KEY_LEAGUE = 'mm.league.v1';
+export const KEY_ACTIVE = 'mm.activeGame.v1';
+
+export interface GameSetup {
+  players: { name: string; color: string; leagueId?: string }[];
+  durationMs: number;
+  questionMs: number;
+  matchId?: string;
+}
+
+export interface ActiveGame {
+  setup: GameSetup;
+  state: GameState;
+}
+
+export function load<T>(key: string, fallback: T): T {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? (JSON.parse(raw) as T) : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+export function save(key: string, value: unknown): void {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    /* Speicher voll oder gesperrt: Spiel läuft trotzdem weiter */
+  }
+}
+
+export function remove(key: string): void {
+  try {
+    localStorage.removeItem(key);
+  } catch {
+    /* ignorieren */
+  }
+}
+
+export const PLAYER_COLORS = ['#d81b60', '#00897b', '#5e35b1', '#6d4c41'];

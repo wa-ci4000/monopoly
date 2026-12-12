@@ -1,0 +1,73 @@
+[
+ {
+  "slide": 10,
+  "text": "Heute ist dein Glückstag! Du erhältst ein Leben.",
+  "effect": {
+   "type": "life",
+   "amount": 1
+  },
+  "dice": [
+   6,
+   11
+  ]
+ },
+ {
+  "slide": 5,
+  "text": "Gehe 3 Felder zurück!",
+  "effect": {
+   "type": "back",
+   "steps": 3
+  },
+  "dice": [
+   1,
+   7,
+   12
+  ]
+ },
+ {
+  "slide": 6,
+  "text": "Rücke vor bis Schwäbisch Gmünd!",
+  "effect": {
+   "type": "goto",
+   "target": "schwaebisch"
+  },
+  "dice": [
+   2,
+   9
+  ]
+ },
+ {
+  "slide": 7,
+  "text": "Gehe in das Gefängnis. Begib dich direkt dorthin, ziehe nicht über Los und nehme kein Leben ein.",
+  "effect": {
+   "type": "jail"
+  },
+  "dice": [
+   3,
+   8
+  ]
+ },
+ {
+  "slide": 8,
+  "text": "Gehe 3 Felder zurück!",
+  "effect": {
+   "type": "back",
+   "steps": 3
+  },
+  "dice": [
+   4
+  ]
+ },
+ {
+  "slide": 9,
+  "text": "Rücke vor bis Hussenhofen!",
+  "effect": {
+   "type": "goto",
+   "target": "hussenhofen"
+  },
+  "dice": [
+   5,
+   10
+  ]
+ }
+]
