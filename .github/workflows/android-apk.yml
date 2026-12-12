@@ -1,8 +1,8 @@
 name: Android-APK bauen
 
-# Baut bei jedem Push auf main, bei Pull Requests und manuell (Actions -> Run workflow)
-# ein Debug-APK zum Testen. Das APK liegt danach als Artefakt "mathe-monopoly-debug-apk"
-# zum Download bereit.
+# Baut bei jedem Push auf main ein Debug-APK zum Testen und veröffentlicht es als
+# GitHub-Release (Reiter "Releases" im Repo und in der GitHub-App). Pull Requests bauen
+# nur das APK, veröffentlichen aber nichts.
 on:
   push:
     branches: [main]
@@ -31,10 +31,12 @@ jobs:
         run: npm run check
 
   apk:
-    name: Debug-APK bauen
+    name: Debug-APK bauen und veröffentlichen
     needs: test
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -62,10 +64,29 @@ jobs:
       - name: Debug-APK bauen
         working-directory: android
         run: ./gradlew assembleDebug --no-daemon --stacktrace
-      - name: APK als Artefakt hochladen
+      - name: APK-Datei benennen
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk "mathe-monopoly-build-${{ github.run_number }}.apk"
+          ls -la mathe-monopoly-build-*.apk
+
+      - name: Release mit APK veröffentlichen
+        if: github.event_name != 'pull_request'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: "Debug-Build #${{ github.run_number }} (Mathe-Monopoly)"
+          body: |
+            Test-Version (Debug-APK) des Commits ${{ github.sha }}.
+            Installation: APK auf das Android-Gerät laden und öffnen. Dafür muss die Installation aus unbekannten Quellen erlaubt sein.
+          files: mathe-monopoly-build-${{ github.run_number }}.apk
+          prerelease: true
+          fail_on_unmatched_files: true
+          make_latest: true
+
+      - name: APK als Artefakt (Fallback, nur bei manuellen Läufen)
+        if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@v4
         with:
           name: mathe-monopoly-debug-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
-          if-no-files-found: error
+          path: mathe-monopoly-build-*.apk
           retention-days: 14
