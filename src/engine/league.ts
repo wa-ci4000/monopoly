@@ -11,6 +11,7 @@ export interface LeaguePlayer {
 export interface MatchResult {
   lives: Record<string, number>; // Spieler-ID -> Leben am Spielende
   playedAt: string; // ISO-Datum
+  reportedBy?: string; // Spieler-ID, der das Ergebnis eingetragen hat (Online-Liga)
   correct: Record<string, number>;
   wrong: Record<string, number>;
 }
@@ -32,6 +33,7 @@ export interface League {
   gameMinutes: number;
   questionSeconds: number;
   createdAt: string;
+  themen?: string[]; // ausgewählte Themen für die Ligaspiele
 }
 
 export interface TableRow {

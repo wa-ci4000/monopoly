@@ -56,10 +56,11 @@ export interface GameState {
   log: LogEntry[];
   logSeq: number;
   winnerIds: number[];
+  deck: Record<string, string[]>; // Ort-ID -> 6 Aufgaben-IDs (Würfel 1-6)
 }
 
 export type Action =
-  | { type: 'start'; players: { name: string; color: string }[]; durationMs: number; questionMs: number; now: number }
+  | { type: 'start'; players: { name: string; color: string }[]; durationMs: number; questionMs: number; now: number; deck?: Record<string, string[]> }
   | { type: 'roll'; value: number }
   | { type: 'arrive' }
   | { type: 'chooseBuy'; accept: boolean }
@@ -83,6 +84,7 @@ export function initialState(): GameState {
     log: [],
     logSeq: 0,
     winnerIds: [],
+    deck: {},
   };
 }
 
@@ -189,6 +191,7 @@ export function reduce(s: GameState, a: Action): GameState {
         questionMs: a.questionMs,
         endsAt: a.now + a.durationMs,
         turn: 1,
+        deck: a.deck ?? {},
       };
       return addLog(st, `Spiel gestartet. Jeder hat ${START_LIVES} Leben.`, 'info');
     }

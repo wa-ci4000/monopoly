@@ -1,5 +1,7 @@
 import { useEffect, useReducer, useRef, useState } from 'react';
-import { ring, townById } from '../data/board';
+import { ring, townById, towns } from '../data/board';
+import { aufgabeById } from '../data/aufgaben';
+import { buildDeck } from '../engine/deck';
 import { reduce, initialState, type GameState, type Action } from '../engine/game';
 import { Board } from '../components/Board';
 import { PlayerPanel } from '../components/PlayerPanel';
@@ -43,6 +45,7 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
       durationMs: setup.durationMs,
       questionMs: setup.questionMs,
       now: Date.now(),
+      deck: buildDeck(towns.map((t) => t.id), setup.themen ?? null),
     });
   }, [resume, setup]);
 
@@ -207,6 +210,7 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
         <QuestionModal
           key={`${phase.q.townId}-${phase.q.answered}-${phase.q.die}`}
           q={phase.q}
+          aufgabe={aufgabeById(state.deck[phase.q.townId][phase.q.die - 1])}
           questionMs={state.questionMs}
           playerName={cur.name}
           onResult={(r: AnswerResult) => dispatch({ type: 'answer', result: r })}

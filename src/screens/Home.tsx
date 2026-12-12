@@ -4,11 +4,12 @@ import { Rules } from '../components/Rules';
 interface Props {
   onNew: () => void;
   onLeague: () => void;
+  onOnline: () => void;
   onResume?: () => void;
   leagueName?: string;
 }
 
-export function Home({ onNew, onLeague, onResume, leagueName }: Props) {
+export function Home({ onNew, onLeague, onOnline, onResume, leagueName }: Props) {
   const [rules, setRules] = useState(false);
   return (
     <div className="home">
@@ -25,6 +26,7 @@ export function Home({ onNew, onLeague, onResume, leagueName }: Props) {
         <button className="btn btn-secondary btn-big" onClick={onLeague}>
           Liga{leagueName ? `: ${leagueName}` : ''}
         </button>
+        <button className="btn btn-secondary btn-big" onClick={onOnline}>Online-Liga (geschlossen)</button>
         <button className="btn btn-ghost" onClick={() => setRules(true)}>Spielregeln</button>
       </div>
       <footer className="muted small">Pass-and-Play auf einem Gerät · 2 bis 4 Spieler</footer>

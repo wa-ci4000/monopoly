@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import { PLAYER_COLORS, type GameSetup } from '../lib/store';
+import { themen as alleThemen } from '../data/aufgaben';
+import { ThemenAuswahl } from '../components/ThemenAuswahl';
 
 interface Props {
   onStart: (setup: GameSetup) => void;
@@ -14,8 +16,9 @@ export function NewGame({ onStart, onBack }: Props) {
   const [names, setNames] = useState(['Spieler 1', 'Spieler 2', 'Spieler 3', 'Spieler 4']);
   const [minutes, setMinutes] = useState(25);
   const [seconds, setSeconds] = useState(60);
+  const [themenSel, setThemenSel] = useState<string[]>(alleThemen.map((t) => t.thema));
 
-  const valid = names.slice(0, count).every((n) => n.trim().length > 0);
+  const valid = names.slice(0, count).every((n) => n.trim().length > 0) && themenSel.length > 0;
 
   return (
     <div className="screen">
@@ -46,6 +49,8 @@ export function NewGame({ onStart, onBack }: Props) {
         ))}
       </section>
 
+      <ThemenAuswahl value={themenSel} onChange={setThemenSel} />
+
       <section className="panel">
         <h3>Zeitlimit</h3>
         <label className="field-row">
@@ -70,6 +75,7 @@ export function NewGame({ onStart, onBack }: Props) {
             players: names.slice(0, count).map((n, i) => ({ name: n.trim(), color: PLAYER_COLORS[i] })),
             durationMs: minutes * 60_000,
             questionMs: seconds * 1000,
+            themen: themenSel,
           })
         }
       >

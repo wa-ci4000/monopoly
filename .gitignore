@@ -10,3 +10,5 @@ android/local.properties
 android/.idea/
 android/app/src/main/assets/
 android/app/src/main/assets/public/
+# Liga-Server: lokale Datenbank (enthält Passwort-Hashes)
+server/data/

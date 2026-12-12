@@ -1,0 +1,3186 @@
+{
+ "version": 1,
+ "klasse": 7,
+ "bildungsplan": "Bildungsplan Gymnasium Baden-Württemberg 2016 (Leitideen)",
+ "hinweis": "Kapitelnamen des Lambacher Schweizers noch offen (Feld kapitel). Unterthemen sind Arbeitstitel.",
+ "aufgaben": [
+  {
+   "id": "P12",
+   "quelle": "Terme-Monopoly, Folie 12 (zimmern, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche und Dezimalzahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. 0,4+((1)/(5))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "0,4+\\frac{1}{5}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((3)/(5))",
+   "loesungTex": [
+    "0,6\\text{ oder }\\frac{3}{5}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P13",
+   "quelle": "Terme-Monopoly, Folie 13 (zimmern, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche und Dezimalzahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. 2,5 :((5)/(6))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "2,5 \\div \\frac{5}{6}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3",
+   "loesungTex": [
+    "3"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung fehlte (nachgerechnet)"
+  },
+  {
+   "id": "P14",
+   "quelle": "Terme-Monopoly, Folie 14 (zimmern, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche und Dezimalzahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((1)/(8))*1,6",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{1}{8}\\cdot 1,6"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((1)/(5))",
+   "loesungTex": [
+    "0,2\\text{ oder }\\frac{1}{5}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P15",
+   "quelle": "Terme-Monopoly, Folie 15 (zimmern, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche und Dezimalzahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. 0,0032:0,008",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "0,0032\\div 0,008"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "0.4",
+   "loesungTex": [
+    "0,4"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P16",
+   "quelle": "Terme-Monopoly, Folie 16 (zimmern, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche und Dezimalzahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. 3200:0,4",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "3200\\div 0,4"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "8000",
+   "loesungTex": [
+    "8000"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P17",
+   "quelle": "Terme-Monopoly, Folie 17 (zimmern, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche und Dezimalzahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((2)/(3)):((3)/(2))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{2}{3}\\div \\frac{3}{2}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((4)/(9))",
+   "loesungTex": [
+    "\\frac{4}{9}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P19",
+   "quelle": "Terme-Monopoly, Folie 19 (grossdeinbach, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Addiere -((2)/(3)) und -0,4.",
+   "aufgabeTex": [
+    "\\text{Addiere }-\\frac{2}{3}\\text{ und }-0,4\\text{. }"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "-((16)/(15))",
+   "loesungTex": [
+    "-\\frac{16}{15}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P20",
+   "quelle": "Terme-Monopoly, Folie 20 (grossdeinbach, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Subtrahiere -((2)/(5)) von -1,25.",
+   "aufgabeTex": [
+    "\\text{Subtrahiere }-\\frac{2}{5}\\text{ von }-1,25\\text{.}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "-0.85",
+   "loesungTex": [
+    "-0,85"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P21",
+   "quelle": "Terme-Monopoly, Folie 21 (grossdeinbach, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Bilde das Produkt von 2,4 und ((5)/(6)).",
+   "aufgabeTex": [
+    "\\text{Bilde das Produkt von }2,4\\text{ und }\\frac{5}{6}\\text{.}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2",
+   "loesungTex": [
+    "2"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung fehlte (nachgerechnet)"
+  },
+  {
+   "id": "P22",
+   "quelle": "Terme-Monopoly, Folie 22 (grossdeinbach, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Dividiere ((9)/(10)) durch 0,3.",
+   "aufgabeTex": [
+    "\\text{Dividiere }\\frac{9}{10}\\text{ durch }0,3\\text{.}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3",
+   "loesungTex": [
+    "3"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung fehlte (nachgerechnet)"
+  },
+  {
+   "id": "P23",
+   "quelle": "Terme-Monopoly, Folie 23 (grossdeinbach, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Subtrahiere -((2)/(7)) von ((23)/(14)).",
+   "aufgabeTex": [
+    "\\text{Subtrahiere }-\\frac{2}{7}\\text{ von }\\frac{23}{14}\\text{.}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((27)/(14))",
+   "loesungTex": [
+    "\\frac{27}{14}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P24",
+   "quelle": "Terme-Monopoly, Folie 24 (grossdeinbach, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Multipliziere 0,2 zum Quotienten aus 3 und 5.",
+   "aufgabeTex": [
+    "\\text{Multipliziere }0,2\\text{ zum Quotienten aus }3\\text{ und }5\\text{.}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((3)/(25))",
+   "loesungTex": [
+    "0,2\\cdot \\frac{3}{5}=\\frac{3}{25}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P26",
+   "quelle": "Terme-Monopoly, Folie 26 (durlangen, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((11)/(8))-((3)/(8))+((5)/(8))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{11}{8}-\\frac{3}{8}+\\frac{5}{8}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((13)/(8))",
+   "loesungTex": [
+    "\\frac{13}{8}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P27",
+   "quelle": "Terme-Monopoly, Folie 27 (durlangen, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((3)/(7))*7*((2)/(3))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{3}{7}\\cdot 7\\cdot \\frac{2}{3}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2",
+   "loesungTex": [
+    "2"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung fehlte (nachgerechnet)"
+  },
+  {
+   "id": "P28",
+   "quelle": "Terme-Monopoly, Folie 28 (durlangen, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((1)/(2))-((7)/(4))+((5)/(4))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{1}{2}-\\frac{7}{4}+\\frac{5}{4}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "0",
+   "loesungTex": [
+    "\\text{0}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P29",
+   "quelle": "Terme-Monopoly, Folie 29 (durlangen, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((3)/(2))-((3)/(5))-((7)/(10))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{3}{2}-\\frac{3}{5}-\\frac{7}{10}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((1)/(5))",
+   "loesungTex": [
+    "\\frac{1}{5}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P30",
+   "quelle": "Terme-Monopoly, Folie 30 (durlangen, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((2)/(3))+4*((5)/(6))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{2}{3}+4\\cdot \\frac{5}{6}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "4",
+   "loesungTex": [
+    "4"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung fehlte (nachgerechnet)"
+  },
+  {
+   "id": "P31",
+   "quelle": "Terme-Monopoly, Folie 31 (durlangen, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((7)/(5))-((3)/(5))-((3)/(5))-((1)/(10))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{7}{5}-\\frac{3}{5}-\\frac{3}{5}-\\frac{1}{10}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((1)/(10))",
+   "loesungTex": [
+    "\\frac{1}{10}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P33",
+   "quelle": "Terme-Monopoly, Folie 33 (alfdorf, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Klammern und Vorzeichen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((3)/(5))*(((3)/(2))+((7)/(2)))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{3}{5}\\cdot \\left(\\frac{3}{2}+\\frac{7}{2}\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3",
+   "loesungTex": [
+    "\\text{Originallösung 6/5. Nachrechnung: 3/5 · (3/2 + 7/2) = 3/5 · 5 = 3.}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung korrigiert"
+  },
+  {
+   "id": "P34",
+   "quelle": "Terme-Monopoly, Folie 34 (alfdorf, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Klammern und Vorzeichen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((18)/(7)):(((5)/(7))+((4)/(7)))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{18}{7}\\div \\left(\\frac{5}{7}+\\frac{4}{7}\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2",
+   "loesungTex": [
+    "2"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung fehlte (nachgerechnet)"
+  },
+  {
+   "id": "P35",
+   "quelle": "Terme-Monopoly, Folie 35 (alfdorf, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Klammern und Vorzeichen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. 5*((8)/(5))-((7)/(5))*10",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "5\\cdot \\frac{8}{5}-\\frac{7}{5}\\cdot 10"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "-6",
+   "loesungTex": [
+    "-6"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P36",
+   "quelle": "Terme-Monopoly, Folie 36 (alfdorf, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Klammern und Vorzeichen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. -5-4*(-2)",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "-5-4\\cdot (-2)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3",
+   "loesungTex": [
+    "3"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung fehlte (nachgerechnet)"
+  },
+  {
+   "id": "P37",
+   "quelle": "Terme-Monopoly, Folie 37 (alfdorf, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Klammern und Vorzeichen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. (((3)/(5))-((1)/(5))*3)*(-11)",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\left(\\frac{3}{5}-\\frac{1}{5}\\cdot 3\\right)\\cdot \\left(-11\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "0",
+   "loesungTex": [
+    "0"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P38",
+   "quelle": "Terme-Monopoly, Folie 38 (alfdorf, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Klammern und Vorzeichen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. 4,3-0,1*(-7)+7",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "4,3-0,1\\cdot \\left(-7\\right)+7"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "12",
+   "loesungTex": [
+    "12"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P40",
+   "quelle": "Terme-Monopoly, Folie 40 (rechberg, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. -1,2-((2)^(2))*(2,7-((3)/(2)))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "-1,2-{2}^{2}\\cdot \\left(2,7-\\frac{3}{2}\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "-6",
+   "loesungTex": [
+    "-6"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P41",
+   "quelle": "Terme-Monopoly, Folie 41 (rechberg, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((4)/(3))*5+3*(((((4)/(3))))^(2))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{4}{3}\\cdot 5+3\\cdot {\\left(\\frac{4}{3}\\right)}^{2}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "12",
+   "loesungTex": [
+    "\\frac{36}{3}=12"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P42",
+   "quelle": "Terme-Monopoly, Folie 42 (rechberg, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((((((3)/(2))))^(2))-((2)/(3)))*(12,5-((1)/(2)))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\left({\\left(\\frac{3}{2}\\right)}^{2}-\\frac{2}{3}\\right)\\cdot \\left(12,5-\\frac{1}{2}\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "19",
+   "loesungTex": [
+    "\\text{Originallösung 15. Nachrechnung: (9/4 − 2/3) · (25/2 − 1/2) = 19/12 · 12 = 19.}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung korrigiert"
+  },
+  {
+   "id": "P43",
+   "quelle": "Terme-Monopoly, Folie 43 (rechberg, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((3)/(7))*(((37)/(3))-((1)/(6))*((2)^(5)))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{3}{7}\\cdot \\left(\\frac{37}{3}-\\frac{1}{6}\\cdot {2}^{5}\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3",
+   "loesungTex": [
+    "3"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung fehlte (nachgerechnet)"
+  },
+  {
+   "id": "P44",
+   "quelle": "Terme-Monopoly, Folie 44 (rechberg, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. (2,7+4,1*3):((15)/(8))",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\left(2,7+4,1\\cdot 3\\right)\\div \\frac{15}{8}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "8",
+   "loesungTex": [
+    "8"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P45",
+   "quelle": "Terme-Monopoly, Folie 45 (rechberg, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne. ((5)/(4))+((5)/(4))*(((2)^(3))-5)",
+   "aufgabeTex": [
+    "\\text{Berechne.}",
+    "\\frac{5}{4}+\\frac{5}{4}\\cdot \\left({2}^{3}-5\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "5",
+   "loesungTex": [
+    "5"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung fehlte (nachgerechnet)"
+  },
+  {
+   "id": "P47",
+   "quelle": "Terme-Monopoly, Folie 47 (rehnenhof, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – geschickt rechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. 17+(83+59)",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "17+\\left(83+59\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "159",
+   "loesungTex": [
+    "\\text{AG+}",
+    "159"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P48",
+   "quelle": "Terme-Monopoly, Folie 48 (rehnenhof, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – geschickt rechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. ((4)/(7))+(7+((3)/(7)))",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "\\frac{4}{7}+\\left(7+\\frac{3}{7}\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "8",
+   "loesungTex": [
+    "\\text{AG+ und KG+}",
+    "8"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P49",
+   "quelle": "Terme-Monopoly, Folie 49 (rehnenhof, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – geschickt rechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. (3,6+11,8)+6,4",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "\\left(3,6+11,8\\right)+6,4"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "21.8",
+   "loesungTex": [
+    "\\text{AG+ und KG+}21,8"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P50",
+   "quelle": "Terme-Monopoly, Folie 50 (rehnenhof, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – geschickt rechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. -87-36-13",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "-87-36-13"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "-136",
+   "loesungTex": [
+    "\\text{KG+}",
+    "-136"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P51",
+   "quelle": "Terme-Monopoly, Folie 51 (rehnenhof, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – geschickt rechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. ((4)/(5))-((1)/(4))+((1)/(5))",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "\\frac{4}{5}-\\frac{1}{4}+\\frac{1}{5}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((3)/(4))",
+   "loesungTex": [
+    "\\text{KG+}",
+    "\\frac{3}{4}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P52",
+   "quelle": "Terme-Monopoly, Folie 52 (rehnenhof, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – geschickt rechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. (3,4*0,2)*5",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "\\left(3,4\\cdot 0,2\\right)\\cdot 5"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3.4",
+   "loesungTex": [
+    "\\text{AG+}",
+    "3,4"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P54",
+   "quelle": "Terme-Monopoly, Folie 54 (lindach, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – Distributivgesetz",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. ((5)/(3))*9,4-((5)/(3))*6,4",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "\\frac{5}{3}\\cdot 9,4-\\frac{5}{3}\\cdot 6,4"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "5",
+   "loesungTex": [
+    "\\text{DG:}\\frac{5}{3}\\cdot \\left(9,4-6,4\\right)=5"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P55",
+   "quelle": "Terme-Monopoly, Folie 55 (lindach, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – Distributivgesetz",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. 5,8-(4,8-17,5)",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "5,8-\\left(4,8-17,5\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "37/2",
+   "loesungTex": [
+    "\\text{Originallösung −16,5. Nachrechnung: 5,8 − (4,8 − 17,5) = 5,8 + 12,7 = 18,5.}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung korrigiert"
+  },
+  {
+   "id": "P56",
+   "quelle": "Terme-Monopoly, Folie 56 (lindach, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – Distributivgesetz",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. 12,5-(8,3-2,5)",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "12,5-\\left(8,3-2,5\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "6.7",
+   "loesungTex": [
+    "\\text{KG+ und AG+}",
+    "6,7"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P57",
+   "quelle": "Terme-Monopoly, Folie 57 (lindach, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – Distributivgesetz",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. ((5)/(6))*16-10*((5)/(6))",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "\\frac{5}{6}\\cdot 16-10\\cdot \\frac{5}{6}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "5",
+   "loesungTex": [
+    "\\text{DG}5"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P58",
+   "quelle": "Terme-Monopoly, Folie 58 (lindach, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – Distributivgesetz",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. -((3)/(4))*(((8)/(3))-12)",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "-\\frac{3}{4}\\cdot \\left(\\frac{8}{3}-12\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "7",
+   "loesungTex": [
+    "\\text{DG / Ausmultiplizieren}",
+    "7"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P59",
+   "quelle": "Terme-Monopoly, Folie 59 (lindach, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – Distributivgesetz",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne geschickt. 7,2*((1)/(3))+((2)/(3))*7,2",
+   "aufgabeTex": [
+    "\\text{Berechne geschickt.}",
+    "7,2\\cdot \\frac{1}{3}+\\frac{2}{3}\\cdot 7,2"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "7.2",
+   "loesungTex": [
+    "\\text{DG}",
+    "7,2"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P61",
+   "quelle": "Terme-Monopoly, Folie 61 (mutlangen, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Werte berechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne den Wert des Terms für x=6. 5*x+10*x",
+   "aufgabeTex": [
+    "\\text{Berechne den Wert des Terms für }x=6.",
+    "5\\cdot x+10\\cdot x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "90",
+   "loesungTex": [
+    "90"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P62",
+   "quelle": "Terme-Monopoly, Folie 62 (mutlangen, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Werte berechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne den Wert des Terms für x=6. 5*x-x",
+   "aufgabeTex": [
+    "\\text{Berechne den Wert des Terms für }x=6.",
+    "5\\cdot x-x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "24",
+   "loesungTex": [
+    "24"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P63",
+   "quelle": "Terme-Monopoly, Folie 63 (mutlangen, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Werte berechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne den Wert des Terms für x=6. 4*(x-1)+6*x",
+   "aufgabeTex": [
+    "\\text{Berechne den Wert des Terms für }x=6.",
+    "4\\cdot \\left(x-1\\right)+6\\cdot x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "56",
+   "loesungTex": [
+    "56"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P64",
+   "quelle": "Terme-Monopoly, Folie 64 (mutlangen, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Werte berechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne den Wert des Terms für x=6. 5*(x-1)+3",
+   "aufgabeTex": [
+    "\\text{Berechne den Wert des Terms für }x=6.",
+    "5\\cdot \\left(x-1\\right)+3"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "28",
+   "loesungTex": [
+    "28"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P65",
+   "quelle": "Terme-Monopoly, Folie 65 (mutlangen, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Werte berechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne den Wert des Terms für x=9. 5*x+10*x",
+   "aufgabeTex": [
+    "\\text{Berechne den Wert des Terms für }x=9.",
+    "5\\cdot x+10\\cdot x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "135",
+   "loesungTex": [
+    "135"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P66",
+   "quelle": "Terme-Monopoly, Folie 66 (mutlangen, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Werte berechnen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne den Wert des Terms für x=-7. 5*x-10*x",
+   "aufgabeTex": [
+    "\\text{Berechne den Wert des Terms für }x=-7.",
+    "5\\cdot x-10\\cdot x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "35",
+   "loesungTex": [
+    "35"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P68",
+   "quelle": "Terme-Monopoly, Folie 68 (hussenhofen, Würfel 1)",
+   "leitidee": "Raum und Form",
+   "thema": "Flächen- und Körperterme aufstellen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
+   ],
+   "figur": "fig_68.png",
+   "formel": null,
+   "antwort": "5*x+75",
+   "loesungTex": [
+    "\\text{Originallösung 62,5 + 5x. Nachrechnung: 10·x + 5·(15 − x) = 5x + 75.}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung korrigiert"
+  },
+  {
+   "id": "P69",
+   "quelle": "Terme-Monopoly, Folie 69 (hussenhofen, Würfel 2)",
+   "leitidee": "Raum und Form",
+   "thema": "Flächen- und Körperterme aufstellen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
+   ],
+   "figur": "fig_69.png",
+   "formel": null,
+   "antwort": "150-10x",
+   "loesungTex": [
+    "150-10x"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P70",
+   "quelle": "Terme-Monopoly, Folie 70 (hussenhofen, Würfel 3)",
+   "leitidee": "Raum und Form",
+   "thema": "Flächen- und Körperterme aufstellen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
+   ],
+   "figur": "fig_70.png",
+   "formel": null,
+   "antwort": "7x+15",
+   "loesungTex": [
+    "7x+15"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P71",
+   "quelle": "Terme-Monopoly, Folie 71 (hussenhofen, Würfel 4)",
+   "leitidee": "Raum und Form",
+   "thema": "Flächen- und Körperterme aufstellen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
+   ],
+   "figur": "fig_71.png",
+   "formel": null,
+   "antwort": "16x-42",
+   "loesungTex": [
+    "9x+7\\cdot \\left(x-6\\right)=16x-42"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P72",
+   "quelle": "Terme-Monopoly, Folie 72 (hussenhofen, Würfel 5)",
+   "leitidee": "Raum und Form",
+   "thema": "Volumen und Oberfläche von Körpern",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle einen Term für das Volumen der Figur rechts auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "\\text{Stelle einen Term für das Volumen der Figur rechts auf und vereinfache ihn.}"
+   ],
+   "figur": "fig_72.png",
+   "formel": null,
+   "antwort": "104b-224",
+   "loesungTex": [
+    "104b-224"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P73",
+   "quelle": "Terme-Monopoly, Folie 73 (hussenhofen, Würfel 6)",
+   "leitidee": "Raum und Form",
+   "thema": "Volumen und Oberfläche von Körpern",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle einen Term für den Oberflächeninhalt der Figur rechts auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "\\text{Stelle einen Term für den Oberflächeninhalt der Figur rechts auf und vereinfache ihn.}"
+   ],
+   "figur": "fig_73.png",
+   "formel": null,
+   "antwort": "42*b+152",
+   "loesungTex": [
+    "\\text{Mehrere Möglichkeiten für die Berechnung}\\text{Vereinfacht: }42b+152"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P76",
+   "quelle": "Terme-Monopoly, Folie 76 (herlighofen, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – zusammenfassen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((1)/(2))*x-((2)/(3))+((3)/(4))*x+((5)/(6))",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{1}{2}\\cdot x-\\frac{2}{3}+\\frac{3}{4}\\cdot x+\\frac{5}{6}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((5)/(4))x+((1)/(6))",
+   "loesungTex": [
+    "\\frac{5}{4}x+\\frac{1}{6}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P77",
+   "quelle": "Terme-Monopoly, Folie 77 (herlighofen, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – zusammenfassen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((1)/(4))*x+((3)/(7))+((1)/(8))*x-((20)/(14))",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{1}{4}\\cdot x+\\frac{3}{7}+\\frac{1}{8}\\cdot x-\\frac{20}{14}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((3)/(8))*x-1",
+   "loesungTex": [
+    "\\frac{3}{8}\\cdot x-1"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P78",
+   "quelle": "Terme-Monopoly, Folie 78 (herlighofen, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – zusammenfassen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. -1,7*x+((3)/(5))*x+((7)/(5))-2,9*x",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "-1,7\\cdot x+\\frac{3}{5}\\cdot x+\\frac{7}{5}-2,9\\cdot x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "-4*x+7/5",
+   "loesungTex": [
+    "\\text{Originallösung −3x + 7/5. Nachrechnung: (−1,7 + 0,6 − 2,9)·x = −4x, konstant 7/5.}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung korrigiert"
+  },
+  {
+   "id": "P79",
+   "quelle": "Terme-Monopoly, Folie 79 (herlighofen, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – zusammenfassen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((4)/(5))*x+((7)/(5))+((3)/(4))*x-1,4",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{4}{5}\\cdot x+\\frac{7}{5}+\\frac{3}{4}\\cdot x-1,4"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((31)/(20))x",
+   "loesungTex": [
+    "\\frac{31}{20}x"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P80",
+   "quelle": "Terme-Monopoly, Folie 80 (herlighofen, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – zusammenfassen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. 5*y-((3)/(4))+((6)/(5))*y-((11)/(5))*y",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "5\\cdot y-\\frac{3}{4}+\\frac{6}{5}\\cdot y-\\frac{11}{5}\\cdot y"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "4y-((3)/(4))",
+   "loesungTex": [
+    "4y-\\frac{3}{4}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P81",
+   "quelle": "Terme-Monopoly, Folie 81 (herlighofen, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – zusammenfassen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. 14*x-0,25+1,7*x-((1)/(8))-((7)/(10))*x",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "14\\cdot x-0,25+1,7\\cdot x-\\frac{1}{8}-\\frac{7}{10}\\cdot x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "15*x-((3)/(8))",
+   "loesungTex": [
+    "15\\cdot x-\\frac{3}{8}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P83",
+   "quelle": "Terme-Monopoly, Folie 83 (bettringen, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Brüchen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((x)/(2))*3-0,5x",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{x}{2}\\cdot 3-0,5x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "x",
+   "loesungTex": [
+    "x"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P84",
+   "quelle": "Terme-Monopoly, Folie 84 (bettringen, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Brüchen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((28)/(3))x:7",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{28}{3}x\\div 7"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((4)/(3))x",
+   "loesungTex": [
+    "\\frac{4}{3}x"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P85",
+   "quelle": "Terme-Monopoly, Folie 85 (bettringen, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Brüchen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((x)/(16))*((8)/(5))",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{x}{16}\\cdot \\frac{8}{5}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "((x)/(10))",
+   "loesungTex": [
+    "\\frac{x}{10}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P86",
+   "quelle": "Terme-Monopoly, Folie 86 (bettringen, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Brüchen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((x)/(5))*6-((1)/(5))x",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{x}{5}\\cdot 6-\\frac{1}{5}x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "x",
+   "loesungTex": [
+    "x"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P87",
+   "quelle": "Terme-Monopoly, Folie 87 (bettringen, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Brüchen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. (-4x)*2+((3x)/(7))*14",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\left(-4x\\right)\\cdot 2+\\frac{3x}{7}\\cdot 14"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "-2x",
+   "loesungTex": [
+    "-2x"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P88",
+   "quelle": "Terme-Monopoly, Folie 88 (bettringen, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Brüchen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((4y)/(5))+2+((6)/(5))y",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{4y}{5}+2+\\frac{6}{5}y"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2y+2",
+   "loesungTex": [
+    "2y+2"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P90",
+   "quelle": "Terme-Monopoly, Folie 90 (bargau, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern auflösen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. (((1)/(2))x-4)*5+((3)/(2))x",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\left(\\frac{1}{2}x-4\\right)\\cdot 5+\\frac{3}{2}x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "4x-20",
+   "loesungTex": [
+    "4x-20"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P91",
+   "quelle": "Terme-Monopoly, Folie 91 (bargau, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern auflösen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. 3,8r-2*(-0,1r+1)",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "3,8r-2\\cdot (-0,1r+1)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "4r-2",
+   "loesungTex": [
+    "4r-2"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P92",
+   "quelle": "Terme-Monopoly, Folie 92 (bargau, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern auflösen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. -((3)/(8))*(-4x-((4)/(3)))",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "-\\frac{3}{8}\\cdot \\left(-4x-\\frac{4}{3}\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3/2*x+1/2",
+   "loesungTex": [
+    "\\text{Originallösung 3/4x + 1/2. Nachrechnung: −3/8 · (−4x) = 3/2 x.}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, Lösung korrigiert"
+  },
+  {
+   "id": "P93",
+   "quelle": "Terme-Monopoly, Folie 93 (bargau, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern auflösen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. 4y-2*(2y-5)",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "4y-2\\cdot \\left(2y-5\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "10",
+   "loesungTex": [
+    "10"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P94",
+   "quelle": "Terme-Monopoly, Folie 94 (bargau, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern auflösen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. s-7*(-((2)/(7))s-2)",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "s-7\\cdot \\left(-\\frac{2}{7}s-2\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3s+14",
+   "loesungTex": [
+    "3s+14"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P95",
+   "quelle": "Terme-Monopoly, Folie 95 (bargau, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern auflösen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((4)/(3))(-z-0,9)-2(1,9+((2)/(3))z)",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{4}{3}\\left(-z-0,9\\right)-2\\left(1,9+\\frac{2}{3}z\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "-((8)/(3))z-5",
+   "loesungTex": [
+    "-\\frac{8}{3}z-5"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P97",
+   "quelle": "Terme-Monopoly, Folie 97 (degenfeld, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Ausklammern",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
+   "aufgabeTex": [
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
+    "15x-25"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "5",
+   "loesungTex": [
+    "15x-25=5\\left(3x-5\\right)",
+    "\\text{Antwort: 5}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P98",
+   "quelle": "Terme-Monopoly, Folie 98 (degenfeld, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Ausklammern",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
+   "aufgabeTex": [
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
+    "21x-14"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "7",
+   "loesungTex": [
+    "21x-14=7\\left(3x-2\\right)",
+    "\\text{Antwort: 7}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P99",
+   "quelle": "Terme-Monopoly, Folie 99 (degenfeld, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Ausklammern",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
+   "aufgabeTex": [
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
+    "33+22x"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "11",
+   "loesungTex": [
+    "33+22x=11\\left(3+2x\\right)",
+    "\\text{Antwort: 11}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P100",
+   "quelle": "Terme-Monopoly, Folie 100 (degenfeld, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Ausklammern",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
+   "aufgabeTex": [
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
+    "-17c+51"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "17",
+   "loesungTex": [
+    "-17c+51=17\\left(-c+3\\right)",
+    "\\text{Antwort: 17}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P101",
+   "quelle": "Terme-Monopoly, Folie 101 (degenfeld, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Ausklammern",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
+   "aufgabeTex": [
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
+    "-18b-27"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "9",
+   "loesungTex": [
+    "-18b-27=9\\left(-2b-3\\right)",
+    "\\text{Antwort: 9}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P102",
+   "quelle": "Terme-Monopoly, Folie 102 (degenfeld, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Ausklammern",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
+   "aufgabeTex": [
+    "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
+    "\\text{Gib die ausgeklammerte Zahl (positiv) an.}",
+    "81a+153"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "9",
+   "loesungTex": [
+    "81a+153=9\\left(9a+17\\right)",
+    "\\text{Antwort: 9}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P104",
+   "quelle": "Terme-Monopoly, Folie 104 (spraitbach, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Ausklammern",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((12x+6)/(3))",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{12x+6}{3}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "4x+2",
+   "loesungTex": [
+    "\\frac{3\\cdot (4x+2)}{3}=4x+2"
+   ],
+   "hinweis": [
+    "Denke an das Ausklammern..."
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P105",
+   "quelle": "Terme-Monopoly, Folie 105 (spraitbach, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Ausklammern",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((8-16x)/(4))",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{8-16x}{4}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2-4x",
+   "loesungTex": [
+    "\\frac{4\\cdot (2-4x)}{4}=2-4x"
+   ],
+   "hinweis": [
+    "Denke an das Ausklammern..."
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P106",
+   "quelle": "Terme-Monopoly, Folie 106 (spraitbach, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Ausklammern",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. 5u-((18u-3)/(6))",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "5u-\\frac{18u-3}{6}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2u+((1)/(2))",
+   "loesungTex": [
+    "5u-\\frac{6\\cdot \\left(3u-\\frac{1}{2}\\right)}{6}=5u-3u+\\frac{1}{2}",
+    "=2u+\\frac{1}{2}"
+   ],
+   "hinweis": [
+    "Denke an das Ausklammern..."
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P107",
+   "quelle": "Terme-Monopoly, Folie 107 (spraitbach, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Ausklammern",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((45w+6)/(9))-3w+((1)/(3))",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{45w+6}{9}-3w+\\frac{1}{3}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2w+1",
+   "loesungTex": [
+    "\\frac{9\\cdot \\left(5w+\\frac{2}{3}\\right)}{9}-3w+\\frac{1}{3}",
+    "=2w+1"
+   ],
+   "hinweis": [
+    "Denke an das Ausklammern..."
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P108",
+   "quelle": "Terme-Monopoly, Folie 108 (spraitbach, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Ausklammern",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. ((14k-6)/(7))-((1)/(7))",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "\\frac{14k-6}{7}-\\frac{1}{7}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2k-1",
+   "loesungTex": [
+    "\\frac{7\\cdot \\left(2k-\\frac{6}{7}\\right)}{7}-\\frac{1}{7}",
+    "=2k-1"
+   ],
+   "hinweis": [
+    "Denke an das Ausklammern..."
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P109",
+   "quelle": "Terme-Monopoly, Folie 109 (spraitbach, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Ausklammern",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache den Term. 7a-((1)/(4))*(8-4a)",
+   "aufgabeTex": [
+    "\\text{Vereinfache den Term.}",
+    "7a-\\frac{1}{4}\\cdot \\left(8-4a\\right)"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "8a-2",
+   "loesungTex": [
+    "7a-\\frac{4\\cdot (2-a)}{4}",
+    "=8a-2"
+   ],
+   "hinweis": [
+    "Denke an das Ausklammern..."
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P111",
+   "quelle": "Terme-Monopoly, Folie 111 (waldstetten, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern setzen und Terme aufstellen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
+   "aufgabeTex": [
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "3\\left(x+\\square\\right)+10=3x-5"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "-5",
+   "loesungTex": [
+    "3\\left(x-5\\right)+10=3x-15+10=3x-5",
+    "\\text{Antwort: -5}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P112",
+   "quelle": "Terme-Monopoly, Folie 112 (waldstetten, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern setzen und Terme aufstellen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
+   "aufgabeTex": [
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "x-\\left(3+\\square\\right)+2x=3x-5"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2",
+   "loesungTex": [
+    "x-\\left(3+2\\right)+2x=3x-5",
+    "\\text{Antwort: 2}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P113",
+   "quelle": "Terme-Monopoly, Folie 113 (waldstetten, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern setzen und Terme aufstellen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
+   "aufgabeTex": [
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "\\frac{1}{2}\\cdot \\left(10x-4\\right)-\\left(2x+\\square\\right)=3x-5"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3",
+   "loesungTex": [
+    "\\frac{1}{2}\\cdot \\left(10x-4\\right)-\\left(2x+3\\right)=5x-2-2x-3=3x-5",
+    "\\text{Antwort: 3}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P114",
+   "quelle": "Terme-Monopoly, Folie 114 (waldstetten, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern setzen und Terme aufstellen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
+   "aufgabeTex": [
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "2\\cdot \\left(6x+\\square\\right)-3\\cdot \\left(3x+5\\right)=3x-5"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "5",
+   "loesungTex": [
+    "2\\cdot \\left(6x+5\\right)-3\\cdot \\left(3x+5\\right)=12x+10-9x-15=3x-5",
+    "\\text{Antwort: 5}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P115",
+   "quelle": "Terme-Monopoly, Folie 115 (waldstetten, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme aufstellen – Sachkontext",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Eine Taxifahrt hat eine Grundgebühr von 3,50€. Jeder Kilometer kostet 1,50€. Stelle einen Term für die Kosten einer Taxifahrt mit x Kilometern auf.",
+   "aufgabeTex": [
+    "\\text{Eine Taxifahrt hat eine Grundgebühr von 3,50€. Jeder Kilometer kostet 1,50€. Stelle einen Term für die Kosten einer Taxifahrt mit }x\\text{ Kilometern auf.}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3.5+1.5*x",
+   "loesungTex": [
+    "3,5+1,5\\cdot x"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P116",
+   "quelle": "Terme-Monopoly, Folie 116 (waldstetten, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Koeffizienten vergleichen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne das Produkt aus t und q.",
+   "aufgabeTex": [
+    "\\text{Die Gleichung gilt für alle x. Berechne das Produkt aus t und q.}",
+    "t\\cdot \\left(2x+q\\right)=-6x+12"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "12",
+   "loesungTex": [
+    "2t=-6 \\Rightarrow t=-3",
+    "\\text{Konstantes Glied: } tq=12 \\Rightarrow q=-4",
+    "\\text{Also } t\\cdot q=12"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P118",
+   "quelle": "Terme-Monopoly, Folie 118 (strassdorf, Würfel 1)",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Zahlenfolgen – Bildungsgesetz finden",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 2,4,6,8,10,12,...",
+   "aufgabeTex": [
+    "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+    "2,4,6,8,10,12,\\text{...}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2n",
+   "loesungTex": [
+    "2n"
+   ],
+   "hinweis": [
+    "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 2 rauskommen,",
+    "Für n=2 muss 4 rauskommen, usw."
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P119",
+   "quelle": "Terme-Monopoly, Folie 119 (strassdorf, Würfel 2)",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Zahlenfolgen – Bildungsgesetz finden",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 4,7,10,13,16,...",
+   "aufgabeTex": [
+    "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+    "4,7,10,13,16,..."
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "4+3*(n-1)",
+   "loesungTex": [
+    "4+3\\cdot (n-1)"
+   ],
+   "hinweis": [
+    "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 4 rauskommen,",
+    "Für n=2 muss 7 rauskommen, usw"
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P120",
+   "quelle": "Terme-Monopoly, Folie 120 (strassdorf, Würfel 3)",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Zahlenfolgen – Bildungsgesetz finden",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 5,-1,-7,-13,-19,...",
+   "aufgabeTex": [
+    "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+    "5,-1,-7,-13,-19,..."
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "5-6*(n-1)",
+   "loesungTex": [
+    "5-6\\cdot (n-1)"
+   ],
+   "hinweis": [
+    "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 5 rauskommen,",
+    "Für n=2 muss -1 rauskommen, usw"
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P121",
+   "quelle": "Terme-Monopoly, Folie 121 (strassdorf, Würfel 4)",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Zahlenfolgen – Bildungsgesetz finden",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 3; 3,1; 3,2; 3,3; 3,4; ....",
+   "aufgabeTex": [
+    "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+    "3;  3,1;   3,2;    3,3;   3,4;   ...."
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3+0.1*(n-1)",
+   "loesungTex": [
+    "3+0,1\\cdot (n-1)"
+   ],
+   "hinweis": [
+    "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 3 rauskommen,",
+    "Für n=2 muss 3,1 rauskommen, usw"
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P122",
+   "quelle": "Terme-Monopoly, Folie 122 (strassdorf, Würfel 5)",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Zahlenfolgen – Bildungsgesetz finden",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 19, 27, 35, 43, 51, 59, ...",
+   "aufgabeTex": [
+    "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+    "19, 27, 35, 43, 51, 59, ..."
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "19+8*(n-1)",
+   "loesungTex": [
+    "19+8\\cdot (n-1)"
+   ],
+   "hinweis": [
+    "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 19 rauskommen,",
+    "Für n=2 muss 27 rauskommen, usw"
+   ],
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "P123",
+   "quelle": "Terme-Monopoly, Folie 123 (strassdorf, Würfel 6)",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Zahlenfolgen – Bildungsgesetz finden",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 0;3;6;9;12;15;18;...",
+   "aufgabeTex": [
+    "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
+    "0;3;6;9;12;15;18;..."
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3*(n-1)",
+   "loesungTex": [
+    "\\text{Originallösung 2·(n−1). Die Zahlenreihe 0, 3, 6, … hat die Differenz 3; Tipp: für n = 2 muss 3 herauskommen.}"
+   ],
+   "hinweis": [
+    "Wenn du für n die 1 in deinen Term einsetzt muss der Wert 0 rauskommen,",
+    "Für n=2 muss 3 rauskommen, usw"
+   ],
+   "status": "aus Präsentation, Lösung korrigiert"
+  },
+  {
+   "id": "P125",
+   "quelle": "Terme-Monopoly, Folie 125 (schwaebisch, Würfel 1)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Begründen und Beweisen mit Variablen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
+   "aufgabeTex": [
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "a+\\left(a+1\\right)+\\left(a-1\\right)=\\square\\cdot a"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "3",
+   "loesungTex": [
+    "a+\\left(a+1\\right)+\\left(a-1\\right)=a+a+1+a-1=3a",
+    "\\text{Antwort: 3}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P126",
+   "quelle": "Terme-Monopoly, Folie 126 (schwaebisch, Würfel 2)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Begründen und Beweisen mit Variablen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
+   "aufgabeTex": [
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "a+\\left(a+1\\right)+\\left(a+2\\right)+\\left(a+3\\right)=4a+\\square"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "6",
+   "loesungTex": [
+    "a+\\left(a+1\\right)+\\left(a+2\\right)+\\left(a+3\\right)=4a+6",
+    "\\text{Antwort: 6}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P127",
+   "quelle": "Terme-Monopoly, Folie 127 (schwaebisch, Würfel 3)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Begründen und Beweisen mit Variablen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
+   "aufgabeTex": [
+    "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
+    "a+\\left(a+1\\right)=2a+\\square"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "1",
+   "loesungTex": [
+    "a+\\left(a+1\\right)=2a+1",
+    "\\text{Antwort: 1}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P128",
+   "quelle": "Terme-Monopoly, Folie 128 (schwaebisch, Würfel 4)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Begründen und Beweisen mit Variablen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Das Wievielfache der Zahl ist das Ergebnis?",
+   "aufgabeTex": [
+    "\\text{Das Dreifache einer natürlichen Zahl wird mit 2/15 multipliziert, das Ergebnis wird verfünffacht.}",
+    "\\text{Das Wievielfache der Zahl ist das Ergebnis?}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "2",
+   "loesungTex": [
+    "\\left(\\left(a\\cdot 3\\right)\\cdot \\frac{2}{15}\\right)\\cdot 5=a\\cdot 2",
+    "\\text{Antwort: 2 (das Doppelte der Zahl)}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P129",
+   "quelle": "Terme-Monopoly, Folie 129 (schwaebisch, Würfel 5)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Begründen und Beweisen mit Variablen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Das Wievielfache der Ausgangszahl ist das Ergebnis?",
+   "aufgabeTex": [
+    "\\text{Eine Zahl wird verdreifacht, 1 subtrahiert, durch 3 geteilt und anschließend 1/3 addiert.}",
+    "\\text{Das Wievielfache der Ausgangszahl ist das Ergebnis?}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "1",
+   "loesungTex": [
+    "\\frac{3a-1}{3}+\\frac{1}{3}=\\frac{3a}{3}=a",
+    "\\text{Antwort: 1 (das Ergebnis ist immer die Ausgangszahl)}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, für eindeutige Eingabe umformuliert"
+  },
+  {
+   "id": "P130",
+   "quelle": "Terme-Monopoly, Folie 130 (schwaebisch, Würfel 6)",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Begründen und Beweisen mit Variablen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Zu einer natürlichen Zahl wird das Dreifache und das Sechsfache der Zahl addiert. Welche Einerziffer hat die Summe?",
+   "aufgabeTex": [
+    "\\text{Zu einer natürlichen Zahl wird das Dreifache und das Sechsfache der Zahl addiert. Welche }\\text{Einerziffer}\\text{ hat die Summe?}"
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": "0",
+   "loesungTex": [
+    "a+3a+6a=10a",
+    "\\text{Somit hat die Zahl immer die }0\\text{ als }\\text{Einerziffer}\\text{.}"
+   ],
+   "hinweis": null,
+   "status": "aus Präsentation, geprüft"
+  },
+  {
+   "id": "N01",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Prozentrechnung – Grundaufgaben",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne 15 % von 240 €.",
+   "aufgabeTex": [
+    "Berechne 15 % von 240 €."
+   ],
+   "figur": null,
+   "formel": "0.15*240",
+   "antwort": "36",
+   "loesungTex": [
+    "0,15 · 240 = 36"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N02",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Prozentrechnung – Grundaufgaben",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "In einer Klasse mit 28 Schülern sind 21 Jungen. Wie viel Prozent sind das?",
+   "aufgabeTex": [
+    "In einer Klasse mit 28 Schülern sind 21 Jungen. Wie viel Prozent sind das?"
+   ],
+   "figur": null,
+   "formel": "21/28*100",
+   "antwort": "75",
+   "loesungTex": [
+    "21 : 28 · 100 = 75"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N03",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Prozentrechnung – Grundaufgaben",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Preis von 45 € wird um 20 % erhöht. Wie teuer ist er danach?",
+   "aufgabeTex": [
+    "Ein Preis von 45 € wird um 20 % erhöht. Wie teuer ist er danach?"
+   ],
+   "figur": null,
+   "formel": "45*1.2",
+   "antwort": "54",
+   "loesungTex": [
+    "45 · 1,2 = 54"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N04",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Prozentrechnung – Grundaufgaben",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Nach einem Rabatt von 15 % kostet ein Buch 34 €. Wie teuer war es vorher?",
+   "aufgabeTex": [
+    "Nach einem Rabatt von 15 % kostet ein Buch 34 €. Wie teuer war es vorher?"
+   ],
+   "figur": null,
+   "formel": "34/0.85",
+   "antwort": "40",
+   "loesungTex": [
+    "Neuer Preis = 85 % des alten Preises, also 34 : 0,85 = 40"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N05",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Prozentrechnung – Grundaufgaben",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Grundstück hat 400 m². 30 % davon sind bebaut. Wie viele m² sind bebaut?",
+   "aufgabeTex": [
+    "Ein Grundstück hat 400 m². 30 % davon sind bebaut. Wie viele m² sind bebaut?"
+   ],
+   "figur": null,
+   "formel": "0.3*400",
+   "antwort": "120",
+   "loesungTex": [
+    "0,3 · 400 = 120"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N06",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Zinsrechnung",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Auf ein Konto mit 2000 € werden 3 % Zinsen für ein Jahr gezahlt. Wie viel Zinsen gibt es?",
+   "aufgabeTex": [
+    "Auf ein Konto mit 2000 € werden 3 % Zinsen für ein Jahr gezahlt. Wie viel Zinsen gibt es?"
+   ],
+   "figur": null,
+   "formel": "2000*0.03",
+   "antwort": "60",
+   "loesungTex": [
+    "2000 · 0,03 = 60"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N07",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Zinsrechnung",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Kapital von 1500 € wird 3 Jahre lang mit 4 % pro Jahr verzinst (einfache Zinsen). Wie hoch sind die Zinsen insgesamt?",
+   "aufgabeTex": [
+    "Ein Kapital von 1500 € wird 3 Jahre lang mit 4 % pro Jahr verzinst (einfache Zinsen). Wie hoch sind die Zinsen insgesamt?"
+   ],
+   "figur": null,
+   "formel": "1500*0.04*3",
+   "antwort": "180",
+   "loesungTex": [
+    "1500 · 0,04 · 3 = 180"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N08",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Zinsrechnung",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Aus 800 € entstehen in einem Jahr 28 € Zinsen. Wie hoch ist der Zinssatz?",
+   "aufgabeTex": [
+    "Aus 800 € entstehen in einem Jahr 28 € Zinsen. Wie hoch ist der Zinssatz?"
+   ],
+   "figur": null,
+   "formel": "28/800*100",
+   "antwort": "3.5",
+   "loesungTex": [
+    "28 : 800 · 100 = 3,5 (%)"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N09",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Proportionale Zuordnungen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "3 kg Äpfel kosten 4,50 €. Was kosten 5 kg?",
+   "aufgabeTex": [
+    "3 kg Äpfel kosten 4,50 €. Was kosten 5 kg?"
+   ],
+   "figur": null,
+   "formel": "4.5/3*5",
+   "antwort": "7.5",
+   "loesungTex": [
+    "4,50 € : 3 · 5 = 7,50 €"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N10",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Proportionale Zuordnungen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Auto braucht auf 100 km 6 Liter. Wie viel Liter braucht es für 350 km?",
+   "aufgabeTex": [
+    "Ein Auto braucht auf 100 km 6 Liter. Wie viel Liter braucht es für 350 km?"
+   ],
+   "figur": null,
+   "formel": "6/100*350",
+   "antwort": "21",
+   "loesungTex": [
+    "6 : 100 · 350 = 21 Liter"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N11",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Proportionale Zuordnungen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Zug fährt konstant 60 km/h. Wie lange braucht er für 300 km?",
+   "aufgabeTex": [
+    "Ein Zug fährt konstant 60 km/h. Wie lange braucht er für 300 km?"
+   ],
+   "figur": null,
+   "formel": "300/60",
+   "antwort": "5",
+   "loesungTex": [
+    "300 : 60 = 5 Stunden"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N12",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Antiproportionale Zuordnungen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "5 Arbeiter brauchen für eine Aufgabe 12 Tage. Wie lange brauchen 4 Arbeiter (gleiche Leistung)?",
+   "aufgabeTex": [
+    "5 Arbeiter brauchen für eine Aufgabe 12 Tage. Wie lange brauchen 4 Arbeiter (gleiche Leistung)?"
+   ],
+   "figur": null,
+   "formel": "5*12/4",
+   "antwort": "15",
+   "loesungTex": [
+    "Produkt Arbeiter · Tage bleibt gleich: 5 · 12 = 60, also 60 : 4 = 15 Tage"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N13",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Antiproportionale Zuordnungen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "12 Maler streichen einen Raum in 6 Tagen. Wie viele Maler schaffen es in 4 Tagen?",
+   "aufgabeTex": [
+    "12 Maler streichen einen Raum in 6 Tagen. Wie viele Maler schaffen es in 4 Tagen?"
+   ],
+   "figur": null,
+   "formel": "12*6/4",
+   "antwort": "18",
+   "loesungTex": [
+    "12 · 6 = 72, also 72 : 4 = 18 Maler"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N14",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Lineare Gleichungen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Löse die Gleichung: 3x + 7 = 22",
+   "aufgabeTex": [
+    "Löse die Gleichung: 3x + 7 = 22"
+   ],
+   "figur": null,
+   "formel": "(22-7)/3",
+   "antwort": "5",
+   "loesungTex": [
+    "3x = 15, also x = 5"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N15",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Lineare Gleichungen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Löse die Gleichung: 5x − 4 = 2x + 11",
+   "aufgabeTex": [
+    "Löse die Gleichung: 5x − 4 = 2x + 11"
+   ],
+   "figur": null,
+   "formel": "(11+4)/(5-2)",
+   "antwort": "5",
+   "loesungTex": [
+    "3x = 15, also x = 5"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N16",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Lineare Gleichungen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Löse die Gleichung: 4(x − 2) = 20",
+   "aufgabeTex": [
+    "Löse die Gleichung: 4(x − 2) = 20"
+   ],
+   "figur": null,
+   "formel": "20/4+2",
+   "antwort": "7",
+   "loesungTex": [
+    "x − 2 = 5, also x = 7"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N17",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Lineare Gleichungen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Löse die Gleichung: x/3 + 5 = 9",
+   "aufgabeTex": [
+    "Löse die Gleichung: x/3 + 5 = 9"
+   ],
+   "figur": null,
+   "formel": "(9-5)*3",
+   "antwort": "12",
+   "loesungTex": [
+    "x/3 = 4, also x = 12"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N18",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Winkel an Geraden und Dreiecken",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Zwei Scheitelwinkel: Einer misst 47°. Wie groß ist der andere?",
+   "aufgabeTex": [
+    "Zwei Scheitelwinkel: Einer misst 47°. Wie groß ist der andere?"
+   ],
+   "figur": null,
+   "formel": "47",
+   "antwort": "47",
+   "loesungTex": [
+    "Scheitelwinkel sind gleich groß."
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N19",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Winkel an Geraden und Dreiecken",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Nebenwinkel misst 123°. Wie groß ist der andere Nebenwinkel?",
+   "aufgabeTex": [
+    "Ein Nebenwinkel misst 123°. Wie groß ist der andere Nebenwinkel?"
+   ],
+   "figur": null,
+   "formel": "180-123",
+   "antwort": "57",
+   "loesungTex": [
+    "Nebenwinkel ergänzen sich zu 180°."
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N20",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Winkel an Geraden und Dreiecken",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "In einem Dreieck messen zwei Winkel 58° und 67°. Wie groß ist der dritte?",
+   "aufgabeTex": [
+    "In einem Dreieck messen zwei Winkel 58° und 67°. Wie groß ist der dritte?"
+   ],
+   "figur": null,
+   "formel": "180-58-67",
+   "antwort": "55",
+   "loesungTex": [
+    "Die Winkelsumme im Dreieck ist 180°."
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N21",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Winkel an Geraden und Dreiecken",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein gleichschenkliges Dreieck hat an der Basis je 40°. Wie groß ist der Winkel an der Spitze?",
+   "aufgabeTex": [
+    "Ein gleichschenkliges Dreieck hat an der Basis je 40°. Wie groß ist der Winkel an der Spitze?"
+   ],
+   "figur": null,
+   "formel": "180-2*40",
+   "antwort": "100",
+   "loesungTex": [
+    "180° − 2 · 40° = 100°"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N22",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Winkel an Geraden und Dreiecken",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Viereck hat die Winkel 85°, 110° und 70°. Wie groß ist der vierte Winkel?",
+   "aufgabeTex": [
+    "Ein Viereck hat die Winkel 85°, 110° und 70°. Wie groß ist der vierte Winkel?"
+   ],
+   "figur": null,
+   "formel": "360-85-110-70",
+   "antwort": "95",
+   "loesungTex": [
+    "Die Winkelsumme im Viereck ist 360°."
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N23",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Winkel an Geraden und Dreiecken",
+   "kapitel": null,
+   "typ": "begruenden",
+   "schwierigkeit": 2,
+   "aufgabe": "Begründe: Stufenwinkel an parallelen Geraden sind gleich groß.",
+   "aufgabeTex": [
+    "Begründe: Stufenwinkel an parallelen Geraden sind gleich groß."
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": null,
+   "loesungTex": [
+    "Parallele Geraden schneiden eine Querschnittsgerade unter gleichen Winkeln. Die Stufenwinkel liegen in gleicher Lage an dieser Querschnittsgeraden, also sind sie gleich groß."
+   ],
+   "hinweis": null,
+   "status": "neu, Lösung von Hand"
+  },
+  {
+   "id": "N24",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Flächeninhalt von Dreieck und Viereck",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Dreieck hat die Grundseite g = 8 cm und die Höhe h = 5 cm. Berechne den Flächeninhalt.",
+   "aufgabeTex": [
+    "Ein Dreieck hat die Grundseite g = 8 cm und die Höhe h = 5 cm. Berechne den Flächeninhalt."
+   ],
+   "figur": null,
+   "formel": "8*5/2",
+   "antwort": "20",
+   "loesungTex": [
+    "A = g · h : 2 = 20 cm²"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N25",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Flächeninhalt von Dreieck und Viereck",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Trapez hat die parallelen Seiten a = 6 cm und c = 10 cm und die Höhe h = 4 cm. Berechne den Flächeninhalt.",
+   "aufgabeTex": [
+    "Ein Trapez hat die parallelen Seiten a = 6 cm und c = 10 cm und die Höhe h = 4 cm. Berechne den Flächeninhalt."
+   ],
+   "figur": null,
+   "formel": "(6+10)/2*4",
+   "antwort": "32",
+   "loesungTex": [
+    "A = (a + c) : 2 · h = 32 cm²"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N26",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Flächeninhalt von Dreieck und Viereck",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Rechteck hat die Seiten x und x + 3. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "Ein Rechteck hat die Seiten x und x + 3. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn."
+   ],
+   "figur": null,
+   "formel": "x*(x+3)",
+   "antwort": "x^2+3*x",
+   "loesungTex": [
+    "A = x · (x + 3) = x² + 3x"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N27",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Flächeninhalt von Dreieck und Viereck",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Dreieck hat die Grundseite 2x und die Höhe x + 1. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "Ein Dreieck hat die Grundseite 2x und die Höhe x + 1. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn."
+   ],
+   "figur": null,
+   "formel": "2*x*(x+1)/2",
+   "antwort": "x^2+x",
+   "loesungTex": [
+    "A = 2x · (x + 1) : 2 = x² + x"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N28",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Volumen und Oberfläche von Körpern",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Quader hat die Kanten 4 cm, 3 cm und 2 cm. Berechne das Volumen.",
+   "aufgabeTex": [
+    "Ein Quader hat die Kanten 4 cm, 3 cm und 2 cm. Berechne das Volumen."
+   ],
+   "figur": null,
+   "formel": "4*3*2",
+   "antwort": "24",
+   "loesungTex": [
+    "V = a · b · c = 24 cm³"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N29",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Volumen und Oberfläche von Körpern",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Würfel hat die Kantenlänge 5 cm. Berechne die Oberfläche.",
+   "aufgabeTex": [
+    "Ein Würfel hat die Kantenlänge 5 cm. Berechne die Oberfläche."
+   ],
+   "figur": null,
+   "formel": "6*5^2",
+   "antwort": "150",
+   "loesungTex": [
+    "O = 6 · a² = 150 cm²"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N30",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Volumen und Oberfläche von Körpern",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Quader hat die Kanten a, a und 2a. Stelle einen Term für das Volumen auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "Ein Quader hat die Kanten a, a und 2a. Stelle einen Term für das Volumen auf und vereinfache ihn."
+   ],
+   "figur": null,
+   "formel": "a*a*2*a",
+   "antwort": "2*a^3",
+   "loesungTex": [
+    "V = a · a · 2a = 2a³"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N31",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Volumen und Oberfläche von Körpern",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Prisma hat als Grundfläche ein Dreieck mit g = 6 cm und h = 4 cm. Die Höhe des Prismas ist 10 cm. Berechne das Volumen.",
+   "aufgabeTex": [
+    "Ein Prisma hat als Grundfläche ein Dreieck mit g = 6 cm und h = 4 cm. Die Höhe des Prismas ist 10 cm. Berechne das Volumen."
+   ],
+   "figur": null,
+   "formel": "6*4/2*10",
+   "antwort": "120",
+   "loesungTex": [
+    "V = Grundfläche · Höhe = (6 · 4 : 2) · 10 = 120 cm³"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N32",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Vorzeichen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne: (−3) · (−4) − 2 · 5",
+   "aufgabeTex": [
+    "Berechne: (−3) · (−4) − 2 · 5"
+   ],
+   "figur": null,
+   "formel": "(-3)*(-4)-2*5",
+   "antwort": "2",
+   "loesungTex": [
+    "12 − 10 = 2"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N33",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Vorzeichen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne: −15 : 3 + (−2) · (−4)",
+   "aufgabeTex": [
+    "Berechne: −15 : 3 + (−2) · (−4)"
+   ],
+   "figur": null,
+   "formel": "-15/3+(-2)*(-4)",
+   "antwort": "3",
+   "loesungTex": [
+    "−5 + 8 = 3"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N34",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Vorzeichen",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Die Temperatur beträgt 4 °C und fällt um 9 Grad. Welche Temperatur herrscht danach?",
+   "aufgabeTex": [
+    "Die Temperatur beträgt 4 °C und fällt um 9 Grad. Welche Temperatur herrscht danach?"
+   ],
+   "figur": null,
+   "formel": "4-9",
+   "antwort": "-5",
+   "loesungTex": [
+    "4 − 9 = −5 °C"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N35",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 1,
+   "aufgabe": "Vereinfache: 3(x + 4) − 2x",
+   "aufgabeTex": [
+    "Vereinfache: 3(x + 4) − 2x"
+   ],
+   "figur": null,
+   "formel": "3*(x+4)-2*x",
+   "antwort": "x+12",
+   "loesungTex": [
+    "3x + 12 − 2x = x + 12"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N36",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache: 5a − (2a − 3) + 4",
+   "aufgabeTex": [
+    "Vereinfache: 5a − (2a − 3) + 4"
+   ],
+   "figur": null,
+   "formel": "5*a-(2*a-3)+4",
+   "antwort": "3*a+7",
+   "loesungTex": [
+    "5a − 2a + 3 + 4 = 3a + 7"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N37",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen",
+   "kapitel": null,
+   "typ": "term",
+   "schwierigkeit": 1,
+   "aufgabe": "Vereinfache: (6x − 9) : 3",
+   "aufgabeTex": [
+    "Vereinfache: (6x − 9) : 3"
+   ],
+   "figur": null,
+   "formel": "(6*x-9)/3",
+   "antwort": "2*x-3",
+   "loesungTex": [
+    "6x : 3 − 9 : 3 = 2x − 3"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N38",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Begründen und Beweisen mit Variablen",
+   "kapitel": null,
+   "typ": "begruenden",
+   "schwierigkeit": 2,
+   "aufgabe": "Begründe: Das Produkt zweier aufeinanderfolgender ungerader Zahlen ist ungerade.",
+   "aufgabeTex": [
+    "Begründe: Das Produkt zweier aufeinanderfolgender ungerader Zahlen ist ungerade."
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": null,
+   "loesungTex": [
+    "Ungerade Zahlen haben die Form 2a+1 und 2a+3. Das Produkt (2a+1)(2a+3) = 4a² + 8a + 3 = 2(2a² + 4a + 1) + 1 ist ungerade."
+   ],
+   "hinweis": null,
+   "status": "neu, Lösung von Hand"
+  },
+  {
+   "id": "N39",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Begründen und Beweisen mit Variablen",
+   "kapitel": null,
+   "typ": "begruenden",
+   "schwierigkeit": 3,
+   "aufgabe": "Begründe: (2n + 1)² − 1 ist für jede natürliche Zahl n durch 4 teilbar.",
+   "aufgabeTex": [
+    "Begründe: (2n + 1)² − 1 ist für jede natürliche Zahl n durch 4 teilbar."
+   ],
+   "figur": null,
+   "formel": null,
+   "antwort": null,
+   "loesungTex": [
+    "(2n+1)² − 1 = 4n² + 4n + 1 − 1 = 4n(n + 1). Da n(n + 1) eine ganze Zahl ist, ist der Term durch 4 teilbar."
+   ],
+   "hinweis": null,
+   "status": "neu, Lösung von Hand"
+  },
+  {
+   "id": "N40",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Daten und Zufall",
+   "thema": "Mittelwert, Median und Häufigkeit",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne den Mittelwert der Zahlen 4, 7, 9, 12 und 8.",
+   "aufgabeTex": [
+    "Berechne den Mittelwert der Zahlen 4, 7, 9, 12 und 8."
+   ],
+   "figur": null,
+   "formel": "(4+7+9+12+8)/5",
+   "antwort": "8",
+   "loesungTex": [
+    "40 : 5 = 8"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N41",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Daten und Zufall",
+   "thema": "Mittelwert, Median und Häufigkeit",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Würfel wird 50-mal geworfen. Die Sechs fällt 9-mal. Wie groß ist die relative Häufigkeit?",
+   "aufgabeTex": [
+    "Ein Würfel wird 50-mal geworfen. Die Sechs fällt 9-mal. Wie groß ist die relative Häufigkeit?"
+   ],
+   "figur": null,
+   "formel": "9/50",
+   "antwort": "0.18",
+   "loesungTex": [
+    "9 : 50 = 0,18"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N42",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Daten und Zufall",
+   "thema": "Mittelwert, Median und Häufigkeit",
+   "kapitel": null,
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Bestimme den Median der Zahlen 3, 5, 6, 8, 9, 10, 12.",
+   "aufgabeTex": [
+    "Bestimme den Median der Zahlen 3, 5, 6, 8, 9, 10, 12."
+   ],
+   "figur": null,
+   "formel": "8",
+   "antwort": "8",
+   "loesungTex": [
+    "Die mittlere von 7 geordneten Zahlen ist die 4. Zahl: 8."
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  }
+ ]
+}

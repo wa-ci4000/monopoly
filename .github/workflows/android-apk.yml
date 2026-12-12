@@ -56,6 +56,9 @@ jobs:
           ls "${ANDROID_HOME:-/usr/local/lib/android/sdk}/platforms" || true
       - run: npm ci
       - name: Web-App bauen und in das Android-Projekt kopieren
+        env:
+          # Adresse des Liga-Servers: GitHub -> Settings -> Variables -> API_URL (ohne Variable: Online-Ligen aus)
+          VITE_API_URL: ${{ vars.API_URL }}
         run: |
           npm run build
           npx cap sync android

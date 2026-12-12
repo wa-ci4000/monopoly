@@ -3,7 +3,9 @@ import { Home } from './screens/Home';
 import { NewGame } from './screens/NewGame';
 import { LeagueScreen, setupForMatch } from './screens/League';
 import { Game } from './screens/Game';
-import { load, save, remove, KEY_LEAGUE, KEY_ACTIVE, type ActiveGame, type GameSetup } from './lib/store';
+import { load, save, remove, KEY_LEAGUE, KEY_ACTIVE, PLAYER_COLORS, type ActiveGame, type GameSetup } from './lib/store';
+import { OnlineScreen } from './screens/Online';
+import { api, type OnlineLeague } from './lib/api';
 import type { League, Match } from './engine/league';
 import type { GameState } from './engine/game';
 
@@ -11,6 +13,7 @@ type Screen =
   | { k: 'home' }
   | { k: 'new' }
   | { k: 'league' }
+  | { k: 'online'; focus?: string | null }
   | { k: 'game'; setup: GameSetup; resume?: GameState };
 
 export default function App() {
@@ -37,6 +40,22 @@ export default function App() {
   const finishGame = (setup: GameSetup, state: GameState) => {
     remove(KEY_ACTIVE);
     setActive(null);
+    if (setup.online) {
+      const lives: Record<string, number> = {};
+      const correct: Record<string, number> = {};
+      const wrong: Record<string, number> = {};
+      setup.players.forEach((p, i) => {
+        if (!p.leagueId) return;
+        lives[p.leagueId] = state.players[i].lives;
+        correct[p.leagueId] = state.players[i].correct;
+        wrong[p.leagueId] = state.players[i].wrong;
+      });
+      const match = { id: setup.online.matchId, round: 0, home: setup.players[0].leagueId!, away: setup.players[1].leagueId!, result: null };
+      api.submitResult(setup.online.leagueId, match, { lives, correct, wrong }).catch((e: Error) => {
+        window.alert(`Ergebnis konnte nicht eingetragen werden: ${e.message}`);
+      });
+      return;
+    }
     if (!setup.matchId) return;
     // Ergebnis in die Liga übernehmen (Leben, richtige/falsche Antworten je Spieler)
     setLeagueState((prev) => {
@@ -62,9 +81,30 @@ export default function App() {
   };
 
   const exitGame = () => {
-    const wasMatch = screen.k === 'game' && !!screen.setup.matchId;
+    const setup = screen.k === 'game' ? screen.setup : null;
     setActive(load<ActiveGame | null>(KEY_ACTIVE, null));
-    setScreen(wasMatch ? { k: 'league' } : { k: 'home' });
+    if (setup?.online) setScreen({ k: 'online', focus: setup.online.leagueId });
+    else setScreen(setup?.matchId ? { k: 'league' } : { k: 'home' });
+  };
+
+  const playOnline = (l: OnlineLeague, m: Match) => {
+    const home = l.players.find((p) => p.id === m.home);
+    const away = l.players.find((p) => p.id === m.away);
+    if (!home || !away) return;
+    setScreen({
+      k: 'game',
+      setup: {
+        players: [
+          { name: home.name, color: PLAYER_COLORS[0], leagueId: home.id },
+          { name: away.name, color: PLAYER_COLORS[1], leagueId: away.id },
+        ],
+        durationMs: l.gameMinutes * 60_000,
+        questionMs: l.questionSeconds * 1000,
+        matchId: m.id,
+        themen: l.themen,
+        online: { leagueId: l.id, matchId: m.id },
+      },
+    });
   };
 
   switch (screen.k) {
@@ -73,9 +113,10 @@ export default function App() {
         <Home
           onNew={() => setScreen({ k: 'new' })}
           onLeague={() => setScreen({ k: 'league' })}
+          onOnline={() => setScreen({ k: 'online' })}
           leagueName={league?.name}
           onResume={
-            active
+            active && Object.keys(active.state.deck ?? {}).length > 0
               ? () => setScreen({ k: 'game', setup: active.setup, resume: active.state })
               : undefined
           }
@@ -83,6 +124,14 @@ export default function App() {
       );
     case 'new':
       return <NewGame onStart={startGame} onBack={() => setScreen({ k: 'home' })} />;
+    case 'online':
+      return (
+        <OnlineScreen
+          focusLeagueId={screen.focus}
+          onPlay={playOnline}
+          onBack={() => setScreen({ k: 'home' })}
+        />
+      );
     case 'league':
       return (
         <LeagueScreen

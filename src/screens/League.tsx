@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'react';
 import { buildMatches, table, outcome, type League, type Match } from '../engine/league';
 import { PLAYER_COLORS, type GameSetup } from '../lib/store';
+import { themen as alleThemen } from '../data/aufgaben';
+import { ThemenAuswahl } from '../components/ThemenAuswahl';
 
 interface Props {
   league: League | null;
@@ -23,6 +25,7 @@ export function setupForMatch(league: League, match: Match): GameSetup {
     durationMs: league.gameMinutes * 60_000,
     questionMs: league.questionSeconds * 1000,
     matchId: match.id,
+    themen: league.themen,
   };
 }
 
@@ -37,10 +40,11 @@ function LeagueCreate({ onCreate, onBack }: { onCreate: (l: League) => void; onB
   const [double, setDouble] = useState(false);
   const [minutes, setMinutes] = useState(25);
   const [seconds, setSeconds] = useState(60);
+  const [themenSel, setThemenSel] = useState<string[]>(alleThemen.map((t) => t.thema));
 
   const names = players.split('\n').map((n) => n.trim()).filter(Boolean);
   const unique = new Set(names.map((n) => n.toLowerCase())).size === names.length;
-  const valid = names.length >= 2 && unique;
+  const valid = names.length >= 2 && unique && themenSel.length > 0;
 
   const create = () => {
     const ps = names.map((n, i) => ({ id: `p${i + 1}`, name: n }));
@@ -54,6 +58,7 @@ function LeagueCreate({ onCreate, onBack }: { onCreate: (l: League) => void; onB
       gameMinutes: minutes,
       questionSeconds: seconds,
       createdAt: new Date().toISOString(),
+      themen: themenSel,
     });
   };
 
@@ -75,6 +80,7 @@ function LeagueCreate({ onCreate, onBack }: { onCreate: (l: League) => void; onB
           Hin- und Rückrunde (jeder spielt zweimal gegen jeden)
         </label>
       </section>
+      <ThemenAuswahl value={themenSel} onChange={setThemenSel} />
       <section className="panel">
         <label className="field-row">
           <span>Spielzeit je Spiel</span>

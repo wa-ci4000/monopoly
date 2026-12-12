@@ -10,6 +10,8 @@ export interface GameSetup {
   durationMs: number;
   questionMs: number;
   matchId?: string;
+  themen?: string[]; // ausgewählte Themen (fehlt = alle)
+  online?: { leagueId: string; matchId: string }; // Online-Liga: Ergebnis wird an den Server gemeldet
 }
 
 export interface ActiveGame {

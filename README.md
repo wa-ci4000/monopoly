@@ -86,3 +86,37 @@ Außerdem waren die Verlinkungen von Ort Degenfeld falsch (sie zeigten auf die A
 - Pass-and-Play auf einem Gerät. Mehrere Geräte über das Netz bräuchten einen Server.
 - Eine Liga besteht aus 1-gegen-1-Spielen. Ein Liga-Spiel lässt sich nicht mit mehr als zwei Spielern austragen.
 - Die Zeitprüfung läuft im Gerät. Wer die App-Daten löscht, verliert den Ligastand.
+
+## Themenauswahl
+
+Im Menü **Neues Spiel** und bei der Ligaerstellung wählt man die Themen. Die Themen folgen den Leitideen des Bildungsplans Klasse 7 (Gymnasium BW). Zu Spielbeginn zieht die App für jeden Ort sechs Aufgaben aus den gewählten Themen. Der Würfel wählt dann eine davon.
+
+Aufgaben mit eindeutiger Antwort: Die Begründungen aus der PowerPoint sind so umformuliert, dass eine Zahl die Antwort ist. Die Aufgabensammlung liegt in `aufgaben/aufgaben.json`.
+
+## Geschlossene Online-Liga
+
+Spieler auf verschiedenen Geräten können eine gemeinsame Liga führen. Der Ablauf:
+
+1. Jeder registriert sich mit Name und Passwort.
+2. Der Besitzer erstellt eine Liga und bekommt einen **Einladungscode**.
+3. Mitspieler treten mit dem Code bei. Ohne Code sieht niemand die Liga.
+4. Der Besitzer startet die Liga. Danach sind keine Beitritte mehr möglich. Der Spielplan wird automatisch erstellt.
+5. Ein Ligaspiel wird auf einem Gerät gespielt. Danach wird das Ergebnis in die Online-Liga eingetragen.
+
+### Server betreiben
+
+Der Server (`server/server.mjs`) hat keine externen Abhängigkeiten und braucht Node.js 22 oder neuer.
+
+```bash
+npm run server                          # läuft auf Port 8787, Daten in server/data/db.json
+PORT=8787 DATA_FILE=/pfad/db.json node server/server.mjs
+```
+
+Die Tests dafür laufen mit `npm test`.
+
+Die App braucht die Adresse des Servers beim Bauen:
+
+- Lokal testen: `VITE_API_URL=http://localhost:8787 npm run build`
+- Für das APK: In GitHub unter *Settings → Secrets and variables → Actions → Variables* die Variable **API_URL** anlegen, z. B. `https://liga.meine-schule.de`. Der Server muss über HTTPS erreichbar sein, sonst blockiert Android die Verbindung.
+
+Der Server selbst muss irgendwo laufen, zum Beispiel auf einem Rechner in der Schule oder bei einem Hoster (Render, Railway, Fly.io). Die Datenbank liegt als JSON-Datei auf dem Server. Sie muss dort dauerhaft gespeichert werden (Volume oder Festplatte), sonst gehen Ligen beim Neustart verloren. Die Datei enthält nur Passwort-Hashes, nie Klartext.
