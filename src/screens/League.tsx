@@ -35,7 +35,7 @@ function LeagueCreate({ onCreate, onBack }: { onCreate: (l: League) => void; onB
   const [name, setName] = useState('Mathe-Liga');
   const [players, setPlayers] = useState('Anna\nBen\nClara\nDaniel');
   const [double, setDouble] = useState(false);
-  const [minutes, setMinutes] = useState(15);
+  const [minutes, setMinutes] = useState(25);
   const [seconds, setSeconds] = useState(60);
 
   const names = players.split('\n').map((n) => n.trim()).filter(Boolean);
