@@ -3,7 +3,7 @@
  * Keine externen Abhängigkeiten: nur Node.js (>= 22).
  *
  * Start:  node server/server.mjs            (Port 8787, Datei server/data/db.json)
- * Env:    PORT, DATA_FILE
+ * Env:    PORT, DATA_FILE, BASE_PATH (z. B. /monopoly, wenn der Proxy den Pfad nicht kürzt)
  *
  * Prinzip "geschlossen": Eine Liga ist nur für Mitglieder sichtbar. Beitritt geht
  * nur mit dem Einladungscode des Besitzers und nur, solange die Liga noch nicht läuft.
@@ -69,7 +69,8 @@ function load(file) {
 }
 
 /** Erzeugt den Server. `dataFile` ist optional (null = nur im Speicher, für Tests). */
-export function createApp({ dataFile = null } = {}) {
+export function createApp({ dataFile = null, basePath = '' } = {}) {
+  const prefix = basePath.replace(/\/$/, '');
   const db = load(dataFile);
   const persist = () => {
     if (!dataFile) return;
@@ -280,7 +281,9 @@ export function createApp({ dataFile = null } = {}) {
       res.end(JSON.stringify(data));
     };
     if (req.method === 'OPTIONS') return send(204, {});
-    const path = new URL(req.url, 'http://local').pathname;
+    let path = new URL(req.url, 'http://local').pathname;
+    // Falls der Proxy den Präfix (z. B. /monopoly) nicht entfernt, hier abschneiden
+    if (prefix && (path === prefix || path.startsWith(prefix + '/'))) path = path.slice(prefix.length) || '/';
     try {
       for (const [method, re, fn] of routes) {
         if (method !== req.method) continue;
@@ -304,5 +307,6 @@ export function createApp({ dataFile = null } = {}) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const port = Number(process.env.PORT || 8787);
   const dataFile = process.env.DATA_FILE || fileURLToPath(new URL('./data/db.json', import.meta.url));
-  createApp({ dataFile }).server.listen(port, () => console.log(`Mathe-Monopoly Liga-Server auf Port ${port}`));
+  const basePath = process.env.BASE_PATH || '';
+  createApp({ dataFile, basePath }).server.listen(port, () => console.log(`Mathe-Monopoly Liga-Server auf Port ${port}`));
 }

@@ -5,6 +5,7 @@ export interface Aufgabe {
   id: string;
   quelle: string;
   leitidee: string;
+  kapitel: string;
   thema: string;
   typ: 'rechnen' | 'term' | 'begruenden';
   schwierigkeit: number;
@@ -32,24 +33,24 @@ export function aufgabeById(id: string): Aufgabe {
 }
 
 export interface ThemaInfo {
-  leitidee: string;
+  kapitel: string;
   thema: string;
   anzahl: number;
 }
 
-/** Themen in Reihenfolge der Leitideen, mit Anzahl der Spielaufgaben. */
+/** Themen mit Anzahl der Spielaufgaben, geordnet nach Kapitel. */
 export const themen: ThemaInfo[] = (() => {
   const m = new Map<string, ThemaInfo>();
   for (const a of spielAufgaben) {
-    const key = `${a.leitidee}|${a.thema}`;
-    const cur = m.get(key) ?? { leitidee: a.leitidee, thema: a.thema, anzahl: 0 };
+    const cur = m.get(a.thema) ?? { kapitel: a.kapitel, thema: a.thema, anzahl: 0 };
     cur.anzahl++;
-    m.set(key, cur);
+    m.set(a.thema, cur);
   }
-  return [...m.values()];
+  return [...m.values()].sort((x, y) => x.kapitel.localeCompare(y.kapitel, 'de') || x.thema.localeCompare(y.thema, 'de'));
 })();
 
-export const LEITIDEEN: string[] = [...new Set(themen.map((t) => t.leitidee))];
+/** Die sechs Kapitel (Überschriften Klasse 7), in Reihenfolge. */
+export const KAPITEL: string[] = [...new Set(themen.map((t) => t.kapitel))];
 
 /** Anzahl Aufgaben der gewählten Themen (null = alle). */
 export function anzahlFuer(auswahl: string[] | null): number {

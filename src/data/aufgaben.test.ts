@@ -47,3 +47,12 @@ describe('Aufgabensammlung Klasse 7', () => {
     }
   });
 });
+
+describe('Kapitel', () => {
+  it('jede Aufgabe gehört zu einem der sechs Kapitel', () => {
+    const kapitel = ['I. ', 'II. ', 'III. ', 'IV. ', 'V. ', 'VI. '];
+    for (const a of aufgaben) {
+      expect(kapitel.some((k) => (a as unknown as { kapitel: string }).kapitel.startsWith(k)), a.id).toBe(true);
+    }
+  });
+});

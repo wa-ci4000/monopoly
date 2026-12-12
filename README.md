@@ -89,7 +89,7 @@ Außerdem waren die Verlinkungen von Ort Degenfeld falsch (sie zeigten auf die A
 
 ## Themenauswahl
 
-Im Menü **Neues Spiel** und bei der Ligaerstellung wählt man die Themen. Die Themen folgen den Leitideen des Bildungsplans Klasse 7 (Gymnasium BW). Zu Spielbeginn zieht die App für jeden Ort sechs Aufgaben aus den gewählten Themen. Der Würfel wählt dann eine davon.
+Im Menü **Neues Spiel** und bei der Ligaerstellung wählt man die Themen. Die Auswahl ist nach den sechs Kapiteln der Klasse 7 gegliedert (Zuordnungen und Prozentrechnung, Rationale Zahlen, Terme und Gleichungen, Winkel und Figuren, Wahrscheinlichkeit, Lineare Funktionen). Zu Spielbeginn zieht die App für jeden Ort sechs Aufgaben aus den gewählten Themen. Der Würfel wählt dann eine davon.
 
 Aufgaben mit eindeutiger Antwort: Die Begründungen aus der PowerPoint sind so umformuliert, dass eine Zahl die Antwort ist. Die Aufgabensammlung liegt in `aufgaben/aufgaben.json`.
 
@@ -117,6 +117,7 @@ Die Tests dafür laufen mit `npm test`.
 Die App braucht die Adresse des Servers beim Bauen:
 
 - Lokal testen: `VITE_API_URL=http://localhost:8787 npm run build`
-- Für das APK: In GitHub unter *Settings → Secrets and variables → Actions → Variables* die Variable **API_URL** anlegen, z. B. `https://liga.meine-schule.de`. Der Server muss über HTTPS erreichbar sein, sonst blockiert Android die Verbindung.
+- Für das APK ist die Variable **API_URL** im Repo gesetzt: `https://schulsot.de/monopoly`. Der Server muss über HTTPS erreichbar sein, sonst blockiert Android die Verbindung.
+- Läuft der Server hinter einem Proxy unter `/monopoly`, der den Pfad **nicht** kürzt, startet man ihn mit `BASE_PATH=/monopoly`. Kürzt der Proxy den Pfad, ist nichts zu tun.
 
 Der Server selbst muss irgendwo laufen, zum Beispiel auf einem Rechner in der Schule oder bei einem Hoster (Render, Railway, Fly.io). Die Datenbank liegt als JSON-Datei auf dem Server. Sie muss dort dauerhaft gespeichert werden (Volume oder Festplatte), sonst gehen Ligen beim Neustart verloren. Die Datei enthält nur Passwort-Hashes, nie Klartext.

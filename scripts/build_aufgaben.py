@@ -37,6 +37,49 @@ TOWN_CAT = {
   'strassdorf':     (F, 'Zahlenfolgen – Bildungsgesetz finden'),
   'schwaebisch':    (Z, 'Begründen und Beweisen mit Variablen'),
 }
+
+# ---- Kapitel (Überschriften Klasse 7, Lambacher Schweizer BW) ----
+KAPITEL = [
+  'I. Zuordnungen und Prozentrechnung',
+  'II. Rationale Zahlen',
+  'III. Terme und Gleichungen',
+  'IV. Winkel und Figuren (Dreiecke, Vierecke)',
+  'V. Wahrscheinlichkeit',
+  'VI. Lineare Funktionen',
+]
+KAPITEL_OF = {
+  'Prozentrechnung – Grundaufgaben': KAPITEL[0],
+  'Zinsrechnung': KAPITEL[0],
+  'Proportionale Zuordnungen': KAPITEL[0],
+  'Antiproportionale Zuordnungen': KAPITEL[0],
+  'Rationale Zahlen – Brüche und Dezimalzahlen': KAPITEL[1],
+  'Rationale Zahlen – Rechnen mit negativen Zahlen': KAPITEL[1],
+  'Rationale Zahlen – Brüche addieren und subtrahieren': KAPITEL[1],
+  'Rationale Zahlen – Klammern und Vorzeichen': KAPITEL[1],
+  'Rationale Zahlen – Potenzen und Rechenreihenfolge': KAPITEL[1],
+  'Rationale Zahlen – Vorzeichen': KAPITEL[1],
+  'Rechengesetze – geschickt rechnen': KAPITEL[1],
+  'Rechengesetze – Distributivgesetz': KAPITEL[1],
+  'Terme – Werte berechnen': KAPITEL[2],
+  'Terme – zusammenfassen': KAPITEL[2],
+  'Terme – vereinfachen mit Brüchen': KAPITEL[2],
+  'Terme – Klammern auflösen': KAPITEL[2],
+  'Terme – Ausklammern': KAPITEL[2],
+  'Terme – vereinfachen mit Ausklammern': KAPITEL[2],
+  'Terme – Klammern setzen und Terme aufstellen': KAPITEL[2],
+  'Terme aufstellen – Sachkontext': KAPITEL[2],
+  'Terme – Koeffizienten vergleichen': KAPITEL[2],
+  'Terme – vereinfachen': KAPITEL[2],
+  'Lineare Gleichungen': KAPITEL[2],
+  'Begründen und Beweisen mit Variablen': KAPITEL[2],
+  'Winkel an Geraden und Dreiecken': KAPITEL[3],
+  'Flächeninhalt von Dreieck und Viereck': KAPITEL[3],
+  'Flächen- und Körperterme aufstellen': KAPITEL[3],
+  'Volumen und Oberfläche von Körpern': KAPITEL[3],
+  'Mittelwert, Median und Häufigkeit': KAPITEL[4],
+  'Zahlenfolgen – Bildungsgesetz finden': KAPITEL[5],
+}
+
 TYP = {'calc': 'rechnen', 'term': 'term', 'proof': 'begruenden'}
 
 def status_of(q):
@@ -148,22 +191,28 @@ NEW = [
 
 def main():
     items = from_presentation() + NEW
+    fehlend = sorted({a['thema'] for a in items} - set(KAPITEL_OF))
+    assert not fehlend, f'Thema ohne Kapitel: {fehlend}'
+    for a in items:
+        a['kapitel'] = KAPITEL_OF[a['thema']]
     os.makedirs(os.path.join(ROOT, 'aufgaben'), exist_ok=True)
     json.dump({'version': 1, 'klasse': 7, 'bildungsplan': 'Bildungsplan Gymnasium Baden-Württemberg 2016 (Leitideen)',
-               'hinweis': 'Kapitelnamen des Lambacher Schweizers noch offen (Feld kapitel). Unterthemen sind Arbeitstitel.',
+               'hinweis': 'Kapitel nach den Überschriften Klasse 7 (Lambacher Schweizer BW). Feld leitidee: Leitideen des Bildungsplans.',
                'aufgaben': items},
               open(os.path.join(ROOT, 'aufgaben/aufgaben.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
     # Übersicht
     from collections import OrderedDict
     by = OrderedDict()
+    for k in KAPITEL:
+        by[k] = OrderedDict()
     for a in items:
-        by.setdefault(a['leitidee'], OrderedDict()).setdefault(a['thema'], []).append(a)
+        by[a['kapitel']].setdefault(a['thema'], []).append(a)
     lines = ['# Aufgabensammlung Klasse 7 – Übersicht', '',
              f'Insgesamt **{len(items)} Aufgaben** ({len(from_presentation())} aus der Terme-Monopoly-PowerPoint, {len(NEW)} eigene).', '',
-             '> Die Unterthemen sind Arbeitstitel nach dem Bildungsplan BW (Gymnasium 2016, Klasse 7/8). Die Kapitel des Lambacher Schweizers werden ergänzt, sobald die Kapitelüberschriften vorliegen.', '']
-    for li, themen in by.items():
-        lines.append(f'## {li}')
+             '> Kapitel nach den Überschriften Klasse 7 (Lambacher Schweizer BW). Unterthemen folgen den Leitideen des Bildungsplans Gymnasium BW 2016.', '']
+    for kap, themen in by.items():
+        lines.append(f'## {kap}')
         lines.append('')
         for th, al in themen.items():
             lines.append(f'### {th} ({len(al)})')

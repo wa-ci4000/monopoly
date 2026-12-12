@@ -11,18 +11,21 @@ Erzeugen: `python3 scripts/build_aufgaben.py`
 
 ## Gliederung
 
-Die oberste Ebene folgt den **Leitideen des Bildungsplans Gymnasium Baden-Württemberg 2016** (Klasse 7/8):
+Die oberste Ebene sind die **sechs Kapitel** nach den Überschriften Klasse 7 (Lambacher Schweizer BW):
 
-- Zahl – Variable – Operation
-- Raum und Form
-- Funktionaler Zusammenhang
-- Daten und Zufall
+- I. Zuordnungen und Prozentrechnung
+- II. Rationale Zahlen
+- III. Terme und Gleichungen
+- IV. Winkel und Figuren (Dreiecke, Vierecke)
+- V. Wahrscheinlichkeit
+- VI. Lineare Funktionen
 
-Die Leitidee *Messen* hat in Klasse 7/8 laut Bildungsplan keine eigenen Inhalte.
+Darunter stehen die Unterthemen. Jede Aufgabe trägt zusätzlich die Leitidee des Bildungsplans Gymnasium BW 2016.
 
-Die zweite Ebene (`thema`) sind **Arbeitstitel**. Die Kapitelüberschriften des Lambacher Schweizers für Baden-Württemberg konnte ich nicht zuverlässig nachprüfen. Das Feld `kapitel` ist deshalb noch leer.
-
-**Zum Abgleich:** Bitte schick mir die Kapitelüberschriften aus dem Inhaltsverzeichnis des Lambacher Schweizers 7 (Baden-Württemberg). Ich ordne dann die Aufgaben den Kapiteln zu und fülle `kapitel`.
+Zuordnungen, bei denen ich unsicher war (bitte prüfen):
+- *Volumen und Oberfläche von Körpern* steht bei IV, weil im Kapitelplan kein Körper-Kapitel vorkommt.
+- *Mittelwert, Median und Häufigkeit* steht bei V, weil es im Plan keine Statistik-Überschrift gibt.
+- *Zahlenfolgen* stehen bei VI, weil sie einen linearen Zusammenhang beschreiben.
 
 ## Felder je Aufgabe
 
@@ -30,7 +33,7 @@ Die zweite Ebene (`thema`) sind **Arbeitstitel**. Die Kapitelüberschriften des 
 |---|---|
 | `id` | `P…` = aus der Terme-Monopoly-PowerPoint (Folie), `N…` = eigene Aufgabe |
 | `leitidee`, `thema` | Kategorie (siehe oben) |
-| `kapitel` | Kapitel des Lambacher Schweizers (noch offen) |
+| `kapitel` | Kapitel (Überschriften Klasse 7) |
 | `typ` | `rechnen` (Zahl), `term` (Terme), `begruenden` (Begründung) |
 | `schwierigkeit` | 1 leicht, 2 mittel, 3 schwer (grobe Einschätzung) |
 | `aufgabe` / `aufgabeTex` | Aufgabentext, Formeln als LaTeX-Zeilen |

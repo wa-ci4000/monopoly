@@ -1,4 +1,4 @@
-import { LEITIDEEN, themen as alleThemen, anzahlFuer } from '../data/aufgaben';
+import { KAPITEL, themen as alleThemen, anzahlFuer } from '../data/aufgaben';
 
 /** Auswahl der Themen (Unterthemen je Leitidee). Ohne Auswahl kann man kein Spiel starten. */
 export function ThemenAuswahl({ value, onChange }: { value: string[]; onChange: (v: string[]) => void }) {
@@ -12,13 +12,13 @@ export function ThemenAuswahl({ value, onChange }: { value: string[]; onChange: 
           <button className="btn btn-ghost btn-small" onClick={() => onChange([])}>Keine</button>
         </div>
       </div>
-      {LEITIDEEN.map((li) => {
-        const liste = alleThemen.filter((t) => t.leitidee === li);
+      {KAPITEL.map((kap) => {
+        const liste = alleThemen.filter((t) => t.kapitel === kap);
         const gewaehlt = liste.filter((t) => value.includes(t.thema)).length;
         return (
-          <details key={li} className="thema-gruppe" open>
+          <details key={kap} className="thema-gruppe" open>
             <summary>
-              {li} <small className="muted">({gewaehlt}/{liste.length})</small>
+              {kap} <small className="muted">({gewaehlt}/{liste.length})</small>
             </summary>
             {liste.map((t) => (
               <label key={t.thema} className="check">

@@ -123,3 +123,18 @@ test('ungültige Liga-Einstellungen werden abgelehnt', async () => {
     server.close();
   }
 });
+
+test('Pfad-Präfix (/monopoly) wird akzeptiert, mit und ohne Proxy-Kürzung', async () => {
+  const { server } = createApp({ basePath: '/monopoly' });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  try {
+    const body = JSON.stringify({ name: 'Pfad', password: 'geheim123' });
+    const headers = { 'Content-Type': 'application/json' };
+    assert.equal((await fetch(`${base}/monopoly/api/register`, { method: 'POST', headers, body })).status, 201);
+    assert.equal((await fetch(`${base}/api/login`, { method: 'POST', headers, body })).status, 200);
+    assert.equal((await fetch(`${base}/monopoly/api/leagues`)).status, 401);
+  } finally {
+    server.close();
+  }
+});

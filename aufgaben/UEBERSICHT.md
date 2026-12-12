@@ -2,9 +2,32 @@
 
 Insgesamt **144 Aufgaben** (102 aus der Terme-Monopoly-PowerPoint, 42 eigene).
 
-> Die Unterthemen sind Arbeitstitel nach dem Bildungsplan BW (Gymnasium 2016, Klasse 7/8). Die Kapitel des Lambacher Schweizers werden ergänzt, sobald die Kapitelüberschriften vorliegen.
+> Kapitel nach den Überschriften Klasse 7 (Lambacher Schweizer BW). Unterthemen folgen den Leitideen des Bildungsplans Gymnasium BW 2016.
 
-## Zahl – Variable – Operation
+## I. Zuordnungen und Prozentrechnung
+
+### Prozentrechnung – Grundaufgaben (5)
+- `N01` (rechnen, Stufe 1): Berechne 15 % von 240 €.
+- `N02` (rechnen, Stufe 1): In einer Klasse mit 28 Schülern sind 21 Jungen. Wie viel Prozent sind das?
+- `N03` (rechnen, Stufe 2): Ein Preis von 45 € wird um 20 % erhöht. Wie teuer ist er danach?
+- `N04` (rechnen, Stufe 2): Nach einem Rabatt von 15 % kostet ein Buch 34 €. Wie teuer war es vorher?
+- `N05` (rechnen, Stufe 1): Ein Grundstück hat 400 m². 30 % davon sind bebaut. Wie viele m² sind bebaut?
+
+### Zinsrechnung (3)
+- `N06` (rechnen, Stufe 1): Auf ein Konto mit 2000 € werden 3 % Zinsen für ein Jahr gezahlt. Wie viel Zinsen gibt es?
+- `N07` (rechnen, Stufe 2): Ein Kapital von 1500 € wird 3 Jahre lang mit 4 % pro Jahr verzinst (einfache Zinsen). Wie hoch sind die Zin…
+- `N08` (rechnen, Stufe 2): Aus 800 € entstehen in einem Jahr 28 € Zinsen. Wie hoch ist der Zinssatz?
+
+### Proportionale Zuordnungen (3)
+- `N09` (rechnen, Stufe 1): 3 kg Äpfel kosten 4,50 €. Was kosten 5 kg?
+- `N10` (rechnen, Stufe 1): Ein Auto braucht auf 100 km 6 Liter. Wie viel Liter braucht es für 350 km?
+- `N11` (rechnen, Stufe 1): Ein Zug fährt konstant 60 km/h. Wie lange braucht er für 300 km?
+
+### Antiproportionale Zuordnungen (2)
+- `N12` (rechnen, Stufe 2): 5 Arbeiter brauchen für eine Aufgabe 12 Tage. Wie lange brauchen 4 Arbeiter (gleiche Leistung)?
+- `N13` (rechnen, Stufe 2): 12 Maler streichen einen Raum in 6 Tagen. Wie viele Maler schaffen es in 4 Tagen?
+
+## II. Rationale Zahlen
 
 ### Rationale Zahlen – Brüche und Dezimalzahlen (6)
 - `P12` (rechnen, Stufe 1): Berechne. 0,4+1/5
@@ -61,6 +84,13 @@ Insgesamt **144 Aufgaben** (102 aus der Terme-Monopoly-PowerPoint, 42 eigene).
 - `P57` (rechnen, Stufe 1): Berechne geschickt. 5/6*16-10*5/6
 - `P58` (rechnen, Stufe 1): Berechne geschickt. -3/4*(8/3-12)
 - `P59` (rechnen, Stufe 1): Berechne geschickt. 7,2*1/3+2/3*7,2
+
+### Rationale Zahlen – Vorzeichen (3)
+- `N32` (rechnen, Stufe 1): Berechne: (−3) · (−4) − 2 · 5
+- `N33` (rechnen, Stufe 1): Berechne: −15 : 3 + (−2) · (−4)
+- `N34` (rechnen, Stufe 1): Die Temperatur beträgt 4 °C und fällt um 9 Grad. Welche Temperatur herrscht danach?
+
+## III. Terme und Gleichungen
 
 ### Terme – Werte berechnen (6)
 - `P61` (rechnen, Stufe 1): Berechne den Wert des Terms für x=6. 5*x+10*x
@@ -132,35 +162,18 @@ Insgesamt **144 Aufgaben** (102 aus der Terme-Monopoly-PowerPoint, 42 eigene).
 - `N38` (begruenden, Stufe 2): Begründe: Das Produkt zweier aufeinanderfolgender ungerader Zahlen ist ungerade.
 - `N39` (begruenden, Stufe 3): Begründe: (2n + 1)² − 1 ist für jede natürliche Zahl n durch 4 teilbar.
 
-### Prozentrechnung – Grundaufgaben (5)
-- `N01` (rechnen, Stufe 1): Berechne 15 % von 240 €.
-- `N02` (rechnen, Stufe 1): In einer Klasse mit 28 Schülern sind 21 Jungen. Wie viel Prozent sind das?
-- `N03` (rechnen, Stufe 2): Ein Preis von 45 € wird um 20 % erhöht. Wie teuer ist er danach?
-- `N04` (rechnen, Stufe 2): Nach einem Rabatt von 15 % kostet ein Buch 34 €. Wie teuer war es vorher?
-- `N05` (rechnen, Stufe 1): Ein Grundstück hat 400 m². 30 % davon sind bebaut. Wie viele m² sind bebaut?
-
-### Zinsrechnung (3)
-- `N06` (rechnen, Stufe 1): Auf ein Konto mit 2000 € werden 3 % Zinsen für ein Jahr gezahlt. Wie viel Zinsen gibt es?
-- `N07` (rechnen, Stufe 2): Ein Kapital von 1500 € wird 3 Jahre lang mit 4 % pro Jahr verzinst (einfache Zinsen). Wie hoch sind die Zin…
-- `N08` (rechnen, Stufe 2): Aus 800 € entstehen in einem Jahr 28 € Zinsen. Wie hoch ist der Zinssatz?
-
 ### Lineare Gleichungen (4)
 - `N14` (rechnen, Stufe 1): Löse die Gleichung: 3x + 7 = 22
 - `N15` (rechnen, Stufe 2): Löse die Gleichung: 5x − 4 = 2x + 11
 - `N16` (rechnen, Stufe 2): Löse die Gleichung: 4(x − 2) = 20
 - `N17` (rechnen, Stufe 2): Löse die Gleichung: x/3 + 5 = 9
 
-### Rationale Zahlen – Vorzeichen (3)
-- `N32` (rechnen, Stufe 1): Berechne: (−3) · (−4) − 2 · 5
-- `N33` (rechnen, Stufe 1): Berechne: −15 : 3 + (−2) · (−4)
-- `N34` (rechnen, Stufe 1): Die Temperatur beträgt 4 °C und fällt um 9 Grad. Welche Temperatur herrscht danach?
-
 ### Terme – vereinfachen (3)
 - `N35` (term, Stufe 1): Vereinfache: 3(x + 4) − 2x
 - `N36` (term, Stufe 2): Vereinfache: 5a − (2a − 3) + 4
 - `N37` (term, Stufe 1): Vereinfache: (6x − 9) : 3
 
-## Raum und Form
+## IV. Winkel und Figuren (Dreiecke, Vierecke)
 
 ### Flächen- und Körperterme aufstellen (4)
 - `P68` (term, Stufe 2): Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.
@@ -190,7 +203,14 @@ Insgesamt **144 Aufgaben** (102 aus der Terme-Monopoly-PowerPoint, 42 eigene).
 - `N26` (term, Stufe 2): Ein Rechteck hat die Seiten x und x + 3. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.
 - `N27` (term, Stufe 2): Ein Dreieck hat die Grundseite 2x und die Höhe x + 1. Stelle einen Term für den Flächeninhalt auf und verei…
 
-## Funktionaler Zusammenhang
+## V. Wahrscheinlichkeit
+
+### Mittelwert, Median und Häufigkeit (3)
+- `N40` (rechnen, Stufe 1): Berechne den Mittelwert der Zahlen 4, 7, 9, 12 und 8.
+- `N41` (rechnen, Stufe 1): Ein Würfel wird 50-mal geworfen. Die Sechs fällt 9-mal. Wie groß ist die relative Häufigkeit?
+- `N42` (rechnen, Stufe 1): Bestimme den Median der Zahlen 3, 5, 6, 8, 9, 10, 12.
+
+## VI. Lineare Funktionen
 
 ### Zahlenfolgen – Bildungsgesetz finden (6)
 - `P118` (term, Stufe 2): Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Ter…
@@ -199,20 +219,4 @@ Insgesamt **144 Aufgaben** (102 aus der Terme-Monopoly-PowerPoint, 42 eigene).
 - `P121` (term, Stufe 2): Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Ter…
 - `P122` (term, Stufe 2): Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Ter…
 - `P123` (term, Stufe 2): Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Ter…
-
-### Proportionale Zuordnungen (3)
-- `N09` (rechnen, Stufe 1): 3 kg Äpfel kosten 4,50 €. Was kosten 5 kg?
-- `N10` (rechnen, Stufe 1): Ein Auto braucht auf 100 km 6 Liter. Wie viel Liter braucht es für 350 km?
-- `N11` (rechnen, Stufe 1): Ein Zug fährt konstant 60 km/h. Wie lange braucht er für 300 km?
-
-### Antiproportionale Zuordnungen (2)
-- `N12` (rechnen, Stufe 2): 5 Arbeiter brauchen für eine Aufgabe 12 Tage. Wie lange brauchen 4 Arbeiter (gleiche Leistung)?
-- `N13` (rechnen, Stufe 2): 12 Maler streichen einen Raum in 6 Tagen. Wie viele Maler schaffen es in 4 Tagen?
-
-## Daten und Zufall
-
-### Mittelwert, Median und Häufigkeit (3)
-- `N40` (rechnen, Stufe 1): Berechne den Mittelwert der Zahlen 4, 7, 9, 12 und 8.
-- `N41` (rechnen, Stufe 1): Ein Würfel wird 50-mal geworfen. Die Sechs fällt 9-mal. Wie groß ist die relative Häufigkeit?
-- `N42` (rechnen, Stufe 1): Bestimme den Median der Zahlen 3, 5, 6, 8, 9, 10, 12.
 
