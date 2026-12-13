@@ -6,6 +6,7 @@ import { checkNumeric, checkTerm } from '../engine/expr';
 import { MathLines } from './MathLines';
 import { Timer } from './Timer';
 import { Overlay } from './Overlay';
+import { Confetti, Sparkles } from './Fx';
 import { MathKeyboard } from './MathKeyboard';
 
 export type AnswerResult = 'correct' | 'wrong';
@@ -83,7 +84,7 @@ export function QuestionModal({ q, aufgabe, questionMs, playerName, onResult }: 
 
       {aufgabe.figur && <img className="q-figure" src={`./fig/${aufgabe.figur}`} alt="Abbildung zur Aufgabe" />}
 
-      <div className={`q-body ${urgent ? 'urgent' : ''}`}>
+      <div className={`q-body ${urgent ? 'urgent' : ''} ${stage === 'feedback' && verdict === 'wrong' ? 'shake' : ''}`}>
         <MathLines lines={aufgabe.aufgabeTex} className="q-prompt" />
       </div>
 
@@ -102,7 +103,9 @@ export function QuestionModal({ q, aufgabe, questionMs, playerName, onResult }: 
       )}
 
       {stage === 'feedback' && (
-        <div className="stack">
+        <div className="stack" style={{ position: 'relative' }}>
+          {verdict === 'correct' && <Confetti burst={`ok-${finished.current}`} count={70} />}
+          {verdict === 'correct' && <Sparkles burst="ok" />}
           <div className={`verdict verdict-${verdict}`}>
             {verdict === 'correct' ? '✓ Richtig!' : remaining <= 0 ? '⏱ Zeit abgelaufen' : '✗ Leider falsch'}
           </div>

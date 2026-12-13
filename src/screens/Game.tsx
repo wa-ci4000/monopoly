@@ -10,6 +10,7 @@ import { EventDrawModal, EventResultModal } from '../components/EventModal';
 import { Overlay } from '../components/Overlay';
 import { Dice3D } from '../components/Dice3D';
 import { Tutorial } from '../components/Tutorial';
+import { Confetti, FloatText } from '../components/Fx';
 import { useDie } from '../components/useDie';
 import { save, remove, KEY_ACTIVE, type GameSetup } from '../lib/store';
 
@@ -42,6 +43,26 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
   const reported = useRef(false);
   const started = useRef(false);
   const questionRolling = useRef(false);
+  const prevState = useRef<GameState | null>(null);
+  const [fx, setFx] = useState<{ text: string; tone: 'good' | 'bad' | 'info'; key: number } | null>(null);
+  const [burst, setBurst] = useState<number>(0);
+
+  // Rückmeldung für Leben und Kauf: schwebender Text und Konfetti
+  useEffect(() => {
+    const prev = prevState.current;
+    prevState.current = state;
+    if (!prev || prev.players.length === 0) return;
+    state.players.forEach((p, i) => {
+      const q = prev.players[i];
+      if (!q) return;
+      if (p.lives !== q.lives) {
+        const d = p.lives - q.lives;
+        setFx({ text: `${d > 0 ? '+' : ''}${d} ❤ ${p.name}`, tone: d > 0 ? 'good' : 'bad', key: Date.now() + i });
+      }
+      if (p.cards.length > q.cards.length) setBurst(Date.now());
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state]);
 
   const closeTutorial = () => {
     localStorage.setItem(KEY_TUTORIAL_SEEN, '1');
@@ -216,7 +237,8 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
             highlightRing={highlightRing}
             centerDie={die.busy ? { value: die.face, rolling: true, caption: 'Würfelt …' } : centerDie ? { ...centerDie, rolling: false } : null}
           />
-
+          {fx && <FloatText key={fx.key} text={fx.text} tone={fx.tone} burst={fx.key} />}
+          {burst > 0 && <Confetti burst={burst} count={60} />}
         </div>
 
         <section className="turn-bar" aria-live="polite">
