@@ -1,6 +1,7 @@
 import { ring, towns, cellOf, COLOR_HEX } from '../data/board';
 import type { PlayerState } from '../engine/game';
 import { PLAYER_COLORS, PLAYER_FIGURES, type FigureKind } from '../lib/store';
+import { Dice3D } from './Dice3D';
 
 interface BoardProps {
   players: PlayerState[];
@@ -9,6 +10,7 @@ interface BoardProps {
   shownPos: number | null; // Zwischenposition während der Bewegung
   step: number; // Schrittzähler der laufenden Bewegung (für Sprung-Animation)
   highlightRing?: number | null;
+  centerDie?: { value: number; rolling: boolean; caption: string } | null;
 }
 
 /** Feld-Icons: Sonderfelder bekommen ein Symbol. */
@@ -38,7 +40,7 @@ const SHORT_NAMES: Record<string, string> = {
 };
 
 /** Spielbrett als 8x5-Raster mit Rand. Figuren gleiten zwischen den Feldern und springen beim Ziehen. */
-export function Board({ players, owners, current, shownPos, step, highlightRing }: BoardProps) {
+export function Board({ players, owners, current, shownPos, step, highlightRing, centerDie }: BoardProps) {
   // Figuren je Feld gruppieren, damit sie sich bei mehreren nicht überlagern
   const byCell = new Map<number, PlayerState[]>();
   players.forEach((p) => {
@@ -85,7 +87,14 @@ export function Board({ players, owners, current, shownPos, step, highlightRing 
       })}
 
       <div className="board-center">
-        <div className="board-logo">Mathe-<br />Monopoly</div>
+        {centerDie ? (
+          <div className="center-die">
+            <Dice3D value={centerDie.value} rolling={centerDie.rolling} size={86} />
+            <span className="center-die-caption">{centerDie.caption}</span>
+          </div>
+        ) : (
+          <div className="board-logo">Mathe-<br />Monopoly</div>
+        )}
       </div>
 
       {[...byCell.entries()].flatMap(([pos, group]) => {
@@ -119,37 +128,64 @@ export function Board({ players, owners, current, shownPos, step, highlightRing 
   );
 }
 
-/** Einfache Spielfiguren als SVG: Bauer, Auto, Zylinder, Stern. */
+/** Spielfiguren wie im klassischen Monopoly: Hut, Auto, Hund, Schiff (SVG, Farbe je Spieler). */
 export function Figure({ kind, color, size = 100 }: { kind: FigureKind; color: string; size?: number }) {
-  const stroke = '#fff';
-  const common = { fill: color, stroke, strokeWidth: 4, strokeLinejoin: 'round' as const };
+  const edge = '#2b2118';
+  const body = { fill: color, stroke: edge, strokeWidth: 3.5, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };
+  const shine = { fill: '#ffffff', opacity: 0.35 };
   return (
     <svg viewBox="0 0 100 100" width={size} height={size} aria-hidden="true" className="figure-svg">
-      {kind === 'pawn' && (
+      {kind === 'hat' && (
         <>
-          <circle cx="50" cy="22" r="14" {...common} />
-          <path d="M30 40 Q50 30 70 40 L76 78 Q50 86 24 78 Z" {...common} />
-          <rect x="18" y="78" width="64" height="12" rx="6" {...common} />
+          {/* Zylinder */}
+          <rect x="30" y="14" width="40" height="46" rx="3" {...body} />
+          <rect x="30" y="50" width="40" height="8" fill="#1b1b1b" />
+          <rect x="30" y="50" width="40" height="8" fill="none" stroke={color} strokeWidth="2" />
+          <ellipse cx="50" cy="62" rx="38" ry="9" {...body} />
+          <rect x="36" y="18" width="5" height="26" rx="2.5" {...shine} />
         </>
       )}
       {kind === 'car' && (
         <>
-          <path d="M14 58 L26 36 Q30 30 40 30 L62 30 Q72 30 76 36 L88 58 Q90 62 86 64 L86 74 L14 74 L14 64 Q10 62 14 58 Z" {...common} />
-          <rect x="30" y="38" width="16" height="12" fill="#eaf6ff" stroke={stroke} strokeWidth={2} />
-          <rect x="54" y="38" width="16" height="12" fill="#eaf6ff" stroke={stroke} strokeWidth={2} />
-          <circle cx="28" cy="76" r="9" fill="#222" stroke={stroke} strokeWidth={3} />
-          <circle cx="72" cy="76" r="9" fill="#222" stroke={stroke} strokeWidth={3} />
+          {/* Auto (Seitenansicht) */}
+          <path d="M10 60 Q10 50 20 48 L34 30 Q38 26 46 26 L66 26 Q72 26 76 32 L86 48 Q92 50 92 58 L92 70 Q92 74 88 74 L12 74 Q10 74 10 70 Z" {...body} />
+          <path d="M37 33 L30 46 L50 46 L50 33 Z" fill="#e8f6ff" stroke={edge} strokeWidth="2.5" strokeLinejoin="round" />
+          <path d="M54 33 L54 46 L76 46 L69 33 Z" fill="#e8f6ff" stroke={edge} strokeWidth="2.5" strokeLinejoin="round" />
+          <rect x="14" y="58" width="10" height="4" rx="2" fill="#ffe27a" />
+          <circle cx="28" cy="76" r="10" fill="#2b2118" stroke={edge} strokeWidth="3" />
+          <circle cx="28" cy="76" r="3.5" fill="#cfd8dc" />
+          <circle cx="72" cy="76" r="10" fill="#2b2118" stroke={edge} strokeWidth="3" />
+          <circle cx="72" cy="76" r="3.5" fill="#cfd8dc" />
         </>
       )}
-      {kind === 'hat' && (
+      {kind === 'dog' && (
         <>
-          <ellipse cx="50" cy="78" rx="40" ry="10" {...common} />
-          <rect x="26" y="26" width="48" height="50" rx="4" {...common} />
-          <rect x="26" y="60" width="48" height="10" fill="#222" />
+          {/* Hund (sitzend, Seitenansicht) */}
+          <path d="M26 58 Q8 56 10 40 Q12 34 18 40 Q18 50 30 52 Z" {...body} />
+          <path d="M34 88 L34 74 Q34 56 50 54 L58 54 Q74 58 74 74 L74 88 Z" {...body} />
+          <ellipse cx="56" cy="36" rx="16" ry="18" {...body} />
+          <ellipse cx="72" cy="42" rx="11" ry="8" {...body} />
+          <path d="M46 26 Q34 26 36 48 Q44 46 50 38 Z" fill="#2b2118" stroke={edge} strokeWidth="2.5" strokeLinejoin="round" />
+          <circle cx="82" cy="40" r="3.2" fill="#2b2118" />
+          <circle cx="60" cy="32" r="3" fill="#2b2118" />
+          <path d="M60 30 Q66 26 70 30" fill="none" stroke="#2b2118" strokeWidth="2" strokeLinecap="round" />
+          <rect x="36" y="82" width="10" height="8" rx="3" fill="#2b2118" />
+          <rect x="60" y="82" width="10" height="8" rx="3" fill="#2b2118" />
+          <path d="M45 42 Q50 46 56 44" fill="none" stroke={edge} strokeWidth="1.5" opacity="0.4" />
         </>
       )}
-      {kind === 'star' && (
-        <path d="M50 8 L61 36 L92 38 L68 58 L76 90 L50 73 L24 90 L32 58 L8 38 L39 36 Z" {...common} />
+      {kind === 'ship' && (
+        <>
+          {/* Schiff */}
+          <path d="M12 62 L88 62 L76 84 L24 84 Z" {...body} />
+          <rect x="48" y="16" width="5" height="48" fill={edge} />
+          <path d="M55 20 L80 56 L55 56 Z" {...body} />
+          <path d="M44 26 L22 56 L44 56 Z" {...body} />
+          <path d="M58 14 L70 18 L58 22 Z" fill="#e53935" stroke={edge} strokeWidth="2" strokeLinejoin="round" />
+          <rect x="30" y="66" width="8" height="6" rx="1.5" fill="#ffffff" opacity="0.8" />
+          <rect x="46" y="66" width="8" height="6" rx="1.5" fill="#ffffff" opacity="0.8" />
+          <rect x="62" y="66" width="8" height="6" rx="1.5" fill="#ffffff" opacity="0.8" />
+        </>
       )}
     </svg>
   );

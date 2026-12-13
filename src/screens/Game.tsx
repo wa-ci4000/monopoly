@@ -38,6 +38,7 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
   const [confirmExit, setConfirmExit] = useState(false);
   const [tutorial, setTutorial] = useState(() => !resume && !localStorage.getItem(KEY_TUTORIAL_SEEN));
   const die = useDie();
+  const [centerDie, setCenterDie] = useState<{ value: number; caption: string } | null>(null);
   const reported = useRef(false);
   const started = useRef(false);
   const questionRolling = useRef(false);
@@ -131,6 +132,7 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
     questionRolling.current = true;
     die.roll(6, (v) => {
       questionRolling.current = false;
+      setCenterDie({ value: v, caption: `Aufgabe Nr. ${v}` });
       dispatch({ type: 'setDie', value: v });
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -142,7 +144,14 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
   const remainingGame = state.endsAt !== null ? state.endsAt - now : 0;
   const highlightRing = phase.k === 'ask_buy' ? ring.findIndex((f) => f.id === phase.townId) : null;
 
-  const rollMove = () => die.roll(6, (v) => dispatch({ type: 'roll', value: v }));
+  // Der gewürfelte Wert bleibt in der Tischmitte liegen, bis der nächste Wurf beginnt
+  const rollMove = () => {
+    setCenterDie(null);
+    die.roll(6, (v) => {
+      setCenterDie({ value: v, caption: `${cur?.name ?? ''} hat ${v} gewürfelt` });
+      dispatch({ type: 'roll', value: v });
+    });
+  };
   const rollEvent = () => die.roll(12, (v) => dispatch({ type: 'eventDraw', die12: v }));
 
   // Computer-Spieler: handelt automatisch mit kurzen Pausen
@@ -205,12 +214,9 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
             shownPos={shownPos}
             step={step}
             highlightRing={highlightRing}
+            centerDie={die.busy ? { value: die.face, rolling: true, caption: 'Würfelt …' } : centerDie ? { ...centerDie, rolling: false } : null}
           />
-          {die.busy && (
-            <div className="board-dice" aria-hidden="true">
-              <Dice3D value={die.face} rolling size={92} />
-            </div>
-          )}
+
         </div>
 
         <section className="turn-bar" aria-live="polite">

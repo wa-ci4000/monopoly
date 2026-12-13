@@ -1,7 +1,8 @@
 import { towns, COLOR_HEX, COLOR_LABEL } from '../data/board';
 import type { GameState } from '../engine/game';
 import { groupProgress } from '../engine/game';
-import { PLAYER_COLORS } from '../lib/store';
+import { PLAYER_COLORS, PLAYER_FIGURES } from '../lib/store';
+import { Figure } from './Board';
 
 /** Spielerkarte mit Leben und Karteninventar (eigene Straßen, Gruppenfortschritt). */
 export function PlayerPanel({ state, playerId, active }: { state: GameState; playerId: number; active: boolean }) {
@@ -14,7 +15,7 @@ export function PlayerPanel({ state, playerId, active }: { state: GameState; pla
     <section className={`player-panel ${active ? 'player-active' : ''}`} style={{ borderColor: PLAYER_COLORS[playerId] }}>
       <header className="player-head">
         <span className="player-avatar" style={{ background: PLAYER_COLORS[playerId] }}>
-          {p.name.charAt(0).toUpperCase()}
+          <Figure kind={PLAYER_FIGURES[playerId]} color="#ffffff00" size={34} />
         </span>
         <div className="player-meta">
           <strong>{p.name}</strong>

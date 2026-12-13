@@ -46,5 +46,7 @@ export function remove(key: string): void {
 
 export const PLAYER_COLORS = ['#d81b60', '#00897b', '#5e35b1', '#6d4c41'];
 
-export type FigureKind = 'pawn' | 'car' | 'hat' | 'star';
-export const PLAYER_FIGURES: FigureKind[] = ['pawn', 'car', 'hat', 'star'];
+export type FigureKind = 'hat' | 'car' | 'dog' | 'ship';
+// Wie beim klassischen Monopoly: Hut, Auto, Hund, Schiff
+export const PLAYER_FIGURES: FigureKind[] = ['hat', 'car', 'dog', 'ship'];
+export const FIGURE_NAMES: Record<FigureKind, string> = { hat: 'Hut', car: 'Auto', dog: 'Hund', ship: 'Schiff' };
