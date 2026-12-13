@@ -10,7 +10,7 @@
  * ------------------------------------------------------------------ */
 import http from 'node:http';
 import { randomBytes, randomUUID, scryptSync, timingSafeEqual } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { closeSync, existsSync, fsyncSync, mkdirSync, openSync, readFileSync, renameSync, writeSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -64,7 +64,14 @@ function newCode() {
 }
 
 function load(file) {
-  if (file && existsSync(file)) return JSON.parse(readFileSync(file, 'utf8'));
+  if (file && existsSync(file)) {
+    // Eine beschädigte Datei wird NICHT stillschweigend überschrieben: der Server startet nicht.
+    try {
+      return JSON.parse(readFileSync(file, 'utf8'));
+    } catch (e) {
+      throw new Error(`Datendatei ${file} ist beschädigt und wurde nicht verändert: ${e.message}`);
+    }
+  }
   return { users: [], sessions: {}, leagues: [] };
 }
 
@@ -72,10 +79,20 @@ function load(file) {
 export function createApp({ dataFile = null, basePath = '' } = {}) {
   const prefix = basePath.replace(/\/$/, '');
   const db = load(dataFile);
+  // Atomar speichern: erst in eine temporäre Datei schreiben, auf die Platte bringen und
+  // dann umbenennen. Bricht der Prozess dazwischen ab, bleibt der letzte vollständige Stand erhalten.
   const persist = () => {
     if (!dataFile) return;
     mkdirSync(dirname(dataFile), { recursive: true });
-    writeFileSync(dataFile, JSON.stringify(db));
+    const tmp = `${dataFile}.tmp`;
+    const fd = openSync(tmp, 'w', 0o600);
+    try {
+      writeSync(fd, JSON.stringify(db));
+      fsyncSync(fd);
+    } finally {
+      closeSync(fd);
+    }
+    renameSync(tmp, dataFile);
   };
 
   const userOf = (token) => {

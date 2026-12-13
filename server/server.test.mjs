@@ -138,3 +138,42 @@ test('Pfad-Präfix (/monopoly) wird akzeptiert, mit und ohne Proxy-Kürzung', as
     server.close();
   }
 });
+
+test('Datei wird atomar gespeichert und bleibt nach Neustart lesbar', async () => {
+  const { mkdtempSync, readFileSync, existsSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const dir = mkdtempSync(join(tmpdir(), 'mm-'));
+  const file = join(dir, 'ligen.json');
+  const first = createApp({ dataFile: file });
+  await new Promise((r) => first.server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${first.server.address().port}`;
+  const post = (path, body, token) => fetch(base + path, {
+    method: 'POST', headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : {}) }, body: JSON.stringify(body),
+  }).then(async (r) => ({ status: r.status, data: await r.json() }));
+  const reg = await post('/api/register', { name: 'Speicher', password: 'geheim123' });
+  await post('/api/leagues', { name: 'Dauerhaft', gameMinutes: 10, questionSeconds: 30, themen: ['x'] }, reg.data.token);
+  first.server.close();
+  assert.equal(existsSync(file + '.tmp'), false, 'keine temporäre Datei zurückgelassen');
+  // Neustart: Daten sind noch da
+  const second = createApp({ dataFile: file });
+  await new Promise((r) => second.server.listen(0, '127.0.0.1', r));
+  const base2 = `http://127.0.0.1:${second.server.address().port}`;
+  const list = await fetch(base2 + '/api/leagues', { headers: { Authorization: `Bearer ${reg.data.token}` } });
+  const body = await list.json();
+  second.server.close();
+  assert.equal(body.leagues.length, 1);
+  assert.equal(body.leagues[0].name, 'Dauerhaft');
+  assert.equal(JSON.parse(readFileSync(file, 'utf8')).users.length, 1);
+});
+
+test('beschädigte Datendatei verhindert den Start statt Daten zu löschen', async () => {
+  const { mkdtempSync, writeFileSync, readFileSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const dir = mkdtempSync(join(tmpdir(), 'mm-'));
+  const file = join(dir, 'ligen.json');
+  writeFileSync(file, '{"users": [kaputt');
+  assert.throws(() => createApp({ dataFile: file }), /beschädigt/);
+  assert.equal(readFileSync(file, 'utf8'), '{"users": [kaputt');
+});
