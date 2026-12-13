@@ -1,36 +1,56 @@
 import katex from 'katex';
 
 /**
- * Zeigt LaTeX-Zeilen an. Reine Textzeilen (\text{...}) werden als Fließtext gesetzt,
- * damit sie umbrechen. Formelzeilen werden mit KaTeX gerendert und bei Bedarf horizontal scrollbar.
+ * Zeigt Aufgaben- und Lösungszeilen an. Eine Zeile besteht aus Text (\text{...}) und Formeln.
+ * Text bricht als Fließtext um, Formeln werden mit KaTeX gesetzt. So wird nichts als Formel
+ * gesetzt, was Text ist, und lange Zeilen brechen zwischen Wörtern und Formeln um.
  */
 export function MathLines({ lines, className }: { lines: string[]; className?: string }) {
   return (
     <div className={className ?? 'math-lines'}>
-      {lines.map((l, i) => {
-        const plain = plainTextOf(l);
-        if (plain !== null) {
-          return <p key={i} className="math-line text-line">{plain}</p>;
-        }
-        return (
-          <div key={i} className="math-line formula-line" dangerouslySetInnerHTML={{ __html: renderTex(l) }} />
-        );
-      })}
+      {lines.map((l, i) => (
+        <div key={i} className="math-line">
+          {splitLine(l).map((part, k) => (
+            <span key={k}>
+              {part.t === 'text' ? (
+                <span className="seg-text">{part.v}</span>
+              ) : (
+                <span className="seg-math" dangerouslySetInnerHTML={{ __html: renderTex(part.v) }} />
+              )}
+              {' '}
+            </span>
+          ))}
+        </div>
+      ))}
     </div>
   );
 }
 
-/** Erkennt Zeilen, die nur aus einem \text{...}-Block bestehen, und gibt den Klartext zurück. */
-export function plainTextOf(line: string): string | null {
-  const m = line.trim().match(/^\\text\{([\s\S]*)\}$/);
-  if (!m || m[1].includes('{') || m[1].includes('}')) return null;
-  return m[1]
+export type Part = { t: 'text' | 'math'; v: string };
+
+/** Zerlegt eine Zeile in Text- und Formelabschnitte. */
+export function splitLine(line: string): Part[] {
+  const out: Part[] = [];
+  const re = /\\text\{((?:[^{}]|\{[^{}]*\})*)\}/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(line))) {
+    if (m.index > last) out.push({ t: 'math', v: line.slice(last, m.index).trim() });
+    out.push({ t: 'text', v: unescapeTex(m[1]) });
+    last = re.lastIndex;
+  }
+  if (last < line.length) out.push({ t: 'math', v: line.slice(last).trim() });
+  return out.filter((p) => p.v.length > 0);
+}
+
+function unescapeTex(t: string): string {
+  return t
+    .replace(/\\textbackslash\{\}/g, '\\')
     .replace(/\\&/g, '&')
     .replace(/\\%/g, '%')
     .replace(/\\\$/g, '$')
     .replace(/\\#/g, '#')
     .replace(/\\_/g, '_')
-    .replace(/\\textbackslash\{\}/g, '\\')
     .replace(/\\\{/g, '{')
     .replace(/\\\}/g, '}');
 }

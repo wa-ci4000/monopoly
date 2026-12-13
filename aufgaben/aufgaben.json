@@ -2310,13 +2310,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Berechne 15 % von 240 €.",
    "aufgabeTex": [
-    "Berechne 15 % von 240 €."
+    "\\text{Berechne} 15 \\text{\\% von} 240 \\text{€.}"
    ],
    "figur": null,
    "formel": "0.15*240",
    "antwort": "36",
    "loesungTex": [
-    "0,15 · 240 = 36"
+    "0{,}15 \\cdot  240 = 36"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2331,13 +2331,14 @@
    "schwierigkeit": 1,
    "aufgabe": "In einer Klasse mit 28 Schülern sind 21 Jungen. Wie viel Prozent sind das?",
    "aufgabeTex": [
-    "In einer Klasse mit 28 Schülern sind 21 Jungen. Wie viel Prozent sind das?"
+    "\\text{In einer Klasse mit} 28 \\text{Schülern sind} 21 \\text{Jungen.}",
+    "\\text{Wie viel Prozent sind das?}"
    ],
    "figur": null,
    "formel": "21/28*100",
    "antwort": "75",
    "loesungTex": [
-    "21 : 28 · 100 = 75"
+    "21 \\div  28 \\cdot  100 = 75"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2352,13 +2353,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Preis von 45 € wird um 20 % erhöht. Wie teuer ist er danach?",
    "aufgabeTex": [
-    "Ein Preis von 45 € wird um 20 % erhöht. Wie teuer ist er danach?"
+    "\\text{Ein Preis von} 45 \\text{€ wird um} 20 \\text{\\% erhöht.}",
+    "\\text{Wie teuer ist er danach?}"
    ],
    "figur": null,
    "formel": "45*1.2",
    "antwort": "54",
    "loesungTex": [
-    "45 · 1,2 = 54"
+    "45 \\cdot  1{,}2 = 54"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2373,13 +2375,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Nach einem Rabatt von 15 % kostet ein Buch 34 €. Wie teuer war es vorher?",
    "aufgabeTex": [
-    "Nach einem Rabatt von 15 % kostet ein Buch 34 €. Wie teuer war es vorher?"
+    "\\text{Nach einem Rabatt von} 15 \\text{\\% kostet ein Buch} 34 \\text{€.}",
+    "\\text{Wie teuer war es vorher?}"
    ],
    "figur": null,
    "formel": "34/0.85",
    "antwort": "40",
    "loesungTex": [
-    "Neuer Preis = 85 % des alten Preises, also 34 : 0,85 = 40"
+    "\\text{Neuer Preis} = 85 \\text{\\% des alten Preises, also} 34 \\div  0{,}85 = 40"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2394,13 +2397,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Grundstück hat 400 m². 30 % davon sind bebaut. Wie viele m² sind bebaut?",
    "aufgabeTex": [
-    "Ein Grundstück hat 400 m². 30 % davon sind bebaut. Wie viele m² sind bebaut?"
+    "\\text{Ein Grundstück hat} 400 \\text{m².} 30 \\text{\\% davon sind bebaut.}",
+    "\\text{Wie viele m² sind bebaut?}"
    ],
    "figur": null,
    "formel": "0.3*400",
    "antwort": "120",
    "loesungTex": [
-    "0,3 · 400 = 120"
+    "0{,}3 \\cdot  400 = 120"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2415,13 +2419,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Auf ein Konto mit 2000 € werden 3 % Zinsen für ein Jahr gezahlt. Wie viel Zinsen gibt es?",
    "aufgabeTex": [
-    "Auf ein Konto mit 2000 € werden 3 % Zinsen für ein Jahr gezahlt. Wie viel Zinsen gibt es?"
+    "\\text{Auf ein Konto mit} 2000 \\text{€ werden} 3 \\text{\\% Zinsen für ein Jahr gezahlt.}",
+    "\\text{Wie viel Zinsen gibt es?}"
    ],
    "figur": null,
    "formel": "2000*0.03",
    "antwort": "60",
    "loesungTex": [
-    "2000 · 0,03 = 60"
+    "2000 \\cdot  0{,}03 = 60"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2436,13 +2441,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Kapital von 1500 € wird 3 Jahre lang mit 4 % pro Jahr verzinst (einfache Zinsen). Wie hoch sind die Zinsen insgesamt?",
    "aufgabeTex": [
-    "Ein Kapital von 1500 € wird 3 Jahre lang mit 4 % pro Jahr verzinst (einfache Zinsen). Wie hoch sind die Zinsen insgesamt?"
+    "\\text{Ein Kapital von} 1500 \\text{€ wird} 3 \\text{Jahre lang mit} 4 \\text{\\% pro Jahr verzinst (einfache Zinsen).}",
+    "\\text{Wie hoch sind die Zinsen insgesamt?}"
    ],
    "figur": null,
    "formel": "1500*0.04*3",
    "antwort": "180",
    "loesungTex": [
-    "1500 · 0,04 · 3 = 180"
+    "1500 \\cdot  0{,}04 \\cdot  3 = 180"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2457,13 +2463,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Aus 800 € entstehen in einem Jahr 28 € Zinsen. Wie hoch ist der Zinssatz?",
    "aufgabeTex": [
-    "Aus 800 € entstehen in einem Jahr 28 € Zinsen. Wie hoch ist der Zinssatz?"
+    "\\text{Aus} 800 \\text{€ entstehen in einem Jahr} 28 \\text{€ Zinsen.}",
+    "\\text{Wie hoch ist der Zinssatz?}"
    ],
    "figur": null,
    "formel": "28/800*100",
    "antwort": "3.5",
    "loesungTex": [
-    "28 : 800 · 100 = 3,5 (%)"
+    "28 \\div  800 \\cdot  100 = 3{,}5 \\text{(\\%)}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2478,13 +2485,14 @@
    "schwierigkeit": 1,
    "aufgabe": "3 kg Äpfel kosten 4,50 €. Was kosten 5 kg?",
    "aufgabeTex": [
-    "3 kg Äpfel kosten 4,50 €. Was kosten 5 kg?"
+    "3 \\text{kg Äpfel kosten} 4{,}50 \\text{€.}",
+    "\\text{Was kosten} 5 \\text{kg?}"
    ],
    "figur": null,
    "formel": "4.5/3*5",
    "antwort": "7.5",
    "loesungTex": [
-    "4,50 € : 3 · 5 = 7,50 €"
+    "4{,}50 \\text{€} \\div  3 \\cdot  5 = 7{,}50 \\text{€}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2499,13 +2507,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Auto braucht auf 100 km 6 Liter. Wie viel Liter braucht es für 350 km?",
    "aufgabeTex": [
-    "Ein Auto braucht auf 100 km 6 Liter. Wie viel Liter braucht es für 350 km?"
+    "\\text{Ein Auto braucht auf} 100 \\text{km} 6 \\text{Liter.}",
+    "\\text{Wie viel Liter braucht es für} 350 \\text{km?}"
    ],
    "figur": null,
    "formel": "6/100*350",
    "antwort": "21",
    "loesungTex": [
-    "6 : 100 · 350 = 21 Liter"
+    "6 \\div  100 \\cdot  350 = 21 \\text{Liter}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2520,13 +2529,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Zug fährt konstant 60 km/h. Wie lange braucht er für 300 km?",
    "aufgabeTex": [
-    "Ein Zug fährt konstant 60 km/h. Wie lange braucht er für 300 km?"
+    "\\text{Ein Zug fährt konstant} 60 \\text{km/h.}",
+    "\\text{Wie lange braucht er für} 300 \\text{km?}"
    ],
    "figur": null,
    "formel": "300/60",
    "antwort": "5",
    "loesungTex": [
-    "300 : 60 = 5 Stunden"
+    "300 \\div  60 = 5 \\text{Stunden}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2541,13 +2551,14 @@
    "schwierigkeit": 2,
    "aufgabe": "5 Arbeiter brauchen für eine Aufgabe 12 Tage. Wie lange brauchen 4 Arbeiter (gleiche Leistung)?",
    "aufgabeTex": [
-    "5 Arbeiter brauchen für eine Aufgabe 12 Tage. Wie lange brauchen 4 Arbeiter (gleiche Leistung)?"
+    "5 \\text{Arbeiter brauchen für eine Aufgabe} 12 \\text{Tage.}",
+    "\\text{Wie lange brauchen} 4 \\text{Arbeiter (gleiche Leistung)?}"
    ],
    "figur": null,
    "formel": "5*12/4",
    "antwort": "15",
    "loesungTex": [
-    "Produkt Arbeiter · Tage bleibt gleich: 5 · 12 = 60, also 60 : 4 = 15 Tage"
+    "\\text{Produkt Arbeiter} \\cdot  \\text{Tage bleibt gleich:} 5 \\cdot  12 = 60 \\text{, also} 60 \\div  4 = 15 \\text{Tage}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2562,13 +2573,14 @@
    "schwierigkeit": 2,
    "aufgabe": "12 Maler streichen einen Raum in 6 Tagen. Wie viele Maler schaffen es in 4 Tagen?",
    "aufgabeTex": [
-    "12 Maler streichen einen Raum in 6 Tagen. Wie viele Maler schaffen es in 4 Tagen?"
+    "12 \\text{Maler streichen einen Raum in} 6 \\text{Tagen.}",
+    "\\text{Wie viele Maler schaffen es in} 4 \\text{Tagen?}"
    ],
    "figur": null,
    "formel": "12*6/4",
    "antwort": "18",
    "loesungTex": [
-    "12 · 6 = 72, also 72 : 4 = 18 Maler"
+    "12 \\cdot  6 = 72 \\text{, also} 72 \\div  4 = 18 \\text{Maler}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2583,13 +2595,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Löse die Gleichung: 3x + 7 = 22",
    "aufgabeTex": [
-    "Löse die Gleichung: 3x + 7 = 22"
+    "\\text{Löse die Gleichung:} 3x + 7 = 22"
    ],
    "figur": null,
    "formel": "(22-7)/3",
    "antwort": "5",
    "loesungTex": [
-    "3x = 15, also x = 5"
+    "3x = 15 \\text{, also} x = 5"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2604,13 +2616,13 @@
    "schwierigkeit": 2,
    "aufgabe": "Löse die Gleichung: 5x − 4 = 2x + 11",
    "aufgabeTex": [
-    "Löse die Gleichung: 5x − 4 = 2x + 11"
+    "\\text{Löse die Gleichung:} 5x - 4 = 2x + 11"
    ],
    "figur": null,
    "formel": "(11+4)/(5-2)",
    "antwort": "5",
    "loesungTex": [
-    "3x = 15, also x = 5"
+    "3x = 15 \\text{, also} x = 5"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2625,13 +2637,13 @@
    "schwierigkeit": 2,
    "aufgabe": "Löse die Gleichung: 4(x − 2) = 20",
    "aufgabeTex": [
-    "Löse die Gleichung: 4(x − 2) = 20"
+    "\\text{Löse die Gleichung:} 4(x - 2) = 20"
    ],
    "figur": null,
    "formel": "20/4+2",
    "antwort": "7",
    "loesungTex": [
-    "x − 2 = 5, also x = 7"
+    "x - 2 = 5 \\text{, also} x = 7"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2646,13 +2658,13 @@
    "schwierigkeit": 2,
    "aufgabe": "Löse die Gleichung: x/3 + 5 = 9",
    "aufgabeTex": [
-    "Löse die Gleichung: x/3 + 5 = 9"
+    "\\text{Löse die Gleichung:} \\frac{x}{3} + 5 = 9"
    ],
    "figur": null,
    "formel": "(9-5)*3",
    "antwort": "12",
    "loesungTex": [
-    "x/3 = 4, also x = 12"
+    "\\frac{x}{3} = 4 \\text{, also} x = 12"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2667,13 +2679,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Zwei Scheitelwinkel: Einer misst 47°. Wie groß ist der andere?",
    "aufgabeTex": [
-    "Zwei Scheitelwinkel: Einer misst 47°. Wie groß ist der andere?"
+    "\\text{Zwei Scheitelwinkel: Einer misst} 47^{\\circ} \\text{.}",
+    "\\text{Wie groß ist der andere?}"
    ],
    "figur": null,
    "formel": "47",
    "antwort": "47",
    "loesungTex": [
-    "Scheitelwinkel sind gleich groß."
+    "\\text{Scheitelwinkel sind gleich groß.}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2688,13 +2701,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Nebenwinkel misst 123°. Wie groß ist der andere Nebenwinkel?",
    "aufgabeTex": [
-    "Ein Nebenwinkel misst 123°. Wie groß ist der andere Nebenwinkel?"
+    "\\text{Ein Nebenwinkel misst} 123^{\\circ} \\text{.}",
+    "\\text{Wie groß ist der andere Nebenwinkel?}"
    ],
    "figur": null,
    "formel": "180-123",
    "antwort": "57",
    "loesungTex": [
-    "Nebenwinkel ergänzen sich zu 180°."
+    "\\text{Nebenwinkel ergänzen sich zu} 180^{\\circ} \\text{.}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2709,13 +2723,14 @@
    "schwierigkeit": 1,
    "aufgabe": "In einem Dreieck messen zwei Winkel 58° und 67°. Wie groß ist der dritte?",
    "aufgabeTex": [
-    "In einem Dreieck messen zwei Winkel 58° und 67°. Wie groß ist der dritte?"
+    "\\text{In einem Dreieck messen zwei Winkel} 58^{\\circ} \\text{und} 67^{\\circ} \\text{.}",
+    "\\text{Wie groß ist der dritte?}"
    ],
    "figur": null,
    "formel": "180-58-67",
    "antwort": "55",
    "loesungTex": [
-    "Die Winkelsumme im Dreieck ist 180°."
+    "\\text{Die Winkelsumme im Dreieck ist} 180^{\\circ} \\text{.}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2730,13 +2745,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein gleichschenkliges Dreieck hat an der Basis je 40°. Wie groß ist der Winkel an der Spitze?",
    "aufgabeTex": [
-    "Ein gleichschenkliges Dreieck hat an der Basis je 40°. Wie groß ist der Winkel an der Spitze?"
+    "\\text{Ein gleichschenkliges Dreieck hat an der Basis je} 40^{\\circ} \\text{.}",
+    "\\text{Wie groß ist der Winkel an der Spitze?}"
    ],
    "figur": null,
    "formel": "180-2*40",
    "antwort": "100",
    "loesungTex": [
-    "180° − 2 · 40° = 100°"
+    "180^{\\circ} - 2 \\cdot  40^{\\circ} = 100^{\\circ}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2751,13 +2767,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Viereck hat die Winkel 85°, 110° und 70°. Wie groß ist der vierte Winkel?",
    "aufgabeTex": [
-    "Ein Viereck hat die Winkel 85°, 110° und 70°. Wie groß ist der vierte Winkel?"
+    "\\text{Ein Viereck hat die Winkel} 85^{\\circ} \\text{,} 110^{\\circ} \\text{und} 70^{\\circ} \\text{.}",
+    "\\text{Wie groß ist der vierte Winkel?}"
    ],
    "figur": null,
    "formel": "360-85-110-70",
    "antwort": "95",
    "loesungTex": [
-    "Die Winkelsumme im Viereck ist 360°."
+    "\\text{Die Winkelsumme im Viereck ist} 360^{\\circ} \\text{.}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2772,13 +2789,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Begründe: Stufenwinkel an parallelen Geraden sind gleich groß.",
    "aufgabeTex": [
-    "Begründe: Stufenwinkel an parallelen Geraden sind gleich groß."
+    "\\text{Begründe: Stufenwinkel an parallelen Geraden sind gleich groß.}"
    ],
    "figur": null,
    "formel": null,
    "antwort": null,
    "loesungTex": [
-    "Parallele Geraden schneiden eine Querschnittsgerade unter gleichen Winkeln. Die Stufenwinkel liegen in gleicher Lage an dieser Querschnittsgeraden, also sind sie gleich groß."
+    "\\text{Parallele Geraden schneiden eine Querschnittsgerade unter gleichen Winkeln.}",
+    "\\text{Die Stufenwinkel liegen in gleicher Lage an dieser Querschnittsgeraden, also sind sie gleich groß.}"
    ],
    "hinweis": null,
    "status": "neu, Lösung von Hand"
@@ -2793,13 +2811,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Dreieck hat die Grundseite g = 8 cm und die Höhe h = 5 cm. Berechne den Flächeninhalt.",
    "aufgabeTex": [
-    "Ein Dreieck hat die Grundseite g = 8 cm und die Höhe h = 5 cm. Berechne den Flächeninhalt."
+    "\\text{Ein Dreieck hat die Grundseite g} = 8 \\text{cm und die Höhe h} = 5 \\text{cm.}",
+    "\\text{Berechne den Flächeninhalt.}"
    ],
    "figur": null,
    "formel": "8*5/2",
    "antwort": "20",
    "loesungTex": [
-    "A = g · h : 2 = 20 cm²"
+    "\\text{A} = \\text{g} \\cdot  \\text{h} \\div  2 = 20 \\text{cm²}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2814,13 +2833,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Trapez hat die parallelen Seiten a = 6 cm und c = 10 cm und die Höhe h = 4 cm. Berechne den Flächeninhalt.",
    "aufgabeTex": [
-    "Ein Trapez hat die parallelen Seiten a = 6 cm und c = 10 cm und die Höhe h = 4 cm. Berechne den Flächeninhalt."
+    "\\text{Ein Trapez hat die parallelen Seiten} a = 6 \\text{cm und} c = 10 \\text{cm und die Höhe h} = 4 \\text{cm.}",
+    "\\text{Berechne den Flächeninhalt.}"
    ],
    "figur": null,
    "formel": "(6+10)/2*4",
    "antwort": "32",
    "loesungTex": [
-    "A = (a + c) : 2 · h = 32 cm²"
+    "\\text{A} = \\text{(a} + \\text{c)} \\div  2 \\cdot  \\text{h} = 32 \\text{cm²}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2835,13 +2855,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Rechteck hat die Seiten x und x + 3. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.",
    "aufgabeTex": [
-    "Ein Rechteck hat die Seiten x und x + 3. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn."
+    "\\text{Ein Rechteck hat die Seiten} x \\text{und} x + 3 \\text{.}",
+    "\\text{Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.}"
    ],
    "figur": null,
    "formel": "x*(x+3)",
    "antwort": "x^2+3*x",
    "loesungTex": [
-    "A = x · (x + 3) = x² + 3x"
+    "\\text{A} = x \\cdot  \\text{(x} + 3) = \\text{x²} + 3x"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2856,13 +2877,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Dreieck hat die Grundseite 2x und die Höhe x + 1. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.",
    "aufgabeTex": [
-    "Ein Dreieck hat die Grundseite 2x und die Höhe x + 1. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn."
+    "\\text{Ein Dreieck hat die Grundseite} 2x \\text{und die Höhe} x + 1 \\text{.}",
+    "\\text{Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.}"
    ],
    "figur": null,
    "formel": "2*x*(x+1)/2",
    "antwort": "x^2+x",
    "loesungTex": [
-    "A = 2x · (x + 1) : 2 = x² + x"
+    "\\text{A} = 2x \\cdot  \\text{(x} + 1) \\div  2 = \\text{x²} + x"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2877,13 +2899,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Quader hat die Kanten 4 cm, 3 cm und 2 cm. Berechne das Volumen.",
    "aufgabeTex": [
-    "Ein Quader hat die Kanten 4 cm, 3 cm und 2 cm. Berechne das Volumen."
+    "\\text{Ein Quader hat die Kanten} 4 \\text{cm,} 3 \\text{cm und} 2 \\text{cm.}",
+    "\\text{Berechne das Volumen.}"
    ],
    "figur": null,
    "formel": "4*3*2",
    "antwort": "24",
    "loesungTex": [
-    "V = a · b · c = 24 cm³"
+    "\\text{V} = a \\cdot  b \\cdot  c = 24 \\text{cm³}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2898,13 +2921,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Würfel hat die Kantenlänge 5 cm. Berechne die Oberfläche.",
    "aufgabeTex": [
-    "Ein Würfel hat die Kantenlänge 5 cm. Berechne die Oberfläche."
+    "\\text{Ein Würfel hat die Kantenlänge} 5 \\text{cm.}",
+    "\\text{Berechne die Oberfläche.}"
    ],
    "figur": null,
    "formel": "6*5^2",
    "antwort": "150",
    "loesungTex": [
-    "O = 6 · a² = 150 cm²"
+    "\\text{O} = 6 \\cdot  \\text{a²} = 150 \\text{cm²}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2919,13 +2943,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Quader hat die Kanten a, a und 2a. Stelle einen Term für das Volumen auf und vereinfache ihn.",
    "aufgabeTex": [
-    "Ein Quader hat die Kanten a, a und 2a. Stelle einen Term für das Volumen auf und vereinfache ihn."
+    "\\text{Ein Quader hat die Kanten} a \\text{,} a \\text{und} 2a \\text{.}",
+    "\\text{Stelle einen Term für das Volumen auf und vereinfache ihn.}"
    ],
    "figur": null,
    "formel": "a*a*2*a",
    "antwort": "2*a^3",
    "loesungTex": [
-    "V = a · a · 2a = 2a³"
+    "\\text{V} = a \\cdot  a \\cdot  2a = \\text{2a³}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2940,13 +2965,15 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Prisma hat als Grundfläche ein Dreieck mit g = 6 cm und h = 4 cm. Die Höhe des Prismas ist 10 cm. Berechne das Volumen.",
    "aufgabeTex": [
-    "Ein Prisma hat als Grundfläche ein Dreieck mit g = 6 cm und h = 4 cm. Die Höhe des Prismas ist 10 cm. Berechne das Volumen."
+    "\\text{Ein Prisma hat als Grundfläche ein Dreieck mit g} = 6 \\text{cm und h} = 4 \\text{cm.}",
+    "\\text{Die Höhe des Prismas ist} 10 \\text{cm.}",
+    "\\text{Berechne das Volumen.}"
    ],
    "figur": null,
    "formel": "6*4/2*10",
    "antwort": "120",
    "loesungTex": [
-    "V = Grundfläche · Höhe = (6 · 4 : 2) · 10 = 120 cm³"
+    "\\text{V} = \\text{Grundfläche} \\cdot  \\text{Höhe} = (6 \\cdot  4 \\div  2) \\cdot  10 = 120 \\text{cm³}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2961,13 +2988,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Berechne: (−3) · (−4) − 2 · 5",
    "aufgabeTex": [
-    "Berechne: (−3) · (−4) − 2 · 5"
+    "\\text{Berechne:} (-3) \\cdot  (-4) - 2 \\cdot  5"
    ],
    "figur": null,
    "formel": "(-3)*(-4)-2*5",
    "antwort": "2",
    "loesungTex": [
-    "12 − 10 = 2"
+    "12 - 10 = 2"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -2982,13 +3009,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Berechne: −15 : 3 + (−2) · (−4)",
    "aufgabeTex": [
-    "Berechne: −15 : 3 + (−2) · (−4)"
+    "\\text{Berechne:} -15 \\div  3 + (-2) \\cdot  (-4)"
    ],
    "figur": null,
    "formel": "-15/3+(-2)*(-4)",
    "antwort": "3",
    "loesungTex": [
-    "−5 + 8 = 3"
+    "-5 + 8 = 3"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3003,13 +3030,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Die Temperatur beträgt 4 °C und fällt um 9 Grad. Welche Temperatur herrscht danach?",
    "aufgabeTex": [
-    "Die Temperatur beträgt 4 °C und fällt um 9 Grad. Welche Temperatur herrscht danach?"
+    "\\text{Die Temperatur beträgt} 4 \\text{°C und fällt um} 9 \\text{Grad.}",
+    "\\text{Welche Temperatur herrscht danach?}"
    ],
    "figur": null,
    "formel": "4-9",
    "antwort": "-5",
    "loesungTex": [
-    "4 − 9 = −5 °C"
+    "4 - 9 = -5 \\text{°C}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3024,13 +3052,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Vereinfache: 3(x + 4) − 2x",
    "aufgabeTex": [
-    "Vereinfache: 3(x + 4) − 2x"
+    "\\text{Vereinfache:} 3(x + 4) - 2x"
    ],
    "figur": null,
    "formel": "3*(x+4)-2*x",
    "antwort": "x+12",
    "loesungTex": [
-    "3x + 12 − 2x = x + 12"
+    "3x + 12 - 2x = x + 12"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3045,13 +3073,13 @@
    "schwierigkeit": 2,
    "aufgabe": "Vereinfache: 5a − (2a − 3) + 4",
    "aufgabeTex": [
-    "Vereinfache: 5a − (2a − 3) + 4"
+    "\\text{Vereinfache:} 5a - (2a - 3) + 4"
    ],
    "figur": null,
    "formel": "5*a-(2*a-3)+4",
    "antwort": "3*a+7",
    "loesungTex": [
-    "5a − 2a + 3 + 4 = 3a + 7"
+    "5a - 2a + 3 + 4 = 3a + 7"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3066,13 +3094,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Vereinfache: (6x − 9) : 3",
    "aufgabeTex": [
-    "Vereinfache: (6x − 9) : 3"
+    "\\text{Vereinfache:} (6x - 9) \\div  3"
    ],
    "figur": null,
    "formel": "(6*x-9)/3",
    "antwort": "2*x-3",
    "loesungTex": [
-    "6x : 3 − 9 : 3 = 2x − 3"
+    "6x \\div  3 - 9 \\div  3 = 2x - 3"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3087,13 +3115,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Begründe: Das Produkt zweier aufeinanderfolgender ungerader Zahlen ist ungerade.",
    "aufgabeTex": [
-    "Begründe: Das Produkt zweier aufeinanderfolgender ungerader Zahlen ist ungerade."
+    "\\text{Begründe: Das Produkt zweier aufeinanderfolgender ungerader Zahlen ist ungerade.}"
    ],
    "figur": null,
    "formel": null,
    "antwort": null,
    "loesungTex": [
-    "Ungerade Zahlen haben die Form 2a+1 und 2a+3. Das Produkt (2a+1)(2a+3) = 4a² + 8a + 3 = 2(2a² + 4a + 1) + 1 ist ungerade."
+    "\\text{Ungerade Zahlen haben die Form} 2a+1 \\text{und} 2a+3 \\text{.}",
+    "\\text{Das Produkt} (2a+1)(2a+3) = 4a^{2} + 8a + 3 = 2(2a^{2} + 4a + 1) + 1 \\text{ist ungerade.}"
    ],
    "hinweis": null,
    "status": "neu, Lösung von Hand"
@@ -3108,13 +3137,14 @@
    "schwierigkeit": 3,
    "aufgabe": "Begründe: (2n + 1)² − 1 ist für jede natürliche Zahl n durch 4 teilbar.",
    "aufgabeTex": [
-    "Begründe: (2n + 1)² − 1 ist für jede natürliche Zahl n durch 4 teilbar."
+    "\\text{Begründe:} (2n + 1)^{2} - 1 \\text{ist für jede natürliche Zahl} n \\text{durch} 4 \\text{teilbar.}"
    ],
    "figur": null,
    "formel": null,
    "antwort": null,
    "loesungTex": [
-    "(2n+1)² − 1 = 4n² + 4n + 1 − 1 = 4n(n + 1). Da n(n + 1) eine ganze Zahl ist, ist der Term durch 4 teilbar."
+    "(2n+1)^{2} - 1 = 4n^{2} + 4n + 1 - 1 = 4n(n + 1) \\text{.}",
+    "\\text{Da n(n} + 1) \\text{eine ganze Zahl ist, ist der Term durch} 4 \\text{teilbar.}"
    ],
    "hinweis": null,
    "status": "neu, Lösung von Hand"
@@ -3129,13 +3159,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Berechne den Mittelwert der Zahlen 4, 7, 9, 12 und 8.",
    "aufgabeTex": [
-    "Berechne den Mittelwert der Zahlen 4, 7, 9, 12 und 8."
+    "\\text{Berechne den Mittelwert der Zahlen} 4 \\text{,} 7 \\text{,} 9 \\text{,} 12 \\text{und} 8 \\text{.}"
    ],
    "figur": null,
    "formel": "(4+7+9+12+8)/5",
    "antwort": "8",
    "loesungTex": [
-    "40 : 5 = 8"
+    "40 \\div  5 = 8"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3150,13 +3180,15 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Würfel wird 50-mal geworfen. Die Sechs fällt 9-mal. Wie groß ist die relative Häufigkeit?",
    "aufgabeTex": [
-    "Ein Würfel wird 50-mal geworfen. Die Sechs fällt 9-mal. Wie groß ist die relative Häufigkeit?"
+    "\\text{Ein Würfel wird 50-mal geworfen.}",
+    "\\text{Die Sechs fällt 9-mal.}",
+    "\\text{Wie groß ist die relative Häufigkeit?}"
    ],
    "figur": null,
    "formel": "9/50",
    "antwort": "0.18",
    "loesungTex": [
-    "9 : 50 = 0,18"
+    "9 \\div  50 = 0{,}18"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3171,13 +3203,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Bestimme den Median der Zahlen 3, 5, 6, 8, 9, 10, 12.",
    "aufgabeTex": [
-    "Bestimme den Median der Zahlen 3, 5, 6, 8, 9, 10, 12."
+    "\\text{Bestimme den Median der Zahlen} 3 \\text{,} 5 \\text{,} 6 \\text{,} 8 \\text{,} 9 \\text{,} 10 \\text{,} 12 \\text{.}"
    ],
    "figur": null,
    "formel": "8",
    "antwort": "8",
    "loesungTex": [
-    "Die mittlere von 7 geordneten Zahlen ist die 4. Zahl: 8."
+    "\\text{Die mittlere von} 7 \\text{geordneten Zahlen ist die} 4 \\text{.}",
+    "\\text{Zahl:} 8 \\text{.}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3192,13 +3225,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Berechne 25 % von 80.",
    "aufgabeTex": [
-    "Berechne 25 % von 80."
+    "\\text{Berechne} 25 \\text{\\% von} 80 \\text{.}"
    ],
    "figur": null,
    "formel": "0.25*80",
    "antwort": "20",
    "loesungTex": [
-    "0,25 · 80 = 20"
+    "0{,}25 \\cdot  80 = 20"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3213,13 +3246,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Heft kostet 1,20 €. Was kosten 7 Hefte?",
    "aufgabeTex": [
-    "Ein Heft kostet 1,20 €. Was kosten 7 Hefte?"
+    "\\text{Ein Heft kostet} 1{,}20 \\text{€.}",
+    "\\text{Was kosten} 7 \\text{Hefte?}"
    ],
    "figur": null,
    "formel": "1.2*7",
    "antwort": "8.4",
    "loesungTex": [
-    "7 · 1,20 € = 8,40 €"
+    "7 \\cdot  1{,}20 \\text{€} = 8{,}40 \\text{€}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3234,13 +3268,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Berechne: 7 · (−3)",
    "aufgabeTex": [
-    "Berechne: 7 · (−3)"
+    "\\text{Berechne:} 7 \\cdot  (-3)"
    ],
    "figur": null,
    "formel": "7*(-3)",
    "antwort": "-21",
    "loesungTex": [
-    "7 · (−3) = −21"
+    "7 \\cdot  (-3) = -21"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3255,13 +3289,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Berechne: 3/4 + 1/8",
    "aufgabeTex": [
-    "Berechne: 3/4 + 1/8"
+    "\\text{Berechne:} \\frac{3}{4} + \\frac{1}{8}"
    ],
    "figur": null,
    "formel": "3/4+1/8",
    "antwort": "7/8",
    "loesungTex": [
-    "6/8 + 1/8 = 7/8"
+    "\\frac{6}{8} + \\frac{1}{8} = \\frac{7}{8}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3276,7 +3310,7 @@
    "schwierigkeit": 1,
    "aufgabe": "Berechne: 12 − (−5)",
    "aufgabeTex": [
-    "Berechne: 12 − (−5)"
+    "\\text{Berechne:} 12 - (-5)"
    ],
    "figur": null,
    "formel": "12-(-5)",
@@ -3297,13 +3331,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Rechteck hat die Seiten 7 cm und 4 cm. Berechne den Flächeninhalt.",
    "aufgabeTex": [
-    "Ein Rechteck hat die Seiten 7 cm und 4 cm. Berechne den Flächeninhalt."
+    "\\text{Ein Rechteck hat die Seiten} 7 \\text{cm und} 4 \\text{cm.}",
+    "\\text{Berechne den Flächeninhalt.}"
    ],
    "figur": null,
    "formel": "7*4",
    "antwort": "28",
    "loesungTex": [
-    "A = 7 · 4 = 28 cm²"
+    "\\text{A} = 7 \\cdot  4 = 28 \\text{cm²}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3318,13 +3353,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Dreieck hat die Winkel 60° und 70°. Wie groß ist der dritte Winkel?",
    "aufgabeTex": [
-    "Ein Dreieck hat die Winkel 60° und 70°. Wie groß ist der dritte Winkel?"
+    "\\text{Ein Dreieck hat die Winkel} 60^{\\circ} \\text{und} 70^{\\circ} \\text{.}",
+    "\\text{Wie groß ist der dritte Winkel?}"
    ],
    "figur": null,
    "formel": "180-60-70",
    "antwort": "50",
    "loesungTex": [
-    "180° − 60° − 70° = 50°"
+    "180^{\\circ} - 60^{\\circ} - 70^{\\circ} = 50^{\\circ}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3339,13 +3375,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für eine 2?",
    "aufgabeTex": [
-    "Ein Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für eine 2?"
+    "\\text{Ein Würfel wird einmal geworfen.}",
+    "\\text{Wie groß ist die Wahrscheinlichkeit für eine} 2 \\text{?}"
    ],
    "figur": null,
    "formel": "1/6",
    "antwort": "1/6",
    "loesungTex": [
-    "1 günstiges Ergebnis von 6 gleich wahrscheinlichen: P = 1/6"
+    "1 \\text{günstiges Ergebnis von} 6 \\text{gleich wahrscheinlichen: P} = \\frac{1}{6}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3360,13 +3397,13 @@
    "schwierigkeit": 1,
    "aufgabe": "Löse die Gleichung: 2x = 14",
    "aufgabeTex": [
-    "Löse die Gleichung: 2x = 14"
+    "\\text{Löse die Gleichung:} 2x = 14"
    ],
    "figur": null,
    "formel": "14/2",
    "antwort": "7",
    "loesungTex": [
-    "x = 14 : 2 = 7"
+    "x = 14 \\div  2 = 7"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3381,13 +3418,15 @@
    "schwierigkeit": 1,
    "aufgabe": "Die Folge 3, 7, 11, 15, … hat das Bildungsgesetz a(n) = 4n − 1. Welches Glied steht an 6. Stelle?",
    "aufgabeTex": [
-    "Die Folge 3, 7, 11, 15, … hat das Bildungsgesetz a(n) = 4n − 1. Welches Glied steht an 6. Stelle?"
+    "\\text{Die Folge} 3 \\text{,} 7 \\text{,} 11 \\text{,} 15 \\text{, … hat das Bildungsgesetz a(n)} = 4n - 1 \\text{.}",
+    "\\text{Welches Glied steht an} 6 \\text{.}",
+    "\\text{Stelle?}"
    ],
    "figur": null,
    "formel": "4*6-1",
    "antwort": "23",
    "loesungTex": [
-    "a(6) = 4 · 6 − 1 = 23"
+    "a(6) = 4 \\cdot  6 - 1 = 23"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3402,13 +3441,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Kapital von 2500 € wird 2 Jahre lang mit 4 % verzinst (einfache Zinsen). Wie hoch sind die Zinsen?",
    "aufgabeTex": [
-    "Ein Kapital von 2500 € wird 2 Jahre lang mit 4 % verzinst (einfache Zinsen). Wie hoch sind die Zinsen?"
+    "\\text{Ein Kapital von} 2500 \\text{€ wird} 2 \\text{Jahre lang mit} 4 \\text{\\% verzinst (einfache Zinsen).}",
+    "\\text{Wie hoch sind die Zinsen?}"
    ],
    "figur": null,
    "formel": "2500*0.04*2",
    "antwort": "200",
    "loesungTex": [
-    "2500 · 0,04 · 2 = 200 €"
+    "2500 \\cdot  0{,}04 \\cdot  2 = 200 \\text{€}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3423,13 +3463,15 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Artikel kostet 65 €. Er wird um 30 % reduziert. Wie viel kostet er jetzt?",
    "aufgabeTex": [
-    "Ein Artikel kostet 65 €. Er wird um 30 % reduziert. Wie viel kostet er jetzt?"
+    "\\text{Ein Artikel kostet} 65 \\text{€.}",
+    "\\text{Er wird um} 30 \\text{\\% reduziert.}",
+    "\\text{Wie viel kostet er jetzt?}"
    ],
    "figur": null,
    "formel": "65*0.7",
    "antwort": "45.5",
    "loesungTex": [
-    "65 · 0,70 = 45,50 €"
+    "65 \\cdot  0{,}70 = 45{,}50 \\text{€}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3444,13 +3486,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Betrag von 240 € wird um 15 % erhöht. Wie hoch ist der neue Betrag?",
    "aufgabeTex": [
-    "Ein Betrag von 240 € wird um 15 % erhöht. Wie hoch ist der neue Betrag?"
+    "\\text{Ein Betrag von} 240 \\text{€ wird um} 15 \\text{\\% erhöht.}",
+    "\\text{Wie hoch ist der neue Betrag?}"
    ],
    "figur": null,
    "formel": "240*1.15",
    "antwort": "276",
    "loesungTex": [
-    "240 · 1,15 = 276 €"
+    "240 \\cdot  1{,}15 = 276 \\text{€}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3465,13 +3508,14 @@
    "schwierigkeit": 2,
    "aufgabe": "45 ist 15 % von einer Zahl. Wie groß ist diese Zahl?",
    "aufgabeTex": [
-    "45 ist 15 % von einer Zahl. Wie groß ist diese Zahl?"
+    "45 \\text{ist} 15 \\text{\\% von einer Zahl.}",
+    "\\text{Wie groß ist diese Zahl?}"
    ],
    "figur": null,
    "formel": "45/0.15",
    "antwort": "300",
    "loesungTex": [
-    "45 : 0,15 = 300"
+    "45 \\div  0{,}15 = 300"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3486,7 +3530,7 @@
    "schwierigkeit": 2,
    "aufgabe": "Berechne: (−2)² − 3 · (−4)",
    "aufgabeTex": [
-    "Berechne: (−2)² − 3 · (−4)"
+    "\\text{Berechne:} (-2)^{2} - 3 \\cdot  (-4)"
    ],
    "figur": null,
    "formel": "(-2)^2-3*(-4)",
@@ -3507,13 +3551,13 @@
    "schwierigkeit": 2,
    "aufgabe": "Berechne: (−3/4) · (−8/9) : (−2)",
    "aufgabeTex": [
-    "Berechne: (−3/4) · (−8/9) : (−2)"
+    "\\text{Berechne:} (-\\frac{3}{4}) \\cdot  (-\\frac{8}{9}) \\div  (-2)"
    ],
    "figur": null,
    "formel": "(-3/4)*(-8/9)/(-2)",
    "antwort": "-1/3",
    "loesungTex": [
-    "(2/3) : (−2) = −1/3"
+    "(\\frac{2}{3}) \\div  (-2) = -\\frac{1}{3}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3528,13 +3572,13 @@
    "schwierigkeit": 2,
    "aufgabe": "Berechne geschickt: 25 · 17 · 4",
    "aufgabeTex": [
-    "Berechne geschickt: 25 · 17 · 4"
+    "\\text{Berechne geschickt:} 25 \\cdot  17 \\cdot  4"
    ],
    "figur": null,
    "formel": "25*17*4",
    "antwort": "1700",
    "loesungTex": [
-    "(25 · 4) · 17 = 100 · 17 = 1700"
+    "(25 \\cdot  4) \\cdot  17 = 100 \\cdot  17 = 1700"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3549,13 +3593,13 @@
    "schwierigkeit": 2,
    "aufgabe": "Vereinfache: 4(2x − 3) − 3(x + 1)",
    "aufgabeTex": [
-    "Vereinfache: 4(2x − 3) − 3(x + 1)"
+    "\\text{Vereinfache:} 4(2x - 3) - 3(x + 1)"
    ],
    "figur": null,
    "formel": "4*(2x-3)-3*(x+1)",
    "antwort": "5x-15",
    "loesungTex": [
-    "8x − 12 − 3x − 3 = 5x − 15"
+    "8x - 12 - 3x - 3 = 5x - 15"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3570,13 +3614,13 @@
    "schwierigkeit": 2,
    "aufgabe": "Vereinfache: (3x² − 2x) + (x² + 5x)",
    "aufgabeTex": [
-    "Vereinfache: (3x² − 2x) + (x² + 5x)"
+    "\\text{Vereinfache:} (3x^{2} - 2x) + \\text{(x²} + 5x)"
    ],
    "figur": null,
    "formel": "(3*x^2-2*x)+(x^2+5*x)",
    "antwort": "4x^2+3x",
    "loesungTex": [
-    "3x² + x² − 2x + 5x = 4x² + 3x"
+    "3x^{2} + \\text{x²} - 2x + 5x = 4x^{2} + 3x"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3591,13 +3635,13 @@
    "schwierigkeit": 2,
    "aufgabe": "Löse die Gleichung: 3(x − 4) = 2x + 1",
    "aufgabeTex": [
-    "Löse die Gleichung: 3(x − 4) = 2x + 1"
+    "\\text{Löse die Gleichung:} 3(x - 4) = 2x + 1"
    ],
    "figur": null,
    "formel": "(1+3*4)",
    "antwort": "13",
    "loesungTex": [
-    "3x − 12 = 2x + 1, also x = 13"
+    "3x - 12 = 2x + 1 \\text{, also} x = 13"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3612,13 +3656,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Trapez hat die parallelen Seiten 5 cm und 9 cm und die Höhe 6 cm. Berechne den Flächeninhalt.",
    "aufgabeTex": [
-    "Ein Trapez hat die parallelen Seiten 5 cm und 9 cm und die Höhe 6 cm. Berechne den Flächeninhalt."
+    "\\text{Ein Trapez hat die parallelen Seiten} 5 \\text{cm und} 9 \\text{cm und die Höhe} 6 \\text{cm.}",
+    "\\text{Berechne den Flächeninhalt.}"
    ],
    "figur": null,
    "formel": "(5+9)/2*6",
    "antwort": "42",
    "loesungTex": [
-    "A = (5 + 9) : 2 · 6 = 42 cm²"
+    "\\text{A} = (5 + 9) \\div  2 \\cdot  6 = 42 \\text{cm²}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3633,13 +3678,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Dreieck hat die Grundseite 12 cm und die Höhe (x + 2) cm. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.",
    "aufgabeTex": [
-    "Ein Dreieck hat die Grundseite 12 cm und die Höhe (x + 2) cm. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn."
+    "\\text{Ein Dreieck hat die Grundseite} 12 \\text{cm und die Höhe (x} + 2) \\text{cm.}",
+    "\\text{Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.}"
    ],
    "figur": null,
    "formel": "12*(x+2)/2",
    "antwort": "6x+12",
    "loesungTex": [
-    "A = 12 · (x + 2) : 2 = 6x + 12"
+    "\\text{A} = 12 \\cdot  \\text{(x} + 2) \\div  2 = 6x + 12"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3654,13 +3700,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Quader hat die Kanten 5 cm, 4 cm und 3 cm. Berechne die Oberfläche.",
    "aufgabeTex": [
-    "Ein Quader hat die Kanten 5 cm, 4 cm und 3 cm. Berechne die Oberfläche."
+    "\\text{Ein Quader hat die Kanten} 5 \\text{cm,} 4 \\text{cm und} 3 \\text{cm.}",
+    "\\text{Berechne die Oberfläche.}"
    ],
    "figur": null,
    "formel": "2*(5*4+5*3+4*3)",
    "antwort": "94",
    "loesungTex": [
-    "O = 2 · (20 + 15 + 12) = 94 cm²"
+    "\\text{O} = 2 \\cdot  (20 + 15 + 12) = 94 \\text{cm²}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3675,13 +3722,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Zwei faire Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit, dass beide Kopf zeigen?",
    "aufgabeTex": [
-    "Zwei faire Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit, dass beide Kopf zeigen?"
+    "\\text{Zwei faire Münzen werden geworfen.}",
+    "\\text{Wie groß ist die Wahrscheinlichkeit, dass beide Kopf zeigen?}"
    ],
    "figur": null,
    "formel": "1/2*1/2",
    "antwort": "1/4",
    "loesungTex": [
-    "P = 1/2 · 1/2 = 1/4"
+    "\\text{P} = \\frac{1}{2} \\cdot  \\frac{1}{2} = \\frac{1}{4}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3696,13 +3744,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Bestimme den Median der Zahlen 3, 9, 4, 7, 12, 1.",
    "aufgabeTex": [
-    "Bestimme den Median der Zahlen 3, 9, 4, 7, 12, 1."
+    "\\text{Bestimme den Median der Zahlen} 3 \\text{,} 9 \\text{,} 4 \\text{,} 7 \\text{,} 12 \\text{,} 1 \\text{.}"
    ],
    "figur": null,
    "formel": "(4+7)/2",
    "antwort": "5.5",
    "loesungTex": [
-    "Geordnet: 1, 3, 4, 7, 9, 12. Median = (4 + 7) : 2 = 5,5"
+    "\\text{Geordnet:} 1 \\text{,} 3 \\text{,} 4 \\text{,} 7 \\text{,} 9 \\text{,} 12 \\text{.}",
+    "\\text{Median} = (4 + 7) \\div  2 = 5{,}5"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3717,13 +3766,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Winkel misst 47°. Wie groß ist sein Nebenwinkel?",
    "aufgabeTex": [
-    "Ein Winkel misst 47°. Wie groß ist sein Nebenwinkel?"
+    "\\text{Ein Winkel misst} 47^{\\circ} \\text{.}",
+    "\\text{Wie groß ist sein Nebenwinkel?}"
    ],
    "figur": null,
    "formel": "180-47",
    "antwort": "133",
    "loesungTex": [
-    "180° − 47° = 133°"
+    "180^{\\circ} - 47^{\\circ} = 133^{\\circ}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3738,13 +3788,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Glücksrad hat 8 gleich große Felder, 3 davon sind rot. Wie groß ist die Wahrscheinlichkeit, rot zu treffen?",
    "aufgabeTex": [
-    "Ein Glücksrad hat 8 gleich große Felder, 3 davon sind rot. Wie groß ist die Wahrscheinlichkeit, rot zu treffen?"
+    "\\text{Ein Glücksrad hat} 8 \\text{gleich große Felder,} 3 \\text{davon sind rot.}",
+    "\\text{Wie groß ist die Wahrscheinlichkeit, rot zu treffen?}"
    ],
    "figur": null,
    "formel": "3/8",
    "antwort": "3/8",
    "loesungTex": [
-    "3 günstige von 8 Feldern: P = 3/8"
+    "3 \\text{günstige von} 8 \\text{Feldern: P} = \\frac{3}{8}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3759,13 +3810,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Eine Gerade geht durch die Punkte (0|1) und (2|5). Wie groß ist ihre Steigung?",
    "aufgabeTex": [
-    "Eine Gerade geht durch die Punkte (0|1) und (2|5). Wie groß ist ihre Steigung?"
+    "\\text{Eine Gerade geht durch die Punkte (0|1) und (2|5).}",
+    "\\text{Wie groß ist ihre Steigung?}"
    ],
    "figur": null,
    "formel": "(5-1)/(2-0)",
    "antwort": "2",
    "loesungTex": [
-    "m = (5 − 1) : (2 − 0) = 2"
+    "\\text{m} = (5 - 1) \\div  (2 - 0) = 2"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3780,13 +3832,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Mit 12 Arbeitern dauert eine Baustelle 28 Tage. Wie viele Arbeiter braucht man für 16 Tage?",
    "aufgabeTex": [
-    "Mit 12 Arbeitern dauert eine Baustelle 28 Tage. Wie viele Arbeiter braucht man für 16 Tage?"
+    "\\text{Mit} 12 \\text{Arbeitern dauert eine Baustelle} 28 \\text{Tage.}",
+    "\\text{Wie viele Arbeiter braucht man für} 16 \\text{Tage?}"
    ],
    "figur": null,
    "formel": "12*28/16",
    "antwort": "21",
    "loesungTex": [
-    "Antiproportional: 12 · 28 = 336, 336 : 16 = 21 Arbeiter"
+    "\\text{Antiproportional:} 12 \\cdot  28 = 336 \\text{,} 336 \\div  16 = 21 \\text{Arbeiter}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3801,13 +3854,14 @@
    "schwierigkeit": 2,
    "aufgabe": "Ein Preis von 200 € wird zuerst um 10 % gesenkt und danach um 10 % erhöht. Wie teuer ist er am Ende?",
    "aufgabeTex": [
-    "Ein Preis von 200 € wird zuerst um 10 % gesenkt und danach um 10 % erhöht. Wie teuer ist er am Ende?"
+    "\\text{Ein Preis von} 200 \\text{€ wird zuerst um} 10 \\text{\\% gesenkt und danach um} 10 \\text{\\% erhöht.}",
+    "\\text{Wie teuer ist er am Ende?}"
    ],
    "figur": null,
    "formel": "200*0.9*1.1",
    "antwort": "198",
    "loesungTex": [
-    "200 · 0,9 · 1,1 = 198 €"
+    "200 \\cdot  0{,}9 \\cdot  1{,}1 = 198 \\text{€}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3822,13 +3876,13 @@
    "schwierigkeit": 2,
    "aufgabe": "Löse die Gleichung: x/4 − 3 = 5",
    "aufgabeTex": [
-    "Löse die Gleichung: x/4 − 3 = 5"
+    "\\text{Löse die Gleichung:} \\frac{x}{4} - 3 = 5"
    ],
    "figur": null,
    "formel": "(5+3)*4",
    "antwort": "32",
    "loesungTex": [
-    "x/4 = 8, also x = 32"
+    "\\frac{x}{4} = 8 \\text{, also} x = 32"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3843,13 +3897,14 @@
    "schwierigkeit": 3,
    "aufgabe": "Löse die Gleichung: 3(2x − 1) − 2(x + 4) = 5x − 13",
    "aufgabeTex": [
-    "Löse die Gleichung: 3(2x − 1) − 2(x + 4) = 5x − 13"
+    "\\text{Löse die Gleichung:} 3(2x - 1) - 2(x + 4) = 5x - 13"
    ],
    "figur": null,
    "formel": "(13-11)/(5-4)",
    "antwort": "2",
    "loesungTex": [
-    "Linke Seite: 4x − 11. Also 4x − 11 = 5x − 13, somit x = 2."
+    "\\text{Linke Seite:} 4x - 11 \\text{.}",
+    "\\text{Also} 4x - 11 = 5x - 13 \\text{, somit} x = 2 \\text{.}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3864,13 +3919,13 @@
    "schwierigkeit": 3,
    "aufgabe": "Löse die Gleichung: x/2 + x/3 = 10",
    "aufgabeTex": [
-    "Löse die Gleichung: x/2 + x/3 = 10"
+    "\\text{Löse die Gleichung:} \\frac{x}{2} + \\frac{x}{3} = 10"
    ],
    "figur": null,
    "formel": "10*6/5",
    "antwort": "12",
    "loesungTex": [
-    "Gemeinsamer Nenner 6: 5x/6 = 10, also x = 12"
+    "\\text{Gemeinsamer Nenner} 6 \\frac{5x}{6} = 10 \\text{, also} x = 12"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3885,13 +3940,13 @@
    "schwierigkeit": 3,
    "aufgabe": "Vereinfache: (x/2 − 1/3) · 6",
    "aufgabeTex": [
-    "Vereinfache: (x/2 − 1/3) · 6"
+    "\\text{Vereinfache:} (\\frac{x}{2} - \\frac{1}{3}) \\cdot  6"
    ],
    "figur": null,
    "formel": "(x/2-1/3)*6",
    "antwort": "3x-2",
    "loesungTex": [
-    "3x − 2"
+    "3x - 2"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3906,13 +3961,13 @@
    "schwierigkeit": 3,
    "aufgabe": "Vereinfache: (a + b)² − (a − b)²",
    "aufgabeTex": [
-    "Vereinfache: (a + b)² − (a − b)²"
+    "\\text{Vereinfache: (a} + \\text{b)²} - \\text{(a} - \\text{b)²}"
    ],
    "figur": null,
    "formel": "(a+b)^2-(a-b)^2",
    "antwort": "4*a*b",
    "loesungTex": [
-    "(a² + 2ab + b²) − (a² − 2ab + b²) = 4ab"
+    "\\text{(a²} + 2ab + \\text{b²)} - \\text{(a²} - 2ab + \\text{b²)} = 4ab"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3927,13 +3982,13 @@
    "schwierigkeit": 3,
    "aufgabe": "Vereinfache: 3x(x − 2) − 2(x² − 4x)",
    "aufgabeTex": [
-    "Vereinfache: 3x(x − 2) − 2(x² − 4x)"
+    "\\text{Vereinfache:} 3x(x - 2) - 2(x^{2} - 4x)"
    ],
    "figur": null,
    "formel": "3*x*(x-2)-2*(x^2-4*x)",
    "antwort": "x^2+2x",
    "loesungTex": [
-    "3x² − 6x − 2x² + 8x = x² + 2x"
+    "3x^{2} - 6x - 2x^{2} + 8x = \\text{x²} + 2x"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3948,13 +4003,15 @@
    "schwierigkeit": 3,
    "aufgabe": "Ein Quadrat hat die Seitenlänge (x + 1). Man entfernt ein Quadrat der Seitenlänge x. Stelle einen Term für die verbleibende Fläche auf und vereinfache ihn.",
    "aufgabeTex": [
-    "Ein Quadrat hat die Seitenlänge (x + 1). Man entfernt ein Quadrat der Seitenlänge x. Stelle einen Term für die verbleibende Fläche auf und vereinfache ihn."
+    "\\text{Ein Quadrat hat die Seitenlänge (x} + 1) \\text{.}",
+    "\\text{Man entfernt ein Quadrat der Seitenlänge} x \\text{.}",
+    "\\text{Stelle einen Term für die verbleibende Fläche auf und vereinfache ihn.}"
    ],
    "figur": null,
    "formel": "(x+1)^2-x^2",
    "antwort": "2x+1",
    "loesungTex": [
-    "(x + 1)² − x² = x² + 2x + 1 − x² = 2x + 1"
+    "\\text{(x} + 1)^{2} - \\text{x²} = \\text{x²} + 2x + 1 - \\text{x²} = 2x + 1"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3969,13 +4026,14 @@
    "schwierigkeit": 3,
    "aufgabe": "Ein Würfel hat die Kante a, ein Quader hat die Kanten a, a und 3a. Stelle einen Term für die Summe ihrer Volumina auf und vereinfache ihn.",
    "aufgabeTex": [
-    "Ein Würfel hat die Kante a, ein Quader hat die Kanten a, a und 3a. Stelle einen Term für die Summe ihrer Volumina auf und vereinfache ihn."
+    "\\text{Ein Würfel hat die Kante} a \\text{, ein Quader hat die Kanten} a \\text{,} a \\text{und} 3a \\text{.}",
+    "\\text{Stelle einen Term für die Summe ihrer Volumina auf und vereinfache ihn.}"
    ],
    "figur": null,
    "formel": "a^3+a*a*3*a",
    "antwort": "4a^3",
    "loesungTex": [
-    "a³ + 3a³ = 4a³"
+    "\\text{a³} + \\text{3a³} = \\text{4a³}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -3990,13 +4048,14 @@
    "schwierigkeit": 3,
    "aufgabe": "Ein Quader hat die Kanten a, 2a und 3a. Stelle einen Term für die Oberfläche auf und vereinfache ihn.",
    "aufgabeTex": [
-    "Ein Quader hat die Kanten a, 2a und 3a. Stelle einen Term für die Oberfläche auf und vereinfache ihn."
+    "\\text{Ein Quader hat die Kanten} a \\text{,} 2a \\text{und} 3a \\text{.}",
+    "\\text{Stelle einen Term für die Oberfläche auf und vereinfache ihn.}"
    ],
    "figur": null,
    "formel": "2*(a*2*a+a*3*a+2*a*3*a)",
    "antwort": "22a^2",
    "loesungTex": [
-    "O = 2 · (2a² + 3a² + 6a²) = 22a²"
+    "\\text{O} = 2 \\cdot  (2a^{2} + 3a^{2} + 6a^{2}) = 22a^{2}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4011,13 +4070,14 @@
    "schwierigkeit": 3,
    "aufgabe": "Im Dreieck gilt: Der erste Winkel ist doppelt so groß wie β, der dritte Winkel ist dreimal so groß wie β. Wie groß ist β?",
    "aufgabeTex": [
-    "Im Dreieck gilt: Der erste Winkel ist doppelt so groß wie β, der dritte Winkel ist dreimal so groß wie β. Wie groß ist β?"
+    "\\text{Im Dreieck gilt: Der erste Winkel ist doppelt so groß wie β, der dritte Winkel ist dreimal so groß wie β.}",
+    "\\text{Wie groß ist β?}"
    ],
    "figur": null,
    "formel": "180/6",
    "antwort": "30",
    "loesungTex": [
-    "β + 2β + 3β = 6β = 180°, also β = 30°"
+    "\\text{β} + \\text{2β} + \\text{3β} = \\text{6β} = 180^{\\circ} \\text{, also β} = 30^{\\circ}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4032,13 +4092,14 @@
    "schwierigkeit": 3,
    "aufgabe": "Zwei faire Würfel werden gleichzeitig geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 7?",
    "aufgabeTex": [
-    "Zwei faire Würfel werden gleichzeitig geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 7?"
+    "\\text{Zwei faire Würfel werden gleichzeitig geworfen.}",
+    "\\text{Wie groß ist die Wahrscheinlichkeit für die Augensumme} 7 \\text{?}"
    ],
    "figur": null,
    "formel": "6/36",
    "antwort": "1/6",
    "loesungTex": [
-    "Günstig sind (1,6), (2,5), (3,4), (4,3), (5,2), (6,1): 6 von 36 Fällen, also 1/6"
+    "\\text{Günstig sind} (1{,}6) \\text{,} (2{,}5) \\text{,} (3{,}4) \\text{,} (4{,}3) \\text{,} (5{,}2) \\text{,} (6{,}1) 6 \\text{von} 36 \\text{Fällen, also} \\frac{1}{6}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4053,13 +4114,16 @@
    "schwierigkeit": 3,
    "aufgabe": "Der Mittelwert von vier Zahlen ist 12. Drei der Zahlen sind 10, 14 und 9. Wie lautet die vierte Zahl?",
    "aufgabeTex": [
-    "Der Mittelwert von vier Zahlen ist 12. Drei der Zahlen sind 10, 14 und 9. Wie lautet die vierte Zahl?"
+    "\\text{Der Mittelwert von vier Zahlen ist} 12 \\text{.}",
+    "\\text{Drei der Zahlen sind} 10 \\text{,} 14 \\text{und} 9 \\text{.}",
+    "\\text{Wie lautet die vierte Zahl?}"
    ],
    "figur": null,
    "formel": "4*12-(10+14+9)",
    "antwort": "15",
    "loesungTex": [
-    "Summe aller vier: 4 · 12 = 48. Die vierte Zahl ist 48 − 33 = 15."
+    "\\text{Summe aller vier:} 4 \\cdot  12 = 48 \\text{.}",
+    "\\text{Die vierte Zahl ist} 48 - 33 = 15 \\text{.}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4074,13 +4138,14 @@
    "schwierigkeit": 3,
    "aufgabe": "Eine Zahlenfolge hat das Bildungsgesetz a(n) = 4n − 3. Welche Nummer n hat das Glied 45?",
    "aufgabeTex": [
-    "Eine Zahlenfolge hat das Bildungsgesetz a(n) = 4n − 3. Welche Nummer n hat das Glied 45?"
+    "\\text{Eine Zahlenfolge hat das Bildungsgesetz a(n)} = 4n - 3 \\text{.}",
+    "\\text{Welche Nummer} n \\text{hat das Glied} 45 \\text{?}"
    ],
    "figur": null,
    "formel": "(45+3)/4",
    "antwort": "12",
    "loesungTex": [
-    "4n − 3 = 45, also 4n = 48 und n = 12"
+    "4n - 3 = 45 \\text{, also} 4n = 48 \\text{und} n = 12"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4095,13 +4160,14 @@
    "schwierigkeit": 3,
    "aufgabe": "Gegeben ist f(x) = 2x − 5. Berechne f(−3).",
    "aufgabeTex": [
-    "Gegeben ist f(x) = 2x − 5. Berechne f(−3)."
+    "\\text{Gegeben ist f(x)} = 2x - 5 \\text{.}",
+    "\\text{Berechne f(−3).}"
    ],
    "figur": null,
    "formel": "2*(-3)-5",
    "antwort": "-11",
    "loesungTex": [
-    "f(−3) = 2 · (−3) − 5 = −11"
+    "\\text{f(−3)} = 2 \\cdot  (-3) - 5 = -11"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4116,13 +4182,14 @@
    "schwierigkeit": 3,
    "aufgabe": "Eine lineare Funktion hat f(0) = 4 und die Steigung −3. Berechne f(5).",
    "aufgabeTex": [
-    "Eine lineare Funktion hat f(0) = 4 und die Steigung −3. Berechne f(5)."
+    "\\text{Eine lineare Funktion hat f(0)} = 4 \\text{und die Steigung} -3 \\text{.}",
+    "\\text{Berechne f(5).}"
    ],
    "figur": null,
    "formel": "4-3*5",
    "antwort": "-11",
    "loesungTex": [
-    "f(x) = −3x + 4, also f(5) = −15 + 4 = −11"
+    "\\text{f(x)} = -3x + 4 \\text{, also f(5)} = -15 + 4 = -11"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4137,13 +4204,13 @@
    "schwierigkeit": 3,
    "aufgabe": "Vereinfache: −2(3a − 4b) + 5(a − 2b)",
    "aufgabeTex": [
-    "Vereinfache: −2(3a − 4b) + 5(a − 2b)"
+    "\\text{Vereinfache:} -2(3a - 4b) + 5(a - 2b)"
    ],
    "figur": null,
    "formel": "-2*(3*a-4*b)+5*(a-2*b)",
    "antwort": "-a-2b",
    "loesungTex": [
-    "−6a + 8b + 5a − 10b = −a − 2b"
+    "-6a + 8b + 5a - 10b = -a - 2b"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4158,13 +4225,13 @@
    "schwierigkeit": 3,
    "aufgabe": "Vereinfache: (2x + 3)/2 + (x − 1)/3",
    "aufgabeTex": [
-    "Vereinfache: (2x + 3)/2 + (x − 1)/3"
+    "\\text{Vereinfache:} (2x + 3)/2 + \\text{(x} - 1)/3"
    ],
    "figur": null,
    "formel": "(2*x+3)/2+(x-1)/3",
    "antwort": "4/3*x+7/6",
    "loesungTex": [
-    "Gemeinsamer Nenner 6: (6x + 9 + 2x − 2)/6 = (8x + 7)/6 = 4/3 x + 7/6"
+    "\\text{Gemeinsamer Nenner} 6 (6x + 9 + 2x - 2)/6 = (8x + 7)/6 = \\frac{4}{3} x + \\frac{7}{6}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4179,13 +4246,13 @@
    "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Bruch: (6x² − 9x) : 3x",
    "aufgabeTex": [
-    "Vereinfache den Bruch: (6x² − 9x) : 3x"
+    "\\text{Vereinfache den Bruch:} (6x^{2} - 9x) \\div  3x"
    ],
    "figur": null,
    "formel": "(6*x^2-9*x)/(3*x)",
    "antwort": "2x-3",
    "loesungTex": [
-    "(6x² − 9x) : 3x = 2x − 3 (für x ≠ 0)"
+    "(6x^{2} - 9x) \\div  3x = 2x - 3 \\text{(für} x \\text{≠} 0)"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4200,13 +4267,14 @@
    "schwierigkeit": 3,
    "aufgabe": "Ein Dreieck hat die Grundseite (2a + 4) und die Höhe 3a. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.",
    "aufgabeTex": [
-    "Ein Dreieck hat die Grundseite (2a + 4) und die Höhe 3a. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn."
+    "\\text{Ein Dreieck hat die Grundseite} (2a + 4) \\text{und die Höhe} 3a \\text{.}",
+    "\\text{Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.}"
    ],
    "figur": null,
    "formel": "(2*a+4)*3*a/2",
    "antwort": "3a^2+6a",
    "loesungTex": [
-    "A = (2a + 4) · 3a : 2 = 3a² + 6a"
+    "\\text{A} = (2a + 4) \\cdot  3a \\div  2 = 3a^{2} + 6a"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4221,13 +4289,13 @@
    "schwierigkeit": 3,
    "aufgabe": "Löse die Gleichung: 5 − 2(x − 3) = 3x − 1",
    "aufgabeTex": [
-    "Löse die Gleichung: 5 − 2(x − 3) = 3x − 1"
+    "\\text{Löse die Gleichung:} 5 - 2(x - 3) = 3x - 1"
    ],
    "figur": null,
    "formel": "(5+6+1)/5",
    "antwort": "12/5",
    "loesungTex": [
-    "5 − 2x + 6 = 3x − 1, also 12 = 5x und x = 12/5"
+    "5 - 2x + 6 = 3x - 1 \\text{, also} 12 = 5x \\text{und} x = \\frac{12}{5}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4242,13 +4310,13 @@
    "schwierigkeit": 3,
    "aufgabe": "Berechne: 2 − 3 · (−2)² + (−1)³",
    "aufgabeTex": [
-    "Berechne: 2 − 3 · (−2)² + (−1)³"
+    "\\text{Berechne:} 2 - 3 \\cdot  (-2)^{2} + \\text{(−1)³}"
    ],
    "figur": null,
    "formel": "2-3*(-2)^2+(-1)^3",
    "antwort": "-11",
    "loesungTex": [
-    "2 − 3 · 4 + (−1) = 2 − 12 − 1 = −11"
+    "2 - 3 \\cdot  4 + (-1) = 2 - 12 - 1 = -11"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4263,13 +4331,13 @@
    "schwierigkeit": 3,
    "aufgabe": "Berechne: 1,5 : (3/4) − 0,8 · 2/5",
    "aufgabeTex": [
-    "Berechne: 1,5 : (3/4) − 0,8 · 2/5"
+    "\\text{Berechne:} 1{,}5 \\div  (\\frac{3}{4}) - 0{,}8 \\cdot  \\frac{2}{5}"
    ],
    "figur": null,
    "formel": "1.5/(3/4)-0.8*2/5",
    "antwort": "1.68",
    "loesungTex": [
-    "1,5 : 0,75 = 2; 0,8 · 0,4 = 0,32; 2 − 0,32 = 1,68"
+    "1{,}5 \\div  0{,}75 = 2 \\text{;} 0{,}8 \\cdot  0{,}4 = 0{,}32 \\text{;} 2 - 0{,}32 = 1{,}68"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4284,13 +4352,14 @@
    "schwierigkeit": 2,
    "aufgabe": "In einer Urne liegen 4 rote und 6 blaue Kugeln. Wie groß ist die Wahrscheinlichkeit, eine rote Kugel zu ziehen?",
    "aufgabeTex": [
-    "In einer Urne liegen 4 rote und 6 blaue Kugeln. Wie groß ist die Wahrscheinlichkeit, eine rote Kugel zu ziehen?"
+    "\\text{In einer Urne liegen} 4 \\text{rote und} 6 \\text{blaue Kugeln.}",
+    "\\text{Wie groß ist die Wahrscheinlichkeit, eine rote Kugel zu ziehen?}"
    ],
    "figur": null,
    "formel": "4/10",
    "antwort": "2/5",
    "loesungTex": [
-    "4 von 10 Kugeln: P = 4/10 = 2/5"
+    "4 \\text{von} 10 \\text{Kugeln: P} = \\frac{4}{10} = \\frac{2}{5}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"
@@ -4305,13 +4374,14 @@
    "schwierigkeit": 1,
    "aufgabe": "Ein Fahrzeug fährt mit konstant 80 km/h. Welche Strecke legt es in 2,5 Stunden zurück?",
    "aufgabeTex": [
-    "Ein Fahrzeug fährt mit konstant 80 km/h. Welche Strecke legt es in 2,5 Stunden zurück?"
+    "\\text{Ein Fahrzeug fährt mit konstant} 80 \\text{km/h.}",
+    "\\text{Welche Strecke legt es in} 2{,}5 \\text{Stunden zurück?}"
    ],
    "figur": null,
    "formel": "80*2.5",
    "antwort": "200",
    "loesungTex": [
-    "s = v · t = 80 · 2,5 = 200 km"
+    "\\text{s} = \\text{v} \\cdot  \\text{t} = 80 \\cdot  2{,}5 = 200 \\text{km}"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"

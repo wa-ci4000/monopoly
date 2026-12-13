@@ -8,15 +8,19 @@ import { Dice3D } from './Dice3D';
  * tatsächlich ablaufen (Würfeln, Ziehen, Los, Kauf, Miete, Sonderfelder).
  * ------------------------------------------------------------------ */
 
-// Mini-Brett: Felder im Kreis, dargestellt als 3 × 2 Raster
-const CELLS: { name: string; kind: 'los' | 'town' | 'event' | 'free'; icon?: string; color?: string; row: number; col: number }[] = [
+// Mini-Brett: 8 Felder im Kreis, dargestellt als 4 × 2 Raster
+const CELLS: { name: string; kind: 'los' | 'town' | 'event' | 'free' | 'jail' | 'goto'; icon?: string; color?: string; row: number; col: number }[] = [
   { name: 'Los', kind: 'los', icon: '🏁', row: 0, col: 0 },
   { name: 'Zimmern', kind: 'town', color: '#fb8c00', row: 0, col: 1 },
   { name: 'Ereignis', kind: 'event', icon: '❓', row: 0, col: 2 },
-  { name: 'Alfdorf', kind: 'town', color: '#29b6f6', row: 1, col: 2 },
+  { name: 'Ins Gefängnis', kind: 'goto', icon: '👮', row: 0, col: 3 },
+  { name: 'Mutlangen', kind: 'town', color: '#8e24aa', row: 1, col: 3 },
+  { name: 'Gefängnis', kind: 'jail', icon: '🔒', row: 1, col: 2 },
   { name: 'Frei Parken', kind: 'free', icon: '🅿️', row: 1, col: 1 },
-  { name: 'Mutlangen', kind: 'town', color: '#8e24aa', row: 1, col: 0 },
+  { name: 'Alfdorf', kind: 'town', color: '#29b6f6', row: 1, col: 0 },
 ];
+const COLS = 4;
+const ROWS = 2;
 
 type Who = 'p' | 'c';
 interface Quest { text: string; typed: string; verdict: null | 'ok' | 'no' }
@@ -35,8 +39,8 @@ interface Scene {
 }
 
 const START: Scene = {
-  pos: { p: 0, c: 4 },
-  owner: [null, null, null, null, null, null],
+  pos: { p: 6, c: 6 },
+  owner: [null, null, null, null, null, null, null, null],
   die: null,
   rolling: false,
   popup: null,
@@ -97,23 +101,23 @@ export function Tutorial({ onClose }: { onClose: () => void }) {
     };
 
     (async () => {
-      set(() => ({ ...START, owner: [null, null, null, null, null, null] }));
+      set(() => ({ ...START }));
       if (!(await pause(500))) return;
 
       if (step === 0) {
         // Würfeln, passieren von Los
-        set((s) => ({ ...s, pos: { p: 4, c: 4 }, caption: 'Deine Figur steht auf Frei Parken. Würfeln!' }));
+        set((s) => ({ ...s, pos: { p: 6, c: 6 }, caption: 'Deine Figur steht auf Frei Parken. Würfeln!' }));
         if (!(await pause(700))) return;
         set((s) => ({ ...s, rolling: true, caption: 'Der Würfel rollt …' }));
         if (!(await pause(900))) return;
         set((s) => ({ ...s, rolling: false, die: 3, caption: 'Der Würfel zeigt 3. Du ziehst 3 Felder.' }));
         if (!(await pause(600))) return;
-        if (!(await hop('p', [5, 0, 1]))) return;
+        if (!(await hop('p', [7, 0, 1]))) return;
         set((s) => ({ ...s, fx: { who: 'p', delta: 1, key: Date.now() }, hearts: { ...s.hearts, p: s.hearts.p + 1 }, caption: 'Du hast Los überquert: +1 Leben ❤' }));
       }
 
       if (step === 1) {
-        set((s) => ({ ...s, pos: { p: 0, c: 4 }, caption: 'Du stehst auf Los. Würfel: 1.' }));
+        set((s) => ({ ...s, pos: { p: 0, c: 6 }, caption: 'Du stehst auf Los. Würfel: 1.' }));
         if (!(await pause(700))) return;
         set((s) => ({ ...s, rolling: true }));
         if (!(await pause(900))) return;
@@ -132,21 +136,21 @@ export function Tutorial({ onClose }: { onClose: () => void }) {
       }
 
       if (step === 2) {
-        set((s) => ({ ...s, owner: [null, 'p', null, null, null, null], pos: { p: 4, c: 4 }, hearts: { p: 3, c: 3 }, caption: 'Der Computer steht auf Frei Parken. Würfel: 3.' }));
+        set((s) => ({ ...s, owner: [null, 'p', null, null, null, null, null, null], pos: { p: 6, c: 6 }, hearts: { p: 3, c: 3 }, caption: 'Der Computer steht auf Frei Parken. Würfel: 3.' }));
         if (!(await pause(800))) return;
         set((s) => ({ ...s, rolling: true }));
         if (!(await pause(900))) return;
         set((s) => ({ ...s, rolling: false, die: 3 }));
         if (!(await pause(500))) return;
-        if (!(await hop('c', [5, 0, 1]))) return;
-        set((s) => ({ ...s, popup: { title: 'Miete', body: 'Zimmern gehört Dir. Der Computer muss eine Aufgabe lösen.' } }));
+        if (!(await hop('c', [7, 0, 1]))) return;
+        set((s) => ({ ...s, popup: { title: 'Miete', body: 'Zimmern gehört dir. Der Computer muss eine Aufgabe lösen.' } }));
         if (!(await pause(1800))) return;
         set((s) => ({ ...s, popup: null, quest: { text: '5 · 7 = ?', typed: '', verdict: null }, caption: 'Der Computer tippt seine Antwort …' }));
         if (!(await pause(500))) return;
-        if (!(await typeInto('35'))) return;
+        if (!(await typeInto('36'))) return;
         if (!(await pause(500))) return;
-        set((s) => ({ ...s, quest: s.quest && { ...s.quest, verdict: 'no' }, caption: 'Falsch! Das Leben geht an den Besitzer.' }));
-        if (!(await pause(900))) return;
+        set((s) => ({ ...s, quest: s.quest && { ...s.quest, verdict: 'no' }, caption: 'Falsch! 5 · 7 ist 35. Das Leben geht an den Besitzer.' }));
+        if (!(await pause(1000))) return;
         set((s) => ({
           ...s,
           quest: null,
@@ -157,16 +161,24 @@ export function Tutorial({ onClose }: { onClose: () => void }) {
       }
 
       if (step === 3) {
+        set((s) => ({ ...s, pos: { p: 0, c: 6 }, caption: '' }));
         const erklaerung: [number, string][] = [
           [0, '🏁 Los: Beim Überqueren erhältst du 1 Leben.'],
           [2, '❓ Ereignis: Dort ziehst du eine Ereigniskarte mit Glück oder Pech.'],
-          [4, '🅿️ Frei Parken: Hier passiert nichts.'],
+          [6, '🅿️ Frei Parken: Hier passiert nichts.'],
         ];
         for (const [idx, text] of erklaerung) {
           set((s) => ({ ...s, hl: idx, caption: text }));
           if (!(await pause(2000))) return;
         }
-        set((s) => ({ ...s, hl: null, caption: '🔒 Gefängnis und 👮 Ins Gefängnis findest du am Rand des echten Bretts.' }));
+        set((s) => ({ ...s, hl: null, pos: { p: 2, c: 6 }, caption: 'Deine Figur steht auf dem Ereignisfeld.' }));
+        if (!(await pause(1400))) return;
+        if (!(await hop('p', [3]))) return;
+        set((s) => ({ ...s, hl: 3, caption: '👮 Ins Gefängnis: Du gehst direkt hin, ohne über Los zu ziehen.' }));
+        if (!(await pause(1800))) return;
+        set((s) => ({ ...s, hl: 5, pos: { p: 5, c: 6 }, caption: '🔒 Gefängnis: Du bist nur zu Besuch. Hier passiert nichts.' }));
+        if (!(await pause(2000))) return;
+        set((s) => ({ ...s, hl: null, caption: 'Auf dem echten Brett liegt das Gefängnis unten links, die Ecke gegenüber von Los.' }));
       }
 
       if (step >= 4) {
@@ -217,7 +229,7 @@ export function Tutorial({ onClose }: { onClose: () => void }) {
 
 function MiniBoard({ scene }: { scene: Scene }) {
   return (
-    <div className="mini-board" role="img" aria-label="Demo-Spielbrett">
+    <div className="mini-board" role="img" aria-label="Demo-Spielbrett" style={{ gridTemplateColumns: `repeat(${COLS}, 1fr)`, gridTemplateRows: `repeat(${ROWS}, 1fr)` }}>
       {CELLS.map((c, i) => {
         const owner = scene.owner[i];
         return (
@@ -279,13 +291,13 @@ function MiniBoard({ scene }: { scene: Scene }) {
 
 function MiniFigure({ who, scene }: { who: Who; scene: Scene }) {
   const cell = CELLS[scene.pos[who]];
-  const dx = who === 'p' ? -0.2 : 0.2;
+  const dx = who === 'p' ? -0.18 : 0.18;
   return (
     <div
       className="mini-token"
       style={{
-        left: `${((cell.col + 0.5 + dx * 0.5) / 3) * 100}%`,
-        top: `${((cell.row + 0.5 - 0.2) / 2) * 100}%`,
+        left: `${((cell.col + 0.5 + dx) / COLS) * 100}%`,
+        top: `${((cell.row + 0.5 - 0.18) / ROWS) * 100}%`,
       }}
     >
       <Figure kind={who === 'p' ? 'hat' : 'car'} color={who === 'p' ? '#d81b60' : '#00897b'} size={38} />

@@ -140,12 +140,72 @@ def from_presentation():
         })
     return out
 
+# ---- Text/Formel-Umwandlung für die Aufgabensammlung ----
+# Wörter mit Ziffern oder Rechenzeichen werden als Formel gesetzt, alles andere als Text.
+_MATH_OPS = {':', '+', '−', '-', '·', '*', '=', '/', '(', ')', '^'}
+_VARS = {'x', 'y', 'a', 'b', 'c', 'n'}
+
+def _is_math_core(w):
+    if not w:
+        return False
+    if w in _VARS:
+        return True
+    if not re.search(r'\d|[+\-−·*/=:^]', w):
+        return False
+    return re.fullmatch(r'[0-9.,()\-−+·*/:^=²°%xyabcn]+', w) is not None
+
+def _latex_math(c):
+    c = c.replace('−', '-').replace('·', r'\cdot ').replace('*', r'\cdot ').replace(':', r'\div ')
+    c = c.replace('%', r'\%').replace('°', r'^{\circ}').replace('²', '^{2}')
+    c = re.sub(r'(\d),(\d)', r'\1{,}\2', c)            # Dezimalkomma ohne Zwischenabstand
+    c = re.sub(r'([0-9a-z]+)/([0-9a-z]+)', lambda m: '\\frac{' + m.group(1) + '}{' + m.group(2) + '}', c)
+    return c
+
+def _esc_text(t):
+    return (t.replace('\\', r'\textbackslash{}').replace('&', r'\&').replace('%', r'\%')
+             .replace('$', r'\$').replace('#', r'\#').replace('_', r'\_'))
+
+def to_lines(s):
+    """Zerlegt einen Satz in gemischte LaTeX-Zeilen: Text in \text{}, Formeln als Formeln."""
+    out = []
+    for sentence in re.split(r'(?<=[.!?])\s+(?=[A-ZÄÖÜ(])', s.strip()):
+        pieces = []  # (art, text)
+        for w in sentence.split(' '):
+            if not w:
+                continue
+            m = re.match(r'^(.*?)([.,;:!?]*)$', w)
+            core, punct = m.group(1), m.group(2)
+            if core and _is_math_core(core):
+                pieces.append(('m', _latex_math(core)))
+                if punct and punct != ':':
+                    pieces.append(('t', punct))
+            elif not core and w in _MATH_OPS:
+                pieces.append(('m', _latex_math(w)))
+            else:
+                pieces.append(('t', w))
+        line, run, kind = [], [], None
+        def flush():
+            if not run:
+                return
+            if kind == 't':
+                line.append(r'\text{' + _esc_text(' '.join(run)) + '}')
+            else:
+                line.append(' '.join(run))
+        for k, txt in pieces:
+            if k != kind:
+                flush()
+                run, kind = [], k
+            run.append(txt)
+        flush()
+        out.append(' '.join(line))
+    return out
+
 def N(id_, leitidee, thema, aufgabe, typ, formel, antwort, schwer, loesung, tex=None):
     return {
         'id': id_, 'quelle': 'eigene Aufgabe', 'leitidee': leitidee, 'thema': thema, 'kapitel': None,
         'typ': typ, 'schwierigkeit': schwer, 'aufgabe': aufgabe,
-        'aufgabeTex': tex or [aufgabe], 'figur': None,
-        'formel': formel, 'antwort': antwort, 'loesungTex': [loesung], 'hinweis': None,
+        'aufgabeTex': tex or to_lines(aufgabe), 'figur': None,
+        'formel': formel, 'antwort': antwort, 'loesungTex': to_lines(loesung), 'hinweis': None,
         'status': 'neu, Antwort maschinell geprüft' if formel else 'neu, Lösung von Hand',
     }
 

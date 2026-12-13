@@ -10,6 +10,7 @@ type Aufgabe = {
   typ: 'rechnen' | 'term' | 'begruenden';
   schwierigkeit: number;
   aufgabe: string;
+  aufgabeTex?: string[];
   formel: string | null;
   antwort: string | null;
   loesungTex: string[];
@@ -54,5 +55,34 @@ describe('Kapitel', () => {
     for (const a of aufgaben) {
       expect(kapitel.some((k) => (a as unknown as { kapitel: string }).kapitel.startsWith(k)), a.id).toBe(true);
     }
+  });
+});
+
+/* Text darf nicht als Formel gesetzt sein: Wörter stehen in \text{...} */
+describe('Text und Formeln', () => {
+  const lesbareWoerter = (zeile: string): string[] => {
+    const ohneText = zeile.replace(/\\text\{[^}]*\}/g, ' ');
+    const ohneBefehle = ohneText.replace(/\\[a-zA-Z]+/g, ' ').replace(/[{}^_]/g, ' ');
+    return ohneBefehle.match(/[A-Za-zÄÖÜäöüß]{3,}/g) ?? [];
+  };
+  it('kein Wort mit drei oder mehr Buchstaben steht außerhalb von \\text in den Aufgaben', () => {
+    const fehler: string[] = [];
+    for (const a of aufgaben.filter((x) => x.typ !== 'begruenden')) {
+      for (const z of a.aufgabeTex ?? []) {
+        const w = lesbareWoerter(z);
+        if (w.length) fehler.push(`${a.id}: ${w.join(',')}`);
+      }
+    }
+    expect(fehler).toEqual([]);
+  });
+  it('dasselbe für die Lösungen', () => {
+    const fehler: string[] = [];
+    for (const a of aufgaben.filter((x) => x.typ !== 'begruenden')) {
+      for (const z of a.loesungTex ?? []) {
+        const w = lesbareWoerter(z);
+        if (w.length) fehler.push(`${a.id}: ${w.join(',')}`);
+      }
+    }
+    expect(fehler).toEqual([]);
   });
 });

@@ -449,3 +449,24 @@ input[type="checkbox"] { width: auto; flex: none; padding: 0; margin: 0; }
 .pc-btn { border-radius: 12px; padding: 10px 12px; font-weight: 800; border: 2px solid #d6c9a8; background: #fff; }
 .pc-on { background: #ffe27a; border-color: #b88a1d; }
 .pc-comp { background: #6a1b9a; color: #fff; border-color: #4a1270; }
+
+/* Aufgaben: Text und Formeln getrennt, Umbruch zwischen Wörtern */
+.math-line { line-height: 1.55; overflow-wrap: anywhere; }
+.math-line + .math-line { margin-top: 6px; }
+.seg-text { white-space: normal; }
+.seg-math { white-space: nowrap; }
+.seg-math .katex { white-space: nowrap; }
+.seg-math .katex { font-size: 1.12em; }
+.q-prompt .math-line { font-size: 1.12rem; }
+.solution .math-line { font-size: 1.02rem; }
+
+/* Anleitung: größeres Demo-Brett (8 Felder) */
+.demo-stage:has(.mini-board) { min-height: 280px; padding-bottom: 34px; }
+.mini-board { max-width: 480px !important; aspect-ratio: 2 / 1.12 !important; gap: 6px !important; padding: 10px !important; }
+.mini-cell { font-size: .78rem !important; }
+.mini-icon { font-size: 1.5rem !important; }
+.mini-token { width: 14% !important; }
+.mini-die { transform: translate(-50%, -50%) scale(1.05); }
+.mini-hearts { bottom: -30px !important; font-size: .88rem !important; }
+.mini-jail { background: #efeaf6; }
+.mini-goto { background: #fde9e4; }
