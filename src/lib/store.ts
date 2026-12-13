@@ -6,7 +6,7 @@ export const KEY_LEAGUE = 'mm.league.v1';
 export const KEY_ACTIVE = 'mm.activeGame.v1';
 
 export interface GameSetup {
-  players: { name: string; color: string; leagueId?: string }[];
+  players: { name: string; color: string; leagueId?: string; ai?: boolean }[];
   durationMs: number;
   questionMs: number;
   matchId?: string;
@@ -45,3 +45,6 @@ export function remove(key: string): void {
 }
 
 export const PLAYER_COLORS = ['#d81b60', '#00897b', '#5e35b1', '#6d4c41'];
+
+export type FigureKind = 'pawn' | 'car' | 'hat' | 'star';
+export const PLAYER_FIGURES: FigureKind[] = ['pawn', 'car', 'hat', 'star'];

@@ -85,7 +85,7 @@
   },
   {
    "id": "herlighofen",
-   "name": "Herlighofen",
+   "name": "Herlikofen",
    "type": "town",
    "color": "red",
    "slide": 75
@@ -154,7 +154,7 @@
    "info": [
     [
      "Höhe:",
-     "363 m"
+     "363 m ü. NHN"
     ],
     [
      "Fläche:",
@@ -190,7 +190,7 @@
    "info": [
     [
      "Höhe:",
-     "448 m"
+     "448 m ü. NHN"
     ],
     [
      "Fläche:",
@@ -226,11 +226,11 @@
     ],
     [
      "Fläche:",
-     "10,43 km2"
+     "10,43 km²"
     ],
     [
      "Einwohner:",
-     "2898 (31. Dez.  2016)"
+     "2898 (31. Dez. 2016)"
     ],
     [
      "Postleit- zahlen:",
@@ -258,11 +258,11 @@
     ],
     [
      "Fläche:",
-     "68,52 km2"
+     "68,52 km²"
     ],
     [
      "Einwohner:",
-     "7271 (31. Dez.  2016)"
+     "7271 (31. Dez. 2016)"
     ],
     [
      "Postleit- zahlen:",
@@ -286,7 +286,7 @@
    "info": [
     [
      "Höhe:",
-     "580  (410–707) m"
+     "580 m ü. NHN (Spanne 410–707 m)"
     ],
     [
      "Fläche:",
@@ -326,7 +326,7 @@
    "info": [
     [
      "Höhe:",
-     "448–466 m"
+     "448–466 m ü. NHN"
     ],
     [
      "Einwohner:",
@@ -358,7 +358,7 @@
    "info": [
     [
      "Höhe:",
-     "463  (461–477) m"
+     "463 m ü. NHN (Spanne 461–477 m)"
     ],
     [
      "Fläche:",
@@ -402,7 +402,7 @@
     ],
     [
      "Fläche:",
-     "8,78 km2"
+     "8,78 km²"
     ],
     [
      "Einwohner:",
@@ -410,7 +410,7 @@
     ],
     [
      "Bevölke-rungsdichte:",
-     "750 Einwohner je km2"
+     "750 Einwohner je km²"
     ],
     [
      "Postleitzahl:",
@@ -434,7 +434,7 @@
    "info": [
     [
      "Höhe:",
-     "345 m"
+     "345 m ü. NHN"
     ],
     [
      "Fläche:",
@@ -464,13 +464,13 @@
   },
   {
    "id": "herlighofen",
-   "name": "Herlighofen",
+   "name": "Herlikofen",
    "color": "red",
    "ring": 13,
    "info": [
     [
      "Höhe:",
-     "441 m"
+     "441 m ü. NHN"
     ],
     [
      "Fläche:",
@@ -506,7 +506,7 @@
    "info": [
     [
      "Höhe:",
-     "350–549 m ü. NN"
+     "350–549 m ü. NHN"
     ],
     [
      "Fläche:",
@@ -546,7 +546,7 @@
    "info": [
     [
      "Höhe:",
-     "432 m ü. NN"
+     "432 m ü. NHN"
     ],
     [
      "Fläche:",
@@ -586,7 +586,7 @@
    "info": [
     [
      "Höhe:",
-     "526  (504–770) m"
+     "526 m ü. NHN (Spanne 504–770 m)"
     ],
     [
      "Fläche:",
@@ -630,15 +630,15 @@
     ],
     [
      "Fläche:",
-     "12,39 km2"
+     "12,39 km²"
     ],
     [
      "Einwohner:",
-     "3339 (31. Dez.  2016)"
+     "3339 (31. Dez. 2016)"
     ],
     [
      "Bevölke-rungsdichte:",
-     "269 Einwoh-ner je km2"
+     "269 Einwoh-ner je km²"
     ],
     [
      "Postleit-zahlen:",
@@ -666,15 +666,15 @@
     ],
     [
      "Fläche:",
-     "20,95 km2"
+     "20,95 km²"
     ],
     [
      "Einwohner:",
-     "7081 (31. Dez.  2016)"
+     "7081 (31. Dez. 2016)"
     ],
     [
      "Bevölke-rungsdichte:",
-     "338 Einwoh-ner je km2"
+     "338 Einwoh-ner je km²"
     ],
     [
      "Postleitzahl:",
@@ -698,7 +698,7 @@
    "info": [
     [
      "Höhe:",
-     "406 m"
+     "406 m ü. NHN"
     ],
     [
      "Fläche:",
@@ -706,7 +706,7 @@
     ],
     [
      "Einwohner:",
-     "3721  (31.12.2014)"
+     "3721 (31.12.2014)"
     ],
     [
      "Bevölke-rungsdichte:",
@@ -742,15 +742,15 @@
     ],
     [
      "Fläche:",
-     "113,78 km2"
+     "113,78 km²"
     ],
     [
      "Einwohner:",
-     "60.349 (31. Dez.  2016)"
+     "60.349 (31. Dez. 2016)"
     ],
     [
      "Bevölke-rungsdichte:",
-     "530 Einwoh-ner je km2"
+     "530 Einwoh-ner je km²"
     ],
     [
      "Postleit-zahlen:",

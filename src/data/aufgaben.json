@@ -121,7 +121,7 @@
    "thema": "Rationale Zahlen – Brüche und Dezimalzahlen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Berechne. ((2)/(3)):((3)/(2))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -143,7 +143,7 @@
    "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Addiere -((2)/(3)) und -0,4.",
    "aufgabeTex": [
     "\\text{Addiere }-\\frac{2}{3}\\text{ und }-0,4\\text{. }"
@@ -164,7 +164,7 @@
    "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Subtrahiere -((2)/(5)) von -1,25.",
    "aufgabeTex": [
     "\\text{Subtrahiere }-\\frac{2}{5}\\text{ von }-1,25\\text{.}"
@@ -185,7 +185,7 @@
    "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Bilde das Produkt von 2,4 und ((5)/(6)).",
    "aufgabeTex": [
     "\\text{Bilde das Produkt von }2,4\\text{ und }\\frac{5}{6}\\text{.}"
@@ -227,7 +227,7 @@
    "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Subtrahiere -((2)/(7)) von ((23)/(14)).",
    "aufgabeTex": [
     "\\text{Subtrahiere }-\\frac{2}{7}\\text{ von }\\frac{23}{14}\\text{.}"
@@ -269,7 +269,7 @@
    "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Berechne. ((11)/(8))-((3)/(8))+((5)/(8))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -291,7 +291,7 @@
    "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Berechne. ((3)/(7))*7*((2)/(3))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -313,7 +313,7 @@
    "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. ((1)/(2))-((7)/(4))+((5)/(4))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -335,7 +335,7 @@
    "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. ((3)/(2))-((3)/(5))-((7)/(10))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -357,7 +357,7 @@
    "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Berechne. ((2)/(3))+4*((5)/(6))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -379,7 +379,7 @@
    "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. ((7)/(5))-((3)/(5))-((3)/(5))-((1)/(10))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -401,7 +401,7 @@
    "thema": "Rationale Zahlen – Klammern und Vorzeichen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. ((3)/(5))*(((3)/(2))+((7)/(2)))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -423,7 +423,7 @@
    "thema": "Rationale Zahlen – Klammern und Vorzeichen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. ((18)/(7)):(((5)/(7))+((4)/(7)))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -445,7 +445,7 @@
    "thema": "Rationale Zahlen – Klammern und Vorzeichen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Berechne. 5*((8)/(5))-((7)/(5))*10",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -489,7 +489,7 @@
    "thema": "Rationale Zahlen – Klammern und Vorzeichen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. (((3)/(5))-((1)/(5))*3)*(-11)",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -533,7 +533,7 @@
    "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. -1,2-((2)^(2))*(2,7-((3)/(2)))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -555,7 +555,7 @@
    "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. ((4)/(3))*5+3*(((((4)/(3))))^(2))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -577,7 +577,7 @@
    "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. ((((((3)/(2))))^(2))-((2)/(3)))*(12,5-((1)/(2)))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -599,7 +599,7 @@
    "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. ((3)/(7))*(((37)/(3))-((1)/(6))*((2)^(5)))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -621,7 +621,7 @@
    "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Berechne. (2,7+4,1*3):((15)/(8))",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -643,7 +643,7 @@
    "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne. ((5)/(4))+((5)/(4))*(((2)^(3))-5)",
    "aufgabeTex": [
     "\\text{Berechne.}",
@@ -688,7 +688,7 @@
    "thema": "Rechengesetze – geschickt rechnen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne geschickt. ((4)/(7))+(7+((3)/(7)))",
    "aufgabeTex": [
     "\\text{Berechne geschickt.}",
@@ -756,7 +756,7 @@
    "thema": "Rechengesetze – geschickt rechnen",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne geschickt. ((4)/(5))-((1)/(4))+((1)/(5))",
    "aufgabeTex": [
     "\\text{Berechne geschickt.}",
@@ -802,7 +802,7 @@
    "thema": "Rechengesetze – Distributivgesetz",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne geschickt. ((5)/(3))*9,4-((5)/(3))*6,4",
    "aufgabeTex": [
     "\\text{Berechne geschickt.}",
@@ -869,7 +869,7 @@
    "thema": "Rechengesetze – Distributivgesetz",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne geschickt. ((5)/(6))*16-10*((5)/(6))",
    "aufgabeTex": [
     "\\text{Berechne geschickt.}",
@@ -891,7 +891,7 @@
    "thema": "Rechengesetze – Distributivgesetz",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne geschickt. -((3)/(4))*(((8)/(3))-12)",
    "aufgabeTex": [
     "\\text{Berechne geschickt.}",
@@ -914,7 +914,7 @@
    "thema": "Rechengesetze – Distributivgesetz",
    "kapitel": "II. Rationale Zahlen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 3,
    "aufgabe": "Berechne geschickt. 7,2*((1)/(3))+((2)/(3))*7,2",
    "aufgabeTex": [
     "\\text{Berechne geschickt.}",
@@ -981,7 +981,7 @@
    "thema": "Terme – Werte berechnen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Berechne den Wert des Terms für x=6. 4*(x-1)+6*x",
    "aufgabeTex": [
     "\\text{Berechne den Wert des Terms für }x=6.",
@@ -1069,7 +1069,7 @@
    "thema": "Flächen- und Körperterme aufstellen",
    "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 1,
    "aufgabe": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
    "aufgabeTex": [
     "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
@@ -1090,7 +1090,7 @@
    "thema": "Flächen- und Körperterme aufstellen",
    "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 1,
    "aufgabe": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
    "aufgabeTex": [
     "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
@@ -1111,7 +1111,7 @@
    "thema": "Flächen- und Körperterme aufstellen",
    "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 1,
    "aufgabe": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
    "aufgabeTex": [
     "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
@@ -1132,7 +1132,7 @@
    "thema": "Flächen- und Körperterme aufstellen",
    "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 1,
    "aufgabe": "Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.",
    "aufgabeTex": [
     "\\text{Stelle einen Term für den Flächeninhalt der Figur rechts auf und vereinfache ihn.}"
@@ -1153,7 +1153,7 @@
    "thema": "Volumen und Oberfläche von Körpern",
    "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 1,
    "aufgabe": "Stelle einen Term für das Volumen der Figur rechts auf und vereinfache ihn.",
    "aufgabeTex": [
     "\\text{Stelle einen Term für das Volumen der Figur rechts auf und vereinfache ihn.}"
@@ -1174,7 +1174,7 @@
    "thema": "Volumen und Oberfläche von Körpern",
    "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 1,
    "aufgabe": "Stelle einen Term für den Oberflächeninhalt der Figur rechts auf und vereinfache ihn.",
    "aufgabeTex": [
     "\\text{Stelle einen Term für den Oberflächeninhalt der Figur rechts auf und vereinfache ihn.}"
@@ -1195,7 +1195,7 @@
    "thema": "Terme – zusammenfassen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. ((1)/(2))*x-((2)/(3))+((3)/(4))*x+((5)/(6))",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1217,7 +1217,7 @@
    "thema": "Terme – zusammenfassen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. ((1)/(4))*x+((3)/(7))+((1)/(8))*x-((20)/(14))",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1239,7 +1239,7 @@
    "thema": "Terme – zusammenfassen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. -1,7*x+((3)/(5))*x+((7)/(5))-2,9*x",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1261,7 +1261,7 @@
    "thema": "Terme – zusammenfassen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. ((4)/(5))*x+((7)/(5))+((3)/(4))*x-1,4",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1283,7 +1283,7 @@
    "thema": "Terme – zusammenfassen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. 5*y-((3)/(4))+((6)/(5))*y-((11)/(5))*y",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1305,7 +1305,7 @@
    "thema": "Terme – zusammenfassen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. 14*x-0,25+1,7*x-((1)/(8))-((7)/(10))*x",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1349,7 +1349,7 @@
    "thema": "Terme – vereinfachen mit Brüchen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 1,
    "aufgabe": "Vereinfache den Term. ((28)/(3))x:7",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1393,7 +1393,7 @@
    "thema": "Terme – vereinfachen mit Brüchen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. ((x)/(5))*6-((1)/(5))x",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1415,7 +1415,7 @@
    "thema": "Terme – vereinfachen mit Brüchen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. (-4x)*2+((3x)/(7))*14",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1437,7 +1437,7 @@
    "thema": "Terme – vereinfachen mit Brüchen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. ((4y)/(5))+2+((6)/(5))y",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1459,7 +1459,7 @@
    "thema": "Terme – Klammern auflösen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. (((1)/(2))x-4)*5+((3)/(2))x",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1503,7 +1503,7 @@
    "thema": "Terme – Klammern auflösen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. -((3)/(8))*(-4x-((4)/(3)))",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1547,7 +1547,7 @@
    "thema": "Terme – Klammern auflösen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. s-7*(-((2)/(7))s-2)",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1569,7 +1569,7 @@
    "thema": "Terme – Klammern auflösen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. ((4)/(3))(-z-0,9)-2(1,9+((2)/(3))z)",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1591,7 +1591,7 @@
    "thema": "Terme – Ausklammern",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
     "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
@@ -1615,7 +1615,7 @@
    "thema": "Terme – Ausklammern",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
     "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
@@ -1639,7 +1639,7 @@
    "thema": "Terme – Ausklammern",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
     "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
@@ -1663,7 +1663,7 @@
    "thema": "Terme – Ausklammern",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
     "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
@@ -1687,7 +1687,7 @@
    "thema": "Terme – Ausklammern",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche). Gib die ausgeklammerte Zahl (positiv) an.",
    "aufgabeTex": [
     "\\text{Klammere die Zahl mit dem größtmöglichen Betrag aus (ohne Brüche).}",
@@ -1808,7 +1808,7 @@
    "thema": "Terme – vereinfachen mit Ausklammern",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. ((45w+6)/(9))-3w+((1)/(3))",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1833,7 +1833,7 @@
    "thema": "Terme – vereinfachen mit Ausklammern",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. ((14k-6)/(7))-((1)/(7))",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1858,7 +1858,7 @@
    "thema": "Terme – vereinfachen mit Ausklammern",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Vereinfache den Term. 7a-((1)/(4))*(8-4a)",
    "aufgabeTex": [
     "\\text{Vereinfache den Term.}",
@@ -1929,7 +1929,7 @@
    "thema": "Terme – Klammern setzen und Terme aufstellen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
     "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
@@ -1952,7 +1952,7 @@
    "thema": "Terme – Klammern setzen und Terme aufstellen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
     "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
@@ -1975,7 +1975,7 @@
    "thema": "Terme aufstellen – Sachkontext",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 1,
    "aufgabe": "Eine Taxifahrt hat eine Grundgebühr von 3,50€. Jeder Kilometer kostet 1,50€. Stelle einen Term für die Kosten einer Taxifahrt mit x Kilometern auf.",
    "aufgabeTex": [
     "\\text{Eine Taxifahrt hat eine Grundgebühr von 3,50€. Jeder Kilometer kostet 1,50€. Stelle einen Term für die Kosten einer Taxifahrt mit }x\\text{ Kilometern auf.}"
@@ -2070,7 +2070,7 @@
    "thema": "Zahlenfolgen – Bildungsgesetz finden",
    "kapitel": "VI. Lineare Funktionen",
    "typ": "term",
-   "schwierigkeit": 2,
+   "schwierigkeit": 3,
    "aufgabe": "Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl n soll der Term die n-te Zahl der Zahlenreihe angeben. 5,-1,-7,-13,-19,...",
    "aufgabeTex": [
     "\\text{Stelle für die Zahlenreihe einen passenden Term mit Variable n auf. Für eine natürliche Zahl }n\\text{ soll der Term die }n\\text{-}\\text{te}\\text{ Zahl der Zahlenreihe angeben.}",
@@ -2170,7 +2170,7 @@
    "thema": "Begründen und Beweisen mit Variablen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
     "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
@@ -2193,7 +2193,7 @@
    "thema": "Begründen und Beweisen mit Variablen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Welche Zahl steht im Kästchen, damit die Gleichung stimmt?",
    "aufgabeTex": [
     "\\text{Welche Zahl steht im Kästchen, damit die Gleichung stimmt?}",
@@ -2239,7 +2239,7 @@
    "thema": "Begründen und Beweisen mit Variablen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Das Wievielfache der Zahl ist das Ergebnis?",
    "aufgabeTex": [
     "\\text{Das Dreifache einer natürlichen Zahl wird mit 2/15 multipliziert, das Ergebnis wird verfünffacht.}",
@@ -2262,7 +2262,7 @@
    "thema": "Begründen und Beweisen mit Variablen",
    "kapitel": "III. Terme und Gleichungen",
    "typ": "rechnen",
-   "schwierigkeit": 1,
+   "schwierigkeit": 2,
    "aufgabe": "Das Wievielfache der Ausgangszahl ist das Ergebnis?",
    "aufgabeTex": [
     "\\text{Eine Zahl wird verdreifacht, 1 subtrahiert, durch 3 geteilt und anschließend 1/3 addiert.}",
@@ -3178,6 +3178,1140 @@
    "antwort": "8",
    "loesungTex": [
     "Die mittlere von 7 geordneten Zahlen ist die 4. Zahl: 8."
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N43",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Prozentrechnung – Grundaufgaben",
+   "kapitel": "I. Zuordnungen und Prozentrechnung",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne 25 % von 80.",
+   "aufgabeTex": [
+    "Berechne 25 % von 80."
+   ],
+   "figur": null,
+   "formel": "0.25*80",
+   "antwort": "20",
+   "loesungTex": [
+    "0,25 · 80 = 20"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N44",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Proportionale Zuordnungen",
+   "kapitel": "I. Zuordnungen und Prozentrechnung",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Heft kostet 1,20 €. Was kosten 7 Hefte?",
+   "aufgabeTex": [
+    "Ein Heft kostet 1,20 €. Was kosten 7 Hefte?"
+   ],
+   "figur": null,
+   "formel": "1.2*7",
+   "antwort": "8.4",
+   "loesungTex": [
+    "7 · 1,20 € = 8,40 €"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N45",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Rechnen mit negativen Zahlen",
+   "kapitel": "II. Rationale Zahlen",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne: 7 · (−3)",
+   "aufgabeTex": [
+    "Berechne: 7 · (−3)"
+   ],
+   "figur": null,
+   "formel": "7*(-3)",
+   "antwort": "-21",
+   "loesungTex": [
+    "7 · (−3) = −21"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N46",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche addieren und subtrahieren",
+   "kapitel": "II. Rationale Zahlen",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne: 3/4 + 1/8",
+   "aufgabeTex": [
+    "Berechne: 3/4 + 1/8"
+   ],
+   "figur": null,
+   "formel": "3/4+1/8",
+   "antwort": "7/8",
+   "loesungTex": [
+    "6/8 + 1/8 = 7/8"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N47",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Klammern und Vorzeichen",
+   "kapitel": "II. Rationale Zahlen",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Berechne: 12 − (−5)",
+   "aufgabeTex": [
+    "Berechne: 12 − (−5)"
+   ],
+   "figur": null,
+   "formel": "12-(-5)",
+   "antwort": "17",
+   "loesungTex": [
+    "12 + 5 = 17"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N48",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Flächeninhalt von Dreieck und Viereck",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Rechteck hat die Seiten 7 cm und 4 cm. Berechne den Flächeninhalt.",
+   "aufgabeTex": [
+    "Ein Rechteck hat die Seiten 7 cm und 4 cm. Berechne den Flächeninhalt."
+   ],
+   "figur": null,
+   "formel": "7*4",
+   "antwort": "28",
+   "loesungTex": [
+    "A = 7 · 4 = 28 cm²"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N49",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Winkel an Geraden und Dreiecken",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Dreieck hat die Winkel 60° und 70°. Wie groß ist der dritte Winkel?",
+   "aufgabeTex": [
+    "Ein Dreieck hat die Winkel 60° und 70°. Wie groß ist der dritte Winkel?"
+   ],
+   "figur": null,
+   "formel": "180-60-70",
+   "antwort": "50",
+   "loesungTex": [
+    "180° − 60° − 70° = 50°"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N50",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Daten und Zufall",
+   "thema": "Wahrscheinlichkeit – Laplace",
+   "kapitel": "V. Wahrscheinlichkeit",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für eine 2?",
+   "aufgabeTex": [
+    "Ein Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für eine 2?"
+   ],
+   "figur": null,
+   "formel": "1/6",
+   "antwort": "1/6",
+   "loesungTex": [
+    "1 günstiges Ergebnis von 6 gleich wahrscheinlichen: P = 1/6"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N51",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Lineare Gleichungen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Löse die Gleichung: 2x = 14",
+   "aufgabeTex": [
+    "Löse die Gleichung: 2x = 14"
+   ],
+   "figur": null,
+   "formel": "14/2",
+   "antwort": "7",
+   "loesungTex": [
+    "x = 14 : 2 = 7"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N52",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Zahlenfolgen – Bildungsgesetz finden",
+   "kapitel": "VI. Lineare Funktionen",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Die Folge 3, 7, 11, 15, … hat das Bildungsgesetz a(n) = 4n − 1. Welches Glied steht an 6. Stelle?",
+   "aufgabeTex": [
+    "Die Folge 3, 7, 11, 15, … hat das Bildungsgesetz a(n) = 4n − 1. Welches Glied steht an 6. Stelle?"
+   ],
+   "figur": null,
+   "formel": "4*6-1",
+   "antwort": "23",
+   "loesungTex": [
+    "a(6) = 4 · 6 − 1 = 23"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N53",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Zinsrechnung",
+   "kapitel": "I. Zuordnungen und Prozentrechnung",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Kapital von 2500 € wird 2 Jahre lang mit 4 % verzinst (einfache Zinsen). Wie hoch sind die Zinsen?",
+   "aufgabeTex": [
+    "Ein Kapital von 2500 € wird 2 Jahre lang mit 4 % verzinst (einfache Zinsen). Wie hoch sind die Zinsen?"
+   ],
+   "figur": null,
+   "formel": "2500*0.04*2",
+   "antwort": "200",
+   "loesungTex": [
+    "2500 · 0,04 · 2 = 200 €"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N54",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Prozentrechnung – Grundaufgaben",
+   "kapitel": "I. Zuordnungen und Prozentrechnung",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Artikel kostet 65 €. Er wird um 30 % reduziert. Wie viel kostet er jetzt?",
+   "aufgabeTex": [
+    "Ein Artikel kostet 65 €. Er wird um 30 % reduziert. Wie viel kostet er jetzt?"
+   ],
+   "figur": null,
+   "formel": "65*0.7",
+   "antwort": "45.5",
+   "loesungTex": [
+    "65 · 0,70 = 45,50 €"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N55",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Prozentrechnung – Grundaufgaben",
+   "kapitel": "I. Zuordnungen und Prozentrechnung",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Betrag von 240 € wird um 15 % erhöht. Wie hoch ist der neue Betrag?",
+   "aufgabeTex": [
+    "Ein Betrag von 240 € wird um 15 % erhöht. Wie hoch ist der neue Betrag?"
+   ],
+   "figur": null,
+   "formel": "240*1.15",
+   "antwort": "276",
+   "loesungTex": [
+    "240 · 1,15 = 276 €"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N56",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Prozentrechnung – Grundaufgaben",
+   "kapitel": "I. Zuordnungen und Prozentrechnung",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "45 ist 15 % von einer Zahl. Wie groß ist diese Zahl?",
+   "aufgabeTex": [
+    "45 ist 15 % von einer Zahl. Wie groß ist diese Zahl?"
+   ],
+   "figur": null,
+   "formel": "45/0.15",
+   "antwort": "300",
+   "loesungTex": [
+    "45 : 0,15 = 300"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N57",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Werte berechnen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Berechne: (−2)² − 3 · (−4)",
+   "aufgabeTex": [
+    "Berechne: (−2)² − 3 · (−4)"
+   ],
+   "figur": null,
+   "formel": "(-2)^2-3*(-4)",
+   "antwort": "16",
+   "loesungTex": [
+    "4 + 12 = 16"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N58",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
+   "kapitel": "II. Rationale Zahlen",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Berechne: (−3/4) · (−8/9) : (−2)",
+   "aufgabeTex": [
+    "Berechne: (−3/4) · (−8/9) : (−2)"
+   ],
+   "figur": null,
+   "formel": "(-3/4)*(-8/9)/(-2)",
+   "antwort": "-1/3",
+   "loesungTex": [
+    "(2/3) : (−2) = −1/3"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N59",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rechengesetze – geschickt rechnen",
+   "kapitel": "II. Rationale Zahlen",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Berechne geschickt: 25 · 17 · 4",
+   "aufgabeTex": [
+    "Berechne geschickt: 25 · 17 · 4"
+   ],
+   "figur": null,
+   "formel": "25*17*4",
+   "antwort": "1700",
+   "loesungTex": [
+    "(25 · 4) · 17 = 100 · 17 = 1700"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N60",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache: 4(2x − 3) − 3(x + 1)",
+   "aufgabeTex": [
+    "Vereinfache: 4(2x − 3) − 3(x + 1)"
+   ],
+   "figur": null,
+   "formel": "4*(2x-3)-3*(x+1)",
+   "antwort": "5x-15",
+   "loesungTex": [
+    "8x − 12 − 3x − 3 = 5x − 15"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N61",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Vereinfache: (3x² − 2x) + (x² + 5x)",
+   "aufgabeTex": [
+    "Vereinfache: (3x² − 2x) + (x² + 5x)"
+   ],
+   "figur": null,
+   "formel": "(3*x^2-2*x)+(x^2+5*x)",
+   "antwort": "4x^2+3x",
+   "loesungTex": [
+    "3x² + x² − 2x + 5x = 4x² + 3x"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N62",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Lineare Gleichungen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Löse die Gleichung: 3(x − 4) = 2x + 1",
+   "aufgabeTex": [
+    "Löse die Gleichung: 3(x − 4) = 2x + 1"
+   ],
+   "figur": null,
+   "formel": "(1+3*4)",
+   "antwort": "13",
+   "loesungTex": [
+    "3x − 12 = 2x + 1, also x = 13"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N63",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Flächeninhalt von Dreieck und Viereck",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Trapez hat die parallelen Seiten 5 cm und 9 cm und die Höhe 6 cm. Berechne den Flächeninhalt.",
+   "aufgabeTex": [
+    "Ein Trapez hat die parallelen Seiten 5 cm und 9 cm und die Höhe 6 cm. Berechne den Flächeninhalt."
+   ],
+   "figur": null,
+   "formel": "(5+9)/2*6",
+   "antwort": "42",
+   "loesungTex": [
+    "A = (5 + 9) : 2 · 6 = 42 cm²"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N64",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Flächeninhalt von Dreieck und Viereck",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "term",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Dreieck hat die Grundseite 12 cm und die Höhe (x + 2) cm. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "Ein Dreieck hat die Grundseite 12 cm und die Höhe (x + 2) cm. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn."
+   ],
+   "figur": null,
+   "formel": "12*(x+2)/2",
+   "antwort": "6x+12",
+   "loesungTex": [
+    "A = 12 · (x + 2) : 2 = 6x + 12"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N65",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Volumen und Oberfläche von Körpern",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Quader hat die Kanten 5 cm, 4 cm und 3 cm. Berechne die Oberfläche.",
+   "aufgabeTex": [
+    "Ein Quader hat die Kanten 5 cm, 4 cm und 3 cm. Berechne die Oberfläche."
+   ],
+   "figur": null,
+   "formel": "2*(5*4+5*3+4*3)",
+   "antwort": "94",
+   "loesungTex": [
+    "O = 2 · (20 + 15 + 12) = 94 cm²"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N66",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Daten und Zufall",
+   "thema": "Wahrscheinlichkeit – Laplace",
+   "kapitel": "V. Wahrscheinlichkeit",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Zwei faire Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit, dass beide Kopf zeigen?",
+   "aufgabeTex": [
+    "Zwei faire Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit, dass beide Kopf zeigen?"
+   ],
+   "figur": null,
+   "formel": "1/2*1/2",
+   "antwort": "1/4",
+   "loesungTex": [
+    "P = 1/2 · 1/2 = 1/4"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N67",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Daten und Zufall",
+   "thema": "Mittelwert, Median und Häufigkeit",
+   "kapitel": "V. Wahrscheinlichkeit",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Bestimme den Median der Zahlen 3, 9, 4, 7, 12, 1.",
+   "aufgabeTex": [
+    "Bestimme den Median der Zahlen 3, 9, 4, 7, 12, 1."
+   ],
+   "figur": null,
+   "formel": "(4+7)/2",
+   "antwort": "5.5",
+   "loesungTex": [
+    "Geordnet: 1, 3, 4, 7, 9, 12. Median = (4 + 7) : 2 = 5,5"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N68",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Winkel an Geraden und Dreiecken",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Winkel misst 47°. Wie groß ist sein Nebenwinkel?",
+   "aufgabeTex": [
+    "Ein Winkel misst 47°. Wie groß ist sein Nebenwinkel?"
+   ],
+   "figur": null,
+   "formel": "180-47",
+   "antwort": "133",
+   "loesungTex": [
+    "180° − 47° = 133°"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N69",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Daten und Zufall",
+   "thema": "Wahrscheinlichkeit – Laplace",
+   "kapitel": "V. Wahrscheinlichkeit",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Glücksrad hat 8 gleich große Felder, 3 davon sind rot. Wie groß ist die Wahrscheinlichkeit, rot zu treffen?",
+   "aufgabeTex": [
+    "Ein Glücksrad hat 8 gleich große Felder, 3 davon sind rot. Wie groß ist die Wahrscheinlichkeit, rot zu treffen?"
+   ],
+   "figur": null,
+   "formel": "3/8",
+   "antwort": "3/8",
+   "loesungTex": [
+    "3 günstige von 8 Feldern: P = 3/8"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N70",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Lineare Funktionen – Steigung und Funktionswerte",
+   "kapitel": "VI. Lineare Funktionen",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Eine Gerade geht durch die Punkte (0|1) und (2|5). Wie groß ist ihre Steigung?",
+   "aufgabeTex": [
+    "Eine Gerade geht durch die Punkte (0|1) und (2|5). Wie groß ist ihre Steigung?"
+   ],
+   "figur": null,
+   "formel": "(5-1)/(2-0)",
+   "antwort": "2",
+   "loesungTex": [
+    "m = (5 − 1) : (2 − 0) = 2"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N71",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Proportionale Zuordnungen",
+   "kapitel": "I. Zuordnungen und Prozentrechnung",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Mit 12 Arbeitern dauert eine Baustelle 28 Tage. Wie viele Arbeiter braucht man für 16 Tage?",
+   "aufgabeTex": [
+    "Mit 12 Arbeitern dauert eine Baustelle 28 Tage. Wie viele Arbeiter braucht man für 16 Tage?"
+   ],
+   "figur": null,
+   "formel": "12*28/16",
+   "antwort": "21",
+   "loesungTex": [
+    "Antiproportional: 12 · 28 = 336, 336 : 16 = 21 Arbeiter"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N72",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Prozentrechnung – Grundaufgaben",
+   "kapitel": "I. Zuordnungen und Prozentrechnung",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Ein Preis von 200 € wird zuerst um 10 % gesenkt und danach um 10 % erhöht. Wie teuer ist er am Ende?",
+   "aufgabeTex": [
+    "Ein Preis von 200 € wird zuerst um 10 % gesenkt und danach um 10 % erhöht. Wie teuer ist er am Ende?"
+   ],
+   "figur": null,
+   "formel": "200*0.9*1.1",
+   "antwort": "198",
+   "loesungTex": [
+    "200 · 0,9 · 1,1 = 198 €"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N73",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Lineare Gleichungen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "Löse die Gleichung: x/4 − 3 = 5",
+   "aufgabeTex": [
+    "Löse die Gleichung: x/4 − 3 = 5"
+   ],
+   "figur": null,
+   "formel": "(5+3)*4",
+   "antwort": "32",
+   "loesungTex": [
+    "x/4 = 8, also x = 32"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N74",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Lineare Gleichungen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Löse die Gleichung: 3(2x − 1) − 2(x + 4) = 5x − 13",
+   "aufgabeTex": [
+    "Löse die Gleichung: 3(2x − 1) − 2(x + 4) = 5x − 13"
+   ],
+   "figur": null,
+   "formel": "(13-11)/(5-4)",
+   "antwort": "2",
+   "loesungTex": [
+    "Linke Seite: 4x − 11. Also 4x − 11 = 5x − 13, somit x = 2."
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N75",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Lineare Gleichungen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Löse die Gleichung: x/2 + x/3 = 10",
+   "aufgabeTex": [
+    "Löse die Gleichung: x/2 + x/3 = 10"
+   ],
+   "figur": null,
+   "formel": "10*6/5",
+   "antwort": "12",
+   "loesungTex": [
+    "Gemeinsamer Nenner 6: 5x/6 = 10, also x = 12"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N76",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "term",
+   "schwierigkeit": 3,
+   "aufgabe": "Vereinfache: (x/2 − 1/3) · 6",
+   "aufgabeTex": [
+    "Vereinfache: (x/2 − 1/3) · 6"
+   ],
+   "figur": null,
+   "formel": "(x/2-1/3)*6",
+   "antwort": "3x-2",
+   "loesungTex": [
+    "3x − 2"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N77",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "term",
+   "schwierigkeit": 3,
+   "aufgabe": "Vereinfache: (a + b)² − (a − b)²",
+   "aufgabeTex": [
+    "Vereinfache: (a + b)² − (a − b)²"
+   ],
+   "figur": null,
+   "formel": "(a+b)^2-(a-b)^2",
+   "antwort": "4*a*b",
+   "loesungTex": [
+    "(a² + 2ab + b²) − (a² − 2ab + b²) = 4ab"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N78",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "term",
+   "schwierigkeit": 3,
+   "aufgabe": "Vereinfache: 3x(x − 2) − 2(x² − 4x)",
+   "aufgabeTex": [
+    "Vereinfache: 3x(x − 2) − 2(x² − 4x)"
+   ],
+   "figur": null,
+   "formel": "3*x*(x-2)-2*(x^2-4*x)",
+   "antwort": "x^2+2x",
+   "loesungTex": [
+    "3x² − 6x − 2x² + 8x = x² + 2x"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N79",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Flächeninhalt von Dreieck und Viereck",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "term",
+   "schwierigkeit": 3,
+   "aufgabe": "Ein Quadrat hat die Seitenlänge (x + 1). Man entfernt ein Quadrat der Seitenlänge x. Stelle einen Term für die verbleibende Fläche auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "Ein Quadrat hat die Seitenlänge (x + 1). Man entfernt ein Quadrat der Seitenlänge x. Stelle einen Term für die verbleibende Fläche auf und vereinfache ihn."
+   ],
+   "figur": null,
+   "formel": "(x+1)^2-x^2",
+   "antwort": "2x+1",
+   "loesungTex": [
+    "(x + 1)² − x² = x² + 2x + 1 − x² = 2x + 1"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N80",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Volumen und Oberfläche von Körpern",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "term",
+   "schwierigkeit": 3,
+   "aufgabe": "Ein Würfel hat die Kante a, ein Quader hat die Kanten a, a und 3a. Stelle einen Term für die Summe ihrer Volumina auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "Ein Würfel hat die Kante a, ein Quader hat die Kanten a, a und 3a. Stelle einen Term für die Summe ihrer Volumina auf und vereinfache ihn."
+   ],
+   "figur": null,
+   "formel": "a^3+a*a*3*a",
+   "antwort": "4a^3",
+   "loesungTex": [
+    "a³ + 3a³ = 4a³"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N81",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Volumen und Oberfläche von Körpern",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "term",
+   "schwierigkeit": 3,
+   "aufgabe": "Ein Quader hat die Kanten a, 2a und 3a. Stelle einen Term für die Oberfläche auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "Ein Quader hat die Kanten a, 2a und 3a. Stelle einen Term für die Oberfläche auf und vereinfache ihn."
+   ],
+   "figur": null,
+   "formel": "2*(a*2*a+a*3*a+2*a*3*a)",
+   "antwort": "22a^2",
+   "loesungTex": [
+    "O = 2 · (2a² + 3a² + 6a²) = 22a²"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N82",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Winkel an Geraden und Dreiecken",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Im Dreieck gilt: Der erste Winkel ist doppelt so groß wie β, der dritte Winkel ist dreimal so groß wie β. Wie groß ist β?",
+   "aufgabeTex": [
+    "Im Dreieck gilt: Der erste Winkel ist doppelt so groß wie β, der dritte Winkel ist dreimal so groß wie β. Wie groß ist β?"
+   ],
+   "figur": null,
+   "formel": "180/6",
+   "antwort": "30",
+   "loesungTex": [
+    "β + 2β + 3β = 6β = 180°, also β = 30°"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N83",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Daten und Zufall",
+   "thema": "Wahrscheinlichkeit – Laplace",
+   "kapitel": "V. Wahrscheinlichkeit",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Zwei faire Würfel werden gleichzeitig geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 7?",
+   "aufgabeTex": [
+    "Zwei faire Würfel werden gleichzeitig geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 7?"
+   ],
+   "figur": null,
+   "formel": "6/36",
+   "antwort": "1/6",
+   "loesungTex": [
+    "Günstig sind (1,6), (2,5), (3,4), (4,3), (5,2), (6,1): 6 von 36 Fällen, also 1/6"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N84",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Daten und Zufall",
+   "thema": "Mittelwert, Median und Häufigkeit",
+   "kapitel": "V. Wahrscheinlichkeit",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Der Mittelwert von vier Zahlen ist 12. Drei der Zahlen sind 10, 14 und 9. Wie lautet die vierte Zahl?",
+   "aufgabeTex": [
+    "Der Mittelwert von vier Zahlen ist 12. Drei der Zahlen sind 10, 14 und 9. Wie lautet die vierte Zahl?"
+   ],
+   "figur": null,
+   "formel": "4*12-(10+14+9)",
+   "antwort": "15",
+   "loesungTex": [
+    "Summe aller vier: 4 · 12 = 48. Die vierte Zahl ist 48 − 33 = 15."
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N85",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Zahlenfolgen – Bildungsgesetz finden",
+   "kapitel": "VI. Lineare Funktionen",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Eine Zahlenfolge hat das Bildungsgesetz a(n) = 4n − 3. Welche Nummer n hat das Glied 45?",
+   "aufgabeTex": [
+    "Eine Zahlenfolge hat das Bildungsgesetz a(n) = 4n − 3. Welche Nummer n hat das Glied 45?"
+   ],
+   "figur": null,
+   "formel": "(45+3)/4",
+   "antwort": "12",
+   "loesungTex": [
+    "4n − 3 = 45, also 4n = 48 und n = 12"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N86",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Lineare Funktionen – Steigung und Funktionswerte",
+   "kapitel": "VI. Lineare Funktionen",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Gegeben ist f(x) = 2x − 5. Berechne f(−3).",
+   "aufgabeTex": [
+    "Gegeben ist f(x) = 2x − 5. Berechne f(−3)."
+   ],
+   "figur": null,
+   "formel": "2*(-3)-5",
+   "antwort": "-11",
+   "loesungTex": [
+    "f(−3) = 2 · (−3) − 5 = −11"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N87",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Lineare Funktionen – Steigung und Funktionswerte",
+   "kapitel": "VI. Lineare Funktionen",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Eine lineare Funktion hat f(0) = 4 und die Steigung −3. Berechne f(5).",
+   "aufgabeTex": [
+    "Eine lineare Funktion hat f(0) = 4 und die Steigung −3. Berechne f(5)."
+   ],
+   "figur": null,
+   "formel": "4-3*5",
+   "antwort": "-11",
+   "loesungTex": [
+    "f(x) = −3x + 4, also f(5) = −15 + 4 = −11"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N88",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – Klammern auflösen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "term",
+   "schwierigkeit": 3,
+   "aufgabe": "Vereinfache: −2(3a − 4b) + 5(a − 2b)",
+   "aufgabeTex": [
+    "Vereinfache: −2(3a − 4b) + 5(a − 2b)"
+   ],
+   "figur": null,
+   "formel": "-2*(3*a-4*b)+5*(a-2*b)",
+   "antwort": "-a-2b",
+   "loesungTex": [
+    "−6a + 8b + 5a − 10b = −a − 2b"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N89",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Brüchen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "term",
+   "schwierigkeit": 3,
+   "aufgabe": "Vereinfache: (2x + 3)/2 + (x − 1)/3",
+   "aufgabeTex": [
+    "Vereinfache: (2x + 3)/2 + (x − 1)/3"
+   ],
+   "figur": null,
+   "formel": "(2*x+3)/2+(x-1)/3",
+   "antwort": "4/3*x+7/6",
+   "loesungTex": [
+    "Gemeinsamer Nenner 6: (6x + 9 + 2x − 2)/6 = (8x + 7)/6 = 4/3 x + 7/6"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N90",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Terme – vereinfachen mit Ausklammern",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "term",
+   "schwierigkeit": 3,
+   "aufgabe": "Vereinfache den Bruch: (6x² − 9x) : 3x",
+   "aufgabeTex": [
+    "Vereinfache den Bruch: (6x² − 9x) : 3x"
+   ],
+   "figur": null,
+   "formel": "(6*x^2-9*x)/(3*x)",
+   "antwort": "2x-3",
+   "loesungTex": [
+    "(6x² − 9x) : 3x = 2x − 3 (für x ≠ 0)"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N91",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Raum und Form",
+   "thema": "Flächeninhalt von Dreieck und Viereck",
+   "kapitel": "IV. Winkel und Figuren (Dreiecke, Vierecke)",
+   "typ": "term",
+   "schwierigkeit": 3,
+   "aufgabe": "Ein Dreieck hat die Grundseite (2a + 4) und die Höhe 3a. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.",
+   "aufgabeTex": [
+    "Ein Dreieck hat die Grundseite (2a + 4) und die Höhe 3a. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn."
+   ],
+   "figur": null,
+   "formel": "(2*a+4)*3*a/2",
+   "antwort": "3a^2+6a",
+   "loesungTex": [
+    "A = (2a + 4) · 3a : 2 = 3a² + 6a"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N92",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Lineare Gleichungen",
+   "kapitel": "III. Terme und Gleichungen",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Löse die Gleichung: 5 − 2(x − 3) = 3x − 1",
+   "aufgabeTex": [
+    "Löse die Gleichung: 5 − 2(x − 3) = 3x − 1"
+   ],
+   "figur": null,
+   "formel": "(5+6+1)/5",
+   "antwort": "12/5",
+   "loesungTex": [
+    "5 − 2x + 6 = 3x − 1, also 12 = 5x und x = 12/5"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N93",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Potenzen und Rechenreihenfolge",
+   "kapitel": "II. Rationale Zahlen",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Berechne: 2 − 3 · (−2)² + (−1)³",
+   "aufgabeTex": [
+    "Berechne: 2 − 3 · (−2)² + (−1)³"
+   ],
+   "figur": null,
+   "formel": "2-3*(-2)^2+(-1)^3",
+   "antwort": "-11",
+   "loesungTex": [
+    "2 − 3 · 4 + (−1) = 2 − 12 − 1 = −11"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N94",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Zahl – Variable – Operation",
+   "thema": "Rationale Zahlen – Brüche und Dezimalzahlen",
+   "kapitel": "II. Rationale Zahlen",
+   "typ": "rechnen",
+   "schwierigkeit": 3,
+   "aufgabe": "Berechne: 1,5 : (3/4) − 0,8 · 2/5",
+   "aufgabeTex": [
+    "Berechne: 1,5 : (3/4) − 0,8 · 2/5"
+   ],
+   "figur": null,
+   "formel": "1.5/(3/4)-0.8*2/5",
+   "antwort": "1.68",
+   "loesungTex": [
+    "1,5 : 0,75 = 2; 0,8 · 0,4 = 0,32; 2 − 0,32 = 1,68"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N95",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Daten und Zufall",
+   "thema": "Wahrscheinlichkeit – Laplace",
+   "kapitel": "V. Wahrscheinlichkeit",
+   "typ": "rechnen",
+   "schwierigkeit": 2,
+   "aufgabe": "In einer Urne liegen 4 rote und 6 blaue Kugeln. Wie groß ist die Wahrscheinlichkeit, eine rote Kugel zu ziehen?",
+   "aufgabeTex": [
+    "In einer Urne liegen 4 rote und 6 blaue Kugeln. Wie groß ist die Wahrscheinlichkeit, eine rote Kugel zu ziehen?"
+   ],
+   "figur": null,
+   "formel": "4/10",
+   "antwort": "2/5",
+   "loesungTex": [
+    "4 von 10 Kugeln: P = 4/10 = 2/5"
+   ],
+   "hinweis": null,
+   "status": "neu, Antwort maschinell geprüft"
+  },
+  {
+   "id": "N96",
+   "quelle": "eigene Aufgabe",
+   "leitidee": "Funktionaler Zusammenhang",
+   "thema": "Proportionale Zuordnungen",
+   "kapitel": "I. Zuordnungen und Prozentrechnung",
+   "typ": "rechnen",
+   "schwierigkeit": 1,
+   "aufgabe": "Ein Fahrzeug fährt mit konstant 80 km/h. Welche Strecke legt es in 2,5 Stunden zurück?",
+   "aufgabeTex": [
+    "Ein Fahrzeug fährt mit konstant 80 km/h. Welche Strecke legt es in 2,5 Stunden zurück?"
+   ],
+   "figur": null,
+   "formel": "80*2.5",
+   "antwort": "200",
+   "loesungTex": [
+    "s = v · t = 80 · 2,5 = 200 km"
    ],
    "hinweis": null,
    "status": "neu, Antwort maschinell geprüft"

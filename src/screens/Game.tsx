@@ -1,15 +1,19 @@
 import { useEffect, useReducer, useRef, useState } from 'react';
-import { ring, townById, towns } from '../data/board';
+import { ring, townById } from '../data/board';
 import { aufgabeById } from '../data/aufgaben';
-import { buildDeck } from '../engine/deck';
-import { reduce, initialState, type GameState, type Action } from '../engine/game';
+import { reduce, initialState, type GameState } from '../engine/game';
+import { drawCandidates, tierOf } from '../engine/pool';
 import { Board } from '../components/Board';
 import { PlayerPanel } from '../components/PlayerPanel';
 import { QuestionModal, type AnswerResult } from '../components/QuestionModal';
 import { EventDrawModal, EventResultModal } from '../components/EventModal';
 import { Overlay } from '../components/Overlay';
-import { useDie, Die } from '../components/useDie';
+import { Dice3D } from '../components/Dice3D';
+import { Tutorial } from '../components/Tutorial';
+import { useDie } from '../components/useDie';
 import { save, remove, KEY_ACTIVE, type GameSetup } from '../lib/store';
+
+const KEY_TUTORIAL_SEEN = 'mm.tutorialSeen.v1';
 
 interface Props {
   setup: GameSetup;
@@ -23,17 +27,25 @@ function fmt(ms: number): string {
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 }
 
+/** Trefferquote des Computers je Schwierigkeitsstufe. */
+const AI_SKILL: Record<number, number> = { 1: 0.8, 2: 0.6, 3: 0.45 };
+
 export function Game({ setup, resume, onFinish, onExit }: Props) {
   const [state, dispatch] = useReducer(reduce, resume ?? initialState());
   const [now, setNow] = useState(Date.now());
   const [shownPos, setShownPos] = useState<number | null>(null);
+  const [step, setStep] = useState(0);
   const [confirmExit, setConfirmExit] = useState(false);
+  const [tutorial, setTutorial] = useState(() => !resume && !localStorage.getItem(KEY_TUTORIAL_SEEN));
   const die = useDie();
   const reported = useRef(false);
   const started = useRef(false);
   const questionRolling = useRef(false);
 
-  const dispatchAction = (a: Action) => dispatch(a);
+  const closeTutorial = () => {
+    localStorage.setItem(KEY_TUTORIAL_SEEN, '1');
+    setTutorial(false);
+  };
 
   // Spielstart (nur bei neuem Spiel)
   useEffect(() => {
@@ -41,15 +53,15 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
     started.current = true;
     dispatch({
       type: 'start',
-      players: setup.players.map((p) => ({ name: p.name, color: p.color })),
+      players: setup.players.map((p) => ({ name: p.name, color: p.color, ai: !!p.ai })),
       durationMs: setup.durationMs,
       questionMs: setup.questionMs,
       now: Date.now(),
-      deck: buildDeck(towns.map((t) => t.id), setup.themen ?? null),
+      themen: setup.themen ?? null,
     });
   }, [resume, setup]);
 
-  // Uhr für die Spielzeit
+  // Uhr
   useEffect(() => {
     const iv = window.setInterval(() => {
       const t = Date.now();
@@ -59,17 +71,14 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
     return () => window.clearInterval(iv);
   }, []);
 
-  // Zustand speichern, solange das Spiel läuft
+  // Stand speichern
   useEffect(() => {
     if (state.players.length === 0) return;
-    if (state.phase.k === 'over') {
-      remove(KEY_ACTIVE);
-    } else {
-      save(KEY_ACTIVE, { setup, state });
-    }
+    if (state.phase.k === 'over') remove(KEY_ACTIVE);
+    else save(KEY_ACTIVE, { setup, state });
   }, [state, setup]);
 
-  // Spielende: Ergebnis einmal melden
+  // Ergebnis einmal melden
   useEffect(() => {
     if (state.phase.k === 'over' && state.players.length > 0 && !reported.current) {
       reported.current = true;
@@ -77,7 +86,7 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
     }
   }, [state, onFinish]);
 
-  // Bewegung animieren: Figur läuft Feld für Feld, dann "arrive"
+  // Bewegung animieren: Figur zieht Feld für Feld, danach "arrive"
   useEffect(() => {
     if (state.phase.k !== 'moving') {
       setShownPos(null);
@@ -86,25 +95,39 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
     const path = state.phase.path;
     let i = 0;
     let t = 0;
+    setStep(0);
     setShownPos(state.players[state.current].pos);
-    const step = () => {
+    const next = () => {
       if (i < path.length) {
         setShownPos(path[i]);
         i++;
-        t = window.setTimeout(step, 300);
+        setStep(i);
+        t = window.setTimeout(next, 380);
       } else {
-        t = window.setTimeout(() => dispatchAction({ type: 'arrive' }), 350);
+        t = window.setTimeout(() => dispatch({ type: 'arrive' }), 420);
       }
     };
-    t = window.setTimeout(step, 200);
+    t = window.setTimeout(next, 250);
     return () => window.clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.phase]);
 
-  // Fragenwürfel automatisch werfen, sobald eine Frage ansteht
+  // Fragen-Kandidaten ziehen: sechs Aufgaben der Stufe des Feldes, ohne bereits gestellte
   useEffect(() => {
-    if (state.phase.k !== 'question' || state.phase.q.die !== null) return;
-    if (questionRolling.current) return;
+    const ph = state.phase;
+    if (ph.k !== 'question' || ph.q.cands !== null) return;
+    const idx = ring.findIndex((f) => f.id === ph.q.townId);
+    const tier = tierOf(idx) ?? 1;
+    const cands = drawCandidates(tier, state.themen, state.used);
+    dispatch({ type: 'setCands', cands });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state.phase]);
+
+  // Fragenwürfel werfen: wählt eine der sechs Aufgaben
+  useEffect(() => {
+    if (state.phase.k !== 'question') return;
+    const q = state.phase.q;
+    if (q.die !== null || q.cands === null || questionRolling.current) return;
     questionRolling.current = true;
     die.roll(6, (v) => {
       questionRolling.current = false;
@@ -115,14 +138,47 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
 
   const cur = state.players[state.current];
   const phase = state.phase;
+  const aiTurn = !!cur?.ai && phase.k !== 'over';
   const remainingGame = state.endsAt !== null ? state.endsAt - now : 0;
-  const boardOwners = state.owners;
   const highlightRing = phase.k === 'ask_buy' ? ring.findIndex((f) => f.id === phase.townId) : null;
 
   const rollMove = () => die.roll(6, (v) => dispatch({ type: 'roll', value: v }));
   const rollEvent = () => die.roll(12, (v) => dispatch({ type: 'eventDraw', die12: v }));
 
+  // Computer-Spieler: handelt automatisch mit kurzen Pausen
+  useEffect(() => {
+    if (!aiTurn || die.busy) return;
+    let t = 0;
+    switch (phase.k) {
+      case 'await_roll':
+        t = window.setTimeout(rollMove, 900);
+        break;
+      case 'ask_buy':
+        t = window.setTimeout(() => dispatch({ type: 'chooseBuy', accept: true }), 900);
+        break;
+      case 'event_draw':
+        t = window.setTimeout(rollEvent, 900);
+        break;
+      case 'event':
+        t = window.setTimeout(() => dispatch({ type: 'applyEvent' }), 1400);
+        break;
+      case 'question': {
+        if (phase.q.die === null) break; // Würfel läuft
+        const aufgabe = phase.q.aufgabeId ? aufgabeById(phase.q.aufgabeId) : null;
+        const tier = aufgabe?.schwierigkeit ?? 2;
+        const ok = Math.random() < (AI_SKILL[tier] ?? 0.6);
+        t = window.setTimeout(() => dispatch({ type: 'answer', result: ok ? 'correct' : 'wrong' }), 2200);
+        break;
+      }
+      default:
+        break;
+    }
+    return () => window.clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase, aiTurn, die.busy]);
+
   const lastLog = state.log.slice(-6).reverse();
+  const humanQuestion = phase.k === 'question' && phase.q.die !== null && !!phase.q.aufgabeId && !aiTurn;
 
   return (
     <div className="game">
@@ -134,39 +190,48 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
         <div className={`game-clock ${remainingGame < 60000 ? 'clock-urgent' : ''}`} aria-label="Restzeit des Spiels">
           ⏱ {state.endsAt !== null ? fmt(remainingGame) : '--:--'}
         </div>
-        <button className="btn btn-ghost btn-small" onClick={() => setConfirmExit(true)}>Beenden</button>
+        <div className="btn-row game-top-actions">
+          <button className="btn btn-ghost btn-small" onClick={() => setTutorial(true)} aria-label="Anleitung">?</button>
+          <button className="btn btn-ghost btn-small" onClick={() => setConfirmExit(true)}>Beenden</button>
+        </div>
       </header>
 
       <main className="game-main">
-        <Board
-          players={state.players}
-          owners={boardOwners}
-          current={state.current}
-          shownPos={shownPos}
-          highlightRing={highlightRing}
-        />
+        <div className="board-wrap">
+          <Board
+            players={state.players}
+            owners={state.owners}
+            current={state.current}
+            shownPos={shownPos}
+            step={step}
+            highlightRing={highlightRing}
+          />
+          {die.busy && (
+            <div className="board-dice" aria-hidden="true">
+              <Dice3D value={die.face} rolling size={92} />
+            </div>
+          )}
+        </div>
 
         <section className="turn-bar" aria-live="polite">
           {phase.k === 'over' ? (
             <strong>Spiel beendet</strong>
           ) : (
             <>
-              <span className="turn-name" style={{ color: 'var(--ink)' }}>
-                Am Zug: <strong>{cur?.name}</strong>
+              <span className="turn-name">
+                Am Zug: <strong>{cur?.name}</strong>{cur?.ai && <span className="badge badge-ai">Computer</span>}
               </span>
-              <span className="turn-status">{statusText(state)}</span>
+              <span className="turn-status">{statusText(state, aiTurn)}</span>
             </>
           )}
-          <div className="turn-actions">
-            {phase.k === 'await_roll' && (
-              <div className="roll-area">
-                <Die value={die.face} rolling={die.busy} />
-                <button className="btn btn-primary btn-big" onClick={rollMove} disabled={die.busy}>
-                  {die.busy ? 'Würfelt …' : 'Würfeln'}
-                </button>
-              </div>
-            )}
-          </div>
+          {phase.k === 'await_roll' && !aiTurn && (
+            <div className="roll-area">
+              <Dice3D value={die.face} rolling={die.busy} size={64} />
+              <button className="btn btn-primary btn-big" onClick={rollMove} disabled={die.busy}>
+                {die.busy ? 'Würfelt …' : 'Würfeln'}
+              </button>
+            </div>
+          )}
         </section>
 
         {state.players.length > 0 && (
@@ -187,7 +252,9 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
         </section>
       </main>
 
-      {phase.k === 'ask_buy' && (
+      {tutorial && <Tutorial onClose={closeTutorial} />}
+
+      {phase.k === 'ask_buy' && !aiTurn && (
         <Overlay label="Ort erkaufen">
           <span className="eyebrow">Freies Feld</span>
           <h2 className="title-sm">{townById(phase.townId).name} erkaufen?</h2>
@@ -196,75 +263,69 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
             Gelingt es nicht, verlierst du 1 Leben. Der nächste Besucher darf es dann versuchen.
           </p>
           <div className="btn-row">
-            <button className="btn btn-primary" onClick={() => dispatch({ type: 'chooseBuy', accept: true })}>
-              Ja, Aufgabe lösen
-            </button>
-            <button className="btn btn-ghost" onClick={() => dispatch({ type: 'chooseBuy', accept: false })}>
-              Nein, weiter
-            </button>
+            <button className="btn btn-primary" onClick={() => dispatch({ type: 'chooseBuy', accept: true })}>Ja, Aufgabe lösen</button>
+            <button className="btn btn-ghost" onClick={() => dispatch({ type: 'chooseBuy', accept: false })}>Nein, weiter</button>
           </div>
         </Overlay>
       )}
 
-      {phase.k === 'question' && phase.q.die !== null && (
+      {humanQuestion && phase.k === 'question' && (
         <QuestionModal
-          key={`${phase.q.townId}-${phase.q.answered}-${phase.q.die}`}
+          key={`${phase.q.townId}-${phase.q.answered}-${phase.q.aufgabeId}`}
           q={phase.q}
-          aufgabe={aufgabeById(state.deck[phase.q.townId][phase.q.die - 1])}
+          aufgabe={aufgabeById(phase.q.aufgabeId!)}
           questionMs={state.questionMs}
           playerName={cur.name}
           onResult={(r: AnswerResult) => dispatch({ type: 'answer', result: r })}
         />
       )}
 
-      {phase.k === 'question' && phase.q.die === null && (
+      {phase.k === 'question' && phase.q.die === null && !aiTurn && (
         <Overlay label="Fragenwürfel">
           <span className="eyebrow">Fragenwürfel</span>
           <h2 className="title-sm">Welche Aufgabe?</h2>
-          <Die value={die.face} rolling={true} />
+          <Dice3D value={die.face} rolling={die.busy} size={84} />
+          <p className="muted small">Der Würfel wählt eine von sechs Aufgaben.</p>
         </Overlay>
       )}
 
-      {phase.k === 'event_draw' && (
+      {phase.k === 'event_draw' && !aiTurn && (
         <EventDrawModal face={die.face} busy={die.busy} onRoll={rollEvent} />
       )}
 
-      {phase.k === 'event' && (
+      {phase.k === 'event' && !aiTurn && (
         <EventResultModal text={phase.event.text} onApply={() => dispatch({ type: 'applyEvent' })} />
       )}
 
       {confirmExit && (
         <Overlay label="Spiel beenden">
           <h2 className="title-sm">Spiel abbrechen?</h2>
-          <p>
-            {setup.matchId
-              ? 'Das Ligaspiel bleibt offen und kann später neu gestartet werden.'
-              : 'Der Spielstand geht verloren.'}
-          </p>
+          <p>{setup.matchId ? 'Das Ligaspiel bleibt offen und kann später neu gestartet werden.' : 'Der Spielstand geht verloren.'}</p>
           <div className="btn-row">
-            <button
-              className="btn btn-bad"
-              onClick={() => {
-                remove(KEY_ACTIVE);
-                onExit();
-              }}
-            >
-              Abbrechen
-            </button>
+            <button className="btn btn-bad" onClick={() => { remove(KEY_ACTIVE); onExit(); }}>Abbrechen</button>
             <button className="btn btn-ghost" onClick={() => setConfirmExit(false)}>Weiterspielen</button>
           </div>
         </Overlay>
       )}
 
-      {phase.k === 'over' && (
-        <EndScreen state={state} isMatch={!!setup.matchId} onExit={onExit} />
-      )}
+      {phase.k === 'over' && <EndScreen state={state} isMatch={!!setup.matchId} onExit={onExit} />}
     </div>
   );
 }
 
-function statusText(s: GameState): string {
+function statusText(s: GameState, aiTurn: boolean): string {
   const ph = s.phase;
+  if (aiTurn) {
+    switch (ph.k) {
+      case 'await_roll': return 'Computer würfelt …';
+      case 'moving': return 'Figur bewegt sich …';
+      case 'ask_buy': return 'Computer überlegt, ob er kauft …';
+      case 'question': return 'Computer löst eine Aufgabe …';
+      case 'event_draw': return 'Ereignisfeld …';
+      case 'event': return 'Ereigniskarte …';
+      default: return '';
+    }
+  }
   switch (ph.k) {
     case 'await_roll': return 'Würfeln, dann ziehen.';
     case 'moving': return 'Figur bewegt sich …';
@@ -283,22 +344,19 @@ function EndScreen({ state, isMatch, onExit }: { state: GameState; isMatch: bool
   return (
     <Overlay label="Spielende">
       <span className="eyebrow">Zeit ist um</span>
-      <h2 className="title-sm">
-        {draw ? 'Unentschieden!' : `${winners[0]?.name ?? ''} gewinnt!`}
-      </h2>
-      {!draw && <div className="confetti" aria-hidden="true">{Array.from({ length: 24 }, (_, i) => <i key={i} style={{ left: `${(i * 37) % 100}%`, animationDelay: `${(i % 6) * 0.12}s`, background: ['#f5b400', '#e53935', '#43a047', '#29b6f6', '#8e24aa'][i % 5] }} />)}</div>}
+      <h2 className="title-sm">{draw ? 'Unentschieden!' : `${winners[0]?.name ?? ''} gewinnt!`}</h2>
+      {!draw && (
+        <div className="confetti" aria-hidden="true">
+          {Array.from({ length: 24 }, (_, i) => (
+            <i key={i} style={{ left: `${(i * 37) % 100}%`, animationDelay: `${(i % 6) * 0.12}s`, background: ['#f5b400', '#e53935', '#43a047', '#29b6f6', '#8e24aa'][i % 5] }} />
+          ))}
+        </div>
+      )}
       <table className="rank-table">
-        <thead>
-          <tr><th>Spieler</th><th>Leben</th><th>✓</th><th>✗</th></tr>
-        </thead>
+        <thead><tr><th>Spieler</th><th>Leben</th><th>✓</th><th>✗</th></tr></thead>
         <tbody>
           {ranking.map((p) => (
-            <tr key={p.id}>
-              <td>{p.name}</td>
-              <td>{p.lives}</td>
-              <td>{p.correct}</td>
-              <td>{p.wrong}</td>
-            </tr>
+            <tr key={p.id}><td>{p.name}{p.ai ? ' (Computer)' : ''}</td><td>{p.lives}</td><td>{p.correct}</td><td>{p.wrong}</td></tr>
           ))}
         </tbody>
       </table>
@@ -306,9 +364,7 @@ function EndScreen({ state, isMatch, onExit }: { state: GameState; isMatch: bool
         Gewonnen hat, wer am Ende die meisten Leben besitzt.
         {isMatch && ' Das Ergebnis wurde in die Liga übernommen.'}
       </p>
-      <button className="btn btn-primary" onClick={onExit}>
-        {isMatch ? 'Zur Liga' : 'Zum Start'}
-      </button>
+      <button className="btn btn-primary" onClick={onExit}>{isMatch ? 'Zur Liga' : 'Zum Start'}</button>
     </Overlay>
   );
 }

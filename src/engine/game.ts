@@ -13,6 +13,7 @@ export interface PlayerState {
   id: number;
   name: string;
   color: string;
+  ai: boolean; // Computer-Spieler
   lives: number;
   pos: number;
   correct: number;
@@ -27,6 +28,8 @@ export interface QCtx {
   answered: number;
   die: number | null; // Würfel für die aktuelle Frage (1-6)
   ownerId: number | null;
+  cands: string[] | null; // sechs mögliche Aufgaben (Würfel 1-6 wählt eine)
+  aufgabeId: string | null; // gewählte Aufgabe
 }
 
 export type Phase =
@@ -56,11 +59,13 @@ export interface GameState {
   log: LogEntry[];
   logSeq: number;
   winnerIds: number[];
-  deck: Record<string, string[]>; // Ort-ID -> 6 Aufgaben-IDs (Würfel 1-6)
+  used: string[]; // beantwortete Aufgaben, werden nicht wieder gestellt
+  themen: string[] | null; // Themenauswahl (null = alle)
 }
 
 export type Action =
-  | { type: 'start'; players: { name: string; color: string }[]; durationMs: number; questionMs: number; now: number; deck?: Record<string, string[]> }
+  | { type: 'start'; players: { name: string; color: string; ai?: boolean }[]; durationMs: number; questionMs: number; now: number; themen?: string[] | null }
+  | { type: 'setCands'; cands: string[] }
   | { type: 'roll'; value: number }
   | { type: 'arrive' }
   | { type: 'chooseBuy'; accept: boolean }
@@ -84,7 +89,8 @@ export function initialState(): GameState {
     log: [],
     logSeq: 0,
     winnerIds: [],
-    deck: {},
+    used: [],
+    themen: null,
   };
 }
 
@@ -144,7 +150,7 @@ function resolveLanding(s: GameState, pos: number, allowEvent: boolean): GameSta
     const withLog = addLog(s, `${cur.name} muss Miete an ${s.players[owner].name} zahlen (${town.name}).`, 'info');
     return {
       ...withLog,
-      phase: { k: 'question', q: { purpose: 'rent', townId: town.id, required, answered: 0, die: null, ownerId: owner } },
+      phase: { k: 'question', q: { purpose: 'rent', townId: town.id, required, answered: 0, die: null, ownerId: owner, cands: null, aufgabeId: null } },
     };
   }
 
@@ -174,6 +180,7 @@ export function reduce(s: GameState, a: Action): GameState {
         id: i,
         name: p.name,
         color: p.color,
+        ai: !!p.ai,
         lives: START_LIVES,
         pos: LOS_INDEX,
         correct: 0,
@@ -191,7 +198,8 @@ export function reduce(s: GameState, a: Action): GameState {
         questionMs: a.questionMs,
         endsAt: a.now + a.durationMs,
         turn: 1,
-        deck: a.deck ?? {},
+        used: [],
+        themen: a.themen ?? null,
       };
       return addLog(st, `Spiel gestartet. Jeder hat ${START_LIVES} Leben.`, 'info');
     }
@@ -226,14 +234,21 @@ export function reduce(s: GameState, a: Action): GameState {
       }
       const st: GameState = {
         ...s,
-        phase: { k: 'question', q: { purpose: 'buy', townId, required: 1, answered: 0, die: null, ownerId: null } },
+        phase: { k: 'question', q: { purpose: 'buy', townId, required: 1, answered: 0, die: null, ownerId: null, cands: null, aufgabeId: null } },
       };
       return addLog(st, `${cur.name} möchte ${townById(townId).name} erkaufen.`);
     }
 
+    case 'setCands': {
+      if (s.phase.k !== 'question' || s.phase.q.cands !== null) return s;
+      return { ...s, phase: { k: 'question', q: { ...s.phase.q, cands: a.cands } } };
+    }
+
     case 'setDie': {
       if (s.phase.k !== 'question' || s.phase.q.die !== null) return s;
-      return { ...s, phase: { k: 'question', q: { ...s.phase.q, die: a.value } } };
+      const q = s.phase.q;
+      const aufgabeId = q.cands ? q.cands[a.value - 1] ?? null : null;
+      return { ...s, phase: { k: 'question', q: { ...q, die: a.value, aufgabeId } } };
     }
 
     case 'answer': {
@@ -244,6 +259,7 @@ export function reduce(s: GameState, a: Action): GameState {
       const town = townById(q.townId);
       const correct = a.result === 'correct';
       let st = patchPlayer(s, idx, correct ? { correct: cur.correct + 1 } : { wrong: cur.wrong + 1 });
+      if (q.aufgabeId) st = { ...st, used: [...(st.used ?? []), q.aufgabeId] };
 
       if (q.purpose === 'buy') {
         if (correct) {
@@ -269,7 +285,7 @@ export function reduce(s: GameState, a: Action): GameState {
       }
       const answered = q.answered + 1;
       if (answered < q.required) {
-        return { ...st, phase: { k: 'question', q: { ...q, answered, die: null } } };
+        return { ...st, phase: { k: 'question', q: { ...q, answered, die: null, cands: null, aufgabeId: null } } };
       }
       return endTurn(st);
     }

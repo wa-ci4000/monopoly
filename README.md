@@ -71,7 +71,7 @@ Beim Nachrechnen wurden in der Präsentation folgende Lösungen als falsch erkan
 
 Bei neun weiteren Aufgaben (Folien 13, 21, 22, 27, 30, 34, 36, 43, 45) fehlte im Original die Lösung. Sie wurden nachgerechnet.
 
-Außerdem waren die Verlinkungen von Ort Degenfeld falsch (sie zeigten auf die Aufgaben von Herlighofen). Die Aufgaben „Ausklammern“ (Folien 97–102) sind jetzt Degenfeld zugeordnet. Folie 74 (Gesamtfigur) ist im Original mit keinem Feld verlinkt und wurde nicht übernommen.
+Außerdem waren die Verlinkungen von Ort Degenfeld falsch (sie zeigten auf die Aufgaben von Herlikofen). Die Aufgaben „Ausklammern“ (Folien 97–102) sind jetzt Degenfeld zugeordnet. Folie 74 (Gesamtfigur) ist im Original mit keinem Feld verlinkt und wurde nicht übernommen.
 
 ## Spielregeln (Kurzfassung)
 

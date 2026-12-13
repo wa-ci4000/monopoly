@@ -6,6 +6,7 @@ import { checkNumeric, checkTerm } from '../engine/expr';
 import { MathLines } from './MathLines';
 import { Timer } from './Timer';
 import { Overlay } from './Overlay';
+import { MathKeyboard } from './MathKeyboard';
 
 export type AnswerResult = 'correct' | 'wrong';
 
@@ -18,8 +19,8 @@ interface Props {
 }
 
 /**
- * Fragen-Dialog: Eine Aufgabe mit eindeutiger Antwort wird eingegeben und automatisch geprüft.
- * Zeitlimit läuft; bei Ablauf gilt die Aufgabe als falsch.
+ * Fragen-Dialog: Die gewählte Aufgabe wird über die mathematische Tastatur eingegeben
+ * und automatisch geprüft. Ablauf der Zeit zählt als falsch.
  */
 export function QuestionModal({ q, aufgabe, questionMs, playerName, onResult }: Props) {
   const town = towns.find((t) => t.id === q.townId)!;
@@ -32,7 +33,6 @@ export function QuestionModal({ q, aufgabe, questionMs, playerName, onResult }: 
   const frozen = useRef(false);
   const finished = useRef(false);
 
-  // Zeitlimit
   useEffect(() => {
     const iv = window.setInterval(() => {
       if (frozen.current) return;
@@ -88,28 +88,17 @@ export function QuestionModal({ q, aufgabe, questionMs, playerName, onResult }: 
       </div>
 
       {stage === 'ask' && (
-        <form
-          className="answer-row"
-          onSubmit={(e) => {
-            e.preventDefault();
-            submit();
-          }}
-        >
-          <input
-            autoFocus
-            inputMode={aufgabe.typ === 'term' ? 'text' : 'decimal'}
-            autoComplete="off"
-            autoCapitalize="off"
-            spellCheck={false}
-            placeholder={aufgabe.typ === 'term' ? 'Term, z. B. 3x+5' : 'Zahl, z. B. 3/5 oder 0,6'}
-            value={input}
-            onChange={(e) => setInput(e.target.value)}
-            aria-label="Deine Antwort"
+        <>
+          <div className="answer-box" aria-live="polite">
+            <span className={input ? 'answer-text' : 'answer-text answer-empty'}>{input || 'Antwort eingeben …'}</span>
+          </div>
+          <MathKeyboard
+            onKey={(k) => setInput((v) => v + k)}
+            onBackspace={() => setInput((v) => v.slice(0, -1))}
+            onEnter={submit}
+            enterDisabled={!input.trim()}
           />
-          <button type="submit" className="btn btn-primary" disabled={!input.trim()}>
-            Prüfen
-          </button>
-        </form>
+        </>
       )}
 
       {stage === 'feedback' && (
@@ -117,6 +106,9 @@ export function QuestionModal({ q, aufgabe, questionMs, playerName, onResult }: 
           <div className={`verdict verdict-${verdict}`}>
             {verdict === 'correct' ? '✓ Richtig!' : remaining <= 0 ? '⏱ Zeit abgelaufen' : '✗ Leider falsch'}
           </div>
+          {verdict !== 'correct' && input && (
+            <p className="small muted">Deine Eingabe: <strong>{input}</strong></p>
+          )}
           <div className="solution">
             <span className="eyebrow">Lösung</span>
             <MathLines lines={aufgabe.loesungTex} />

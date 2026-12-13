@@ -116,7 +116,7 @@ export default function App() {
           onOnline={() => setScreen({ k: 'online' })}
           leagueName={league?.name}
           onResume={
-            active && Object.keys(active.state.deck ?? {}).length > 0
+            active && Array.isArray(active.state.used)
               ? () => setScreen({ k: 'game', setup: active.setup, resume: active.state })
               : undefined
           }

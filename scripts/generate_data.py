@@ -184,7 +184,7 @@ RING = [
  {'id':'mutlangen','name':'Mutlangen',       'type':'town','color':'purple','slide':60},
  {'id':'frei',   'name':'Frei Parken',       'type':'free'},
  {'id':'hussenhofen','name':'Hussenhofen',   'type':'town','color':'red','slide':67},
- {'id':'herlighofen','name':'Herlighofen',   'type':'town','color':'red','slide':75},
+ {'id':'herlighofen','name':'Herlikofen',   'type':'town','color':'red','slide':75},
  {'id':'bettringen','name':'Bettringen',     'type':'town','color':'red','slide':82},
  {'id':'bargau', 'name':'Bargau',            'type':'town','color':'yellow','slide':89},
  {'id':'degenfeld','name':'Degenfeld',       'type':'town','color':'yellow','slide':96},
@@ -196,6 +196,27 @@ RING = [
 ]
 assert len(RING) == 22
 TOWN_SLIDES = {f['slide']: i for i, f in enumerate(RING) if f.get('slide')}
+
+# ---------- Einheiten in den Ortsinfos vereinheitlichen ----------
+def normalize_info_value(key, value):
+    v = value.replace('\xa0', ' ')
+    v = re.sub(r'\s+', ' ', v).strip()
+    # Hochzahlen: km2 / m2 -> km² / m² (Fläche, Einwohnerdichte)
+    v = re.sub(r'\b(km|m)2\b', lambda m: m.group(1) + '²', v)
+    if key.startswith('Höhe'):
+        # Höhe immer als "… m ü. NHN"; Spannen in Klammern bleiben erhalten
+        v = v.replace('ü. NN', 'ü. NHN')
+        m = re.match(r'^([\d–\- ]+?)\s*\(([\d–\-]+)\)\s*m(?:\s*ü\. NHN)?$', v)
+        if m:
+            v = f'{m.group(1).strip()} m ü. NHN (Spanne {m.group(2)} m)'
+        elif re.match(r'^[\d–\-]+ m$', v):
+            v = v + ' ü. NHN'
+        elif re.match(r'^[\d–\-]+ m ü\. NHN$', v):
+            pass
+    return v
+
+def normalize_info(rows):
+    return [[k, normalize_info_value(k, v)] for k, v in rows]
 
 # ---------- infos per town (table on info slide) ----------
 prs = Presentation(PPTX)
@@ -262,7 +283,7 @@ for slide_no, ring_idx in sorted(TOWN_SLIDES.items(), key=lambda kv: kv[1]):
             print(f'  Hinweis: Folie {slide_no} Würfel {k} verlinkt auf {tgt}, verwende {slide_no+k}')
             tgt = slide_no + k
         dice[k] = tgt
-    info = info_table(slide_no)
+    info = normalize_info(info_table(slide_no))
     towns_out.append({'id': town['id'], 'name': town['name'], 'color': town['color'], 'ring': ring_idx,
                       'info': info, 'dice': {str(k): v for k, v in dice.items()}})
     for k in range(1, 7):

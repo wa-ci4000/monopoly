@@ -13,12 +13,25 @@ const QUESTION_SECONDS = [30, 45, 60, 90];
 
 export function NewGame({ onStart, onBack }: Props) {
   const [count, setCount] = useState(2);
-  const [names, setNames] = useState(['Spieler 1', 'Spieler 2', 'Spieler 3', 'Spieler 4']);
+  const [names, setNames] = useState(['Spieler 1', 'Computer', 'Spieler 3', 'Spieler 4']);
+  const [ai, setAi] = useState([false, true, false, false]);
   const [minutes, setMinutes] = useState(25);
   const [seconds, setSeconds] = useState(60);
   const [themenSel, setThemenSel] = useState<string[]>(alleThemen.map((t) => t.thema));
 
-  const valid = names.slice(0, count).every((n) => n.trim().length > 0) && themenSel.length > 0;
+  const slots = Array.from({ length: count }, (_, i) => i);
+  const humans = slots.filter((i) => !ai[i]).length;
+  const valid = slots.every((i) => names[i].trim().length > 0) && themenSel.length > 0 && humans >= 1;
+
+  const toggleAi = (i: number) => {
+    setAi(ai.map((v, j) => (j === i ? !v : v)));
+    // Standardname anpassen, solange er noch dem Muster entspricht
+    setNames(names.map((n, j) => {
+      if (j !== i) return n;
+      if (/^(Spieler \d|Computer)$/.test(n)) return ai[i] ? `Spieler ${i + 1}` : 'Computer';
+      return n;
+    }));
+  };
 
   return (
     <div className="screen">
@@ -28,25 +41,34 @@ export function NewGame({ onStart, onBack }: Props) {
       </header>
 
       <section className="panel">
-        <h3>Spieler</h3>
-        <div className="segmented" role="radiogroup" aria-label="Anzahl Spieler">
+        <h3>Mitspieler</h3>
+        <div className="segmented" role="radiogroup" aria-label="Anzahl Mitspieler">
           {[2, 3, 4].map((n) => (
-            <button key={n} className={n === count ? 'seg seg-on' : 'seg'} onClick={() => setCount(n)}>
-              {n} Spieler
-            </button>
+            <button key={n} className={n === count ? 'seg seg-on' : 'seg'} onClick={() => setCount(n)}>{n} Spieler</button>
           ))}
         </div>
-        {names.slice(0, count).map((name, i) => (
-          <label key={i} className="field">
+        {slots.map((i) => (
+          <div key={i} className="player-slot">
             <span className="dot" style={{ background: PLAYER_COLORS[i] }} />
             <input
-              value={name}
+              value={names[i]}
               maxLength={16}
               onChange={(e) => setNames(names.map((n, j) => (j === i ? e.target.value : n)))}
               aria-label={`Name von Spieler ${i + 1}`}
+              disabled={false}
             />
-          </label>
+            <button
+              type="button"
+              className={`btn btn-small ${ai[i] ? 'btn-secondary' : 'btn-ghost'}`}
+              onClick={() => toggleAi(i)}
+              aria-pressed={ai[i]}
+            >
+              {ai[i] ? '🤖 Computer' : '👤 Mensch'}
+            </button>
+          </div>
         ))}
+        {humans === 0 && <p className="bad small">Mindestens ein Spieler muss ein Mensch sein.</p>}
+        <p className="muted small">Der Computer würfelt, kauft Orte und löst Aufgaben selbst.</p>
       </section>
 
       <ThemenAuswahl value={themenSel} onChange={setThemenSel} />
@@ -72,7 +94,7 @@ export function NewGame({ onStart, onBack }: Props) {
         disabled={!valid}
         onClick={() =>
           onStart({
-            players: names.slice(0, count).map((n, i) => ({ name: n.trim(), color: PLAYER_COLORS[i] })),
+            players: slots.map((i) => ({ name: names[i].trim(), color: PLAYER_COLORS[i], ai: ai[i] })),
             durationMs: minutes * 60_000,
             questionMs: seconds * 1000,
             themen: themenSel,

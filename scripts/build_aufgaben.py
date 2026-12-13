@@ -78,6 +78,8 @@ KAPITEL_OF = {
   'Volumen und Oberfläche von Körpern': KAPITEL[3],
   'Mittelwert, Median und Häufigkeit': KAPITEL[4],
   'Zahlenfolgen – Bildungsgesetz finden': KAPITEL[5],
+  'Wahrscheinlichkeit – Laplace': KAPITEL[4],
+  'Lineare Funktionen – Steigung und Funktionswerte': KAPITEL[5],
 }
 
 TYP = {'calc': 'rechnen', 'term': 'term', 'proof': 'begruenden'}
@@ -91,6 +93,19 @@ def status_of(q):
     if 'Originallösung' in note:
         return 'aus Präsentation, Lösung korrigiert'
     return 'aus Präsentation, geprüft'
+
+def schwer_score(q):
+    """Rechenaufwand: Operatoren, Brüche, Klammern, Potenzen, Variablen."""
+    text = ' '.join(q.get('promptLines') or []) + ' ' + ' '.join(q.get('formulaMl') or [])
+    ops = len(re.findall(r'[+\-*/^]', text))
+    score = ops * 0.5
+    score += 1.5 if ('frac' in text or '/' in text) else 0
+    score += 1 if ('^' in text or '{2}' in text or 'x²' in text) else 0
+    score += 0.5 * text.count('(')
+    score += 0.5 * len(set(re.findall(r'[a-z]', text)))
+    if q['kind'] == 'term':
+        score += 1
+    return score
 
 def from_presentation():
     qs = json.load(open(os.path.join(ROOT, 'src/data/questions.json'), encoding='utf-8'))
@@ -112,7 +127,8 @@ def from_presentation():
             'thema': thema,
             'kapitel': None,
             'typ': TYP[q['kind']],
-            'schwierigkeit': 2 if q['kind'] != 'calc' else 1,
+            'schwierigkeit': None,
+            '_score': schwer_score(q),
             'aufgabe': ' '.join(filter(None, [q['prompt']])).strip(),
             'aufgabeTex': q['promptLines'],
             'figur': q['figure'],
@@ -187,10 +203,73 @@ NEW = [
   N('N40', D, 'Mittelwert, Median und Häufigkeit', 'Berechne den Mittelwert der Zahlen 4, 7, 9, 12 und 8.', 'rechnen', '(4+7+9+12+8)/5', '8', 1, '40 : 5 = 8'),
   N('N41', D, 'Mittelwert, Median und Häufigkeit', 'Ein Würfel wird 50-mal geworfen. Die Sechs fällt 9-mal. Wie groß ist die relative Häufigkeit?', 'rechnen', '9/50', '0.18', 1, '9 : 50 = 0,18'),
   N('N42', D, 'Mittelwert, Median und Häufigkeit', 'Bestimme den Median der Zahlen 3, 5, 6, 8, 9, 10, 12.', 'rechnen', '8', '8', 1, 'Die mittlere von 7 geordneten Zahlen ist die 4. Zahl: 8.'),
+  # ---- Stufe 1 (vordere Felder) ----
+  N('N43', Z, 'Prozentrechnung – Grundaufgaben', 'Berechne 25 % von 80.', 'rechnen', '0.25*80', '20', 1, '0,25 · 80 = 20'),
+  N('N44', F, 'Proportionale Zuordnungen', 'Ein Heft kostet 1,20 €. Was kosten 7 Hefte?', 'rechnen', '1.2*7', '8.4', 1, '7 · 1,20 € = 8,40 €'),
+  N('N45', Z, 'Rationale Zahlen – Rechnen mit negativen Zahlen', 'Berechne: 7 · (−3)', 'rechnen', '7*(-3)', '-21', 1, '7 · (−3) = −21'),
+  N('N46', Z, 'Rationale Zahlen – Brüche addieren und subtrahieren', 'Berechne: 3/4 + 1/8', 'rechnen', '3/4+1/8', '7/8', 1, '6/8 + 1/8 = 7/8'),
+  N('N47', Z, 'Rationale Zahlen – Klammern und Vorzeichen', 'Berechne: 12 − (−5)', 'rechnen', '12-(-5)', '17', 1, '12 + 5 = 17'),
+  N('N48', R, 'Flächeninhalt von Dreieck und Viereck', 'Ein Rechteck hat die Seiten 7 cm und 4 cm. Berechne den Flächeninhalt.', 'rechnen', '7*4', '28', 1, 'A = 7 · 4 = 28 cm²'),
+  N('N49', R, 'Winkel an Geraden und Dreiecken', 'Ein Dreieck hat die Winkel 60° und 70°. Wie groß ist der dritte Winkel?', 'rechnen', '180-60-70', '50', 1, '180° − 60° − 70° = 50°'),
+  N('N50', D, 'Wahrscheinlichkeit – Laplace', 'Ein Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für eine 2?', 'rechnen', '1/6', '1/6', 1, '1 günstiges Ergebnis von 6 gleich wahrscheinlichen: P = 1/6'),
+  N('N51', Z, 'Lineare Gleichungen', 'Löse die Gleichung: 2x = 14', 'rechnen', '14/2', '7', 1, 'x = 14 : 2 = 7'),
+  N('N52', F, 'Zahlenfolgen – Bildungsgesetz finden', 'Die Folge 3, 7, 11, 15, … hat das Bildungsgesetz a(n) = 4n − 1. Welches Glied steht an 6. Stelle?', 'rechnen', '4*6-1', '23', 1, 'a(6) = 4 · 6 − 1 = 23'),
+  # ---- Stufe 2 (mittlere Felder) ----
+  N('N53', Z, 'Zinsrechnung', 'Ein Kapital von 2500 € wird 2 Jahre lang mit 4 % verzinst (einfache Zinsen). Wie hoch sind die Zinsen?', 'rechnen', '2500*0.04*2', '200', 2, '2500 · 0,04 · 2 = 200 €'),
+  N('N54', Z, 'Prozentrechnung – Grundaufgaben', 'Ein Artikel kostet 65 €. Er wird um 30 % reduziert. Wie viel kostet er jetzt?', 'rechnen', '65*0.7', '45.5', 2, '65 · 0,70 = 45,50 €'),
+  N('N55', Z, 'Prozentrechnung – Grundaufgaben', 'Ein Betrag von 240 € wird um 15 % erhöht. Wie hoch ist der neue Betrag?', 'rechnen', '240*1.15', '276', 2, '240 · 1,15 = 276 €'),
+  N('N56', Z, 'Prozentrechnung – Grundaufgaben', '45 ist 15 % von einer Zahl. Wie groß ist diese Zahl?', 'rechnen', '45/0.15', '300', 2, '45 : 0,15 = 300'),
+  N('N57', Z, 'Terme – Werte berechnen', 'Berechne: (−2)² − 3 · (−4)', 'rechnen', '(-2)^2-3*(-4)', '16', 2, '4 + 12 = 16'),
+  N('N58', Z, 'Rationale Zahlen – Potenzen und Rechenreihenfolge', 'Berechne: (−3/4) · (−8/9) : (−2)', 'rechnen', '(-3/4)*(-8/9)/(-2)', '-1/3', 2, '(2/3) : (−2) = −1/3'),
+  N('N59', Z, 'Rechengesetze – geschickt rechnen', 'Berechne geschickt: 25 · 17 · 4', 'rechnen', '25*17*4', '1700', 2, '(25 · 4) · 17 = 100 · 17 = 1700'),
+  N('N60', Z, 'Terme – vereinfachen', 'Vereinfache: 4(2x − 3) − 3(x + 1)', 'term', '4*(2x-3)-3*(x+1)', '5x-15', 2, '8x − 12 − 3x − 3 = 5x − 15'),
+  N('N61', Z, 'Terme – vereinfachen', 'Vereinfache: (3x² − 2x) + (x² + 5x)', 'term', '(3*x^2-2*x)+(x^2+5*x)', '4x^2+3x', 2, '3x² + x² − 2x + 5x = 4x² + 3x'),
+  N('N62', Z, 'Lineare Gleichungen', 'Löse die Gleichung: 3(x − 4) = 2x + 1', 'rechnen', '(1+3*4)', '13', 2, '3x − 12 = 2x + 1, also x = 13'),
+  N('N63', R, 'Flächeninhalt von Dreieck und Viereck', 'Ein Trapez hat die parallelen Seiten 5 cm und 9 cm und die Höhe 6 cm. Berechne den Flächeninhalt.', 'rechnen', '(5+9)/2*6', '42', 2, 'A = (5 + 9) : 2 · 6 = 42 cm²'),
+  N('N64', R, 'Flächeninhalt von Dreieck und Viereck', 'Ein Dreieck hat die Grundseite 12 cm und die Höhe (x + 2) cm. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.', 'term', '12*(x+2)/2', '6x+12', 2, 'A = 12 · (x + 2) : 2 = 6x + 12'),
+  N('N65', R, 'Volumen und Oberfläche von Körpern', 'Ein Quader hat die Kanten 5 cm, 4 cm und 3 cm. Berechne die Oberfläche.', 'rechnen', '2*(5*4+5*3+4*3)', '94', 2, 'O = 2 · (20 + 15 + 12) = 94 cm²'),
+  N('N66', D, 'Wahrscheinlichkeit – Laplace', 'Zwei faire Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit, dass beide Kopf zeigen?', 'rechnen', '1/2*1/2', '1/4', 2, 'P = 1/2 · 1/2 = 1/4'),
+  N('N67', D, 'Mittelwert, Median und Häufigkeit', 'Bestimme den Median der Zahlen 3, 9, 4, 7, 12, 1.', 'rechnen', '(4+7)/2', '5.5', 2, 'Geordnet: 1, 3, 4, 7, 9, 12. Median = (4 + 7) : 2 = 5,5'),
+  N('N68', R, 'Winkel an Geraden und Dreiecken', 'Ein Winkel misst 47°. Wie groß ist sein Nebenwinkel?', 'rechnen', '180-47', '133', 2, '180° − 47° = 133°'),
+  N('N69', D, 'Wahrscheinlichkeit – Laplace', 'Ein Glücksrad hat 8 gleich große Felder, 3 davon sind rot. Wie groß ist die Wahrscheinlichkeit, rot zu treffen?', 'rechnen', '3/8', '3/8', 2, '3 günstige von 8 Feldern: P = 3/8'),
+  N('N70', F, 'Lineare Funktionen – Steigung und Funktionswerte', 'Eine Gerade geht durch die Punkte (0|1) und (2|5). Wie groß ist ihre Steigung?', 'rechnen', '(5-1)/(2-0)', '2', 2, 'm = (5 − 1) : (2 − 0) = 2'),
+  N('N71', F, 'Proportionale Zuordnungen', 'Mit 12 Arbeitern dauert eine Baustelle 28 Tage. Wie viele Arbeiter braucht man für 16 Tage?', 'rechnen', '12*28/16', '21', 2, 'Antiproportional: 12 · 28 = 336, 336 : 16 = 21 Arbeiter'),
+  N('N72', Z, 'Prozentrechnung – Grundaufgaben', 'Ein Preis von 200 € wird zuerst um 10 % gesenkt und danach um 10 % erhöht. Wie teuer ist er am Ende?', 'rechnen', '200*0.9*1.1', '198', 2, '200 · 0,9 · 1,1 = 198 €'),
+  N('N73', Z, 'Lineare Gleichungen', 'Löse die Gleichung: x/4 − 3 = 5', 'rechnen', '(5+3)*4', '32', 2, 'x/4 = 8, also x = 32'),
+  # ---- Stufe 3 (hintere Felder) ----
+  N('N74', Z, 'Lineare Gleichungen', 'Löse die Gleichung: 3(2x − 1) − 2(x + 4) = 5x − 13', 'rechnen', '(13-11)/(5-4)', '2', 3, 'Linke Seite: 4x − 11. Also 4x − 11 = 5x − 13, somit x = 2.'),
+  N('N75', Z, 'Lineare Gleichungen', 'Löse die Gleichung: x/2 + x/3 = 10', 'rechnen', '10*6/5', '12', 3, 'Gemeinsamer Nenner 6: 5x/6 = 10, also x = 12'),
+  N('N76', Z, 'Terme – vereinfachen', 'Vereinfache: (x/2 − 1/3) · 6', 'term', '(x/2-1/3)*6', '3x-2', 3, '3x − 2'),
+  N('N77', Z, 'Terme – vereinfachen', 'Vereinfache: (a + b)² − (a − b)²', 'term', '(a+b)^2-(a-b)^2', '4*a*b', 3, '(a² + 2ab + b²) − (a² − 2ab + b²) = 4ab'),
+  N('N78', Z, 'Terme – vereinfachen', 'Vereinfache: 3x(x − 2) − 2(x² − 4x)', 'term', '3*x*(x-2)-2*(x^2-4*x)', 'x^2+2x', 3, '3x² − 6x − 2x² + 8x = x² + 2x'),
+  N('N79', R, 'Flächeninhalt von Dreieck und Viereck', 'Ein Quadrat hat die Seitenlänge (x + 1). Man entfernt ein Quadrat der Seitenlänge x. Stelle einen Term für die verbleibende Fläche auf und vereinfache ihn.', 'term', '(x+1)^2-x^2', '2x+1', 3, '(x + 1)² − x² = x² + 2x + 1 − x² = 2x + 1'),
+  N('N80', R, 'Volumen und Oberfläche von Körpern', 'Ein Würfel hat die Kante a, ein Quader hat die Kanten a, a und 3a. Stelle einen Term für die Summe ihrer Volumina auf und vereinfache ihn.', 'term', 'a^3+a*a*3*a', '4a^3', 3, 'a³ + 3a³ = 4a³'),
+  N('N81', R, 'Volumen und Oberfläche von Körpern', 'Ein Quader hat die Kanten a, 2a und 3a. Stelle einen Term für die Oberfläche auf und vereinfache ihn.', 'term', '2*(a*2*a+a*3*a+2*a*3*a)', '22a^2', 3, 'O = 2 · (2a² + 3a² + 6a²) = 22a²'),
+  N('N82', R, 'Winkel an Geraden und Dreiecken', 'Im Dreieck gilt: Der erste Winkel ist doppelt so groß wie β, der dritte Winkel ist dreimal so groß wie β. Wie groß ist β?', 'rechnen', '180/6', '30', 3, 'β + 2β + 3β = 6β = 180°, also β = 30°'),
+  N('N83', D, 'Wahrscheinlichkeit – Laplace', 'Zwei faire Würfel werden gleichzeitig geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 7?', 'rechnen', '6/36', '1/6', 3, 'Günstig sind (1,6), (2,5), (3,4), (4,3), (5,2), (6,1): 6 von 36 Fällen, also 1/6'),
+  N('N84', D, 'Mittelwert, Median und Häufigkeit', 'Der Mittelwert von vier Zahlen ist 12. Drei der Zahlen sind 10, 14 und 9. Wie lautet die vierte Zahl?', 'rechnen', '4*12-(10+14+9)', '15', 3, 'Summe aller vier: 4 · 12 = 48. Die vierte Zahl ist 48 − 33 = 15.'),
+  N('N85', F, 'Zahlenfolgen – Bildungsgesetz finden', 'Eine Zahlenfolge hat das Bildungsgesetz a(n) = 4n − 3. Welche Nummer n hat das Glied 45?', 'rechnen', '(45+3)/4', '12', 3, '4n − 3 = 45, also 4n = 48 und n = 12'),
+  N('N86', F, 'Lineare Funktionen – Steigung und Funktionswerte', 'Gegeben ist f(x) = 2x − 5. Berechne f(−3).', 'rechnen', '2*(-3)-5', '-11', 3, 'f(−3) = 2 · (−3) − 5 = −11'),
+  N('N87', F, 'Lineare Funktionen – Steigung und Funktionswerte', 'Eine lineare Funktion hat f(0) = 4 und die Steigung −3. Berechne f(5).', 'rechnen', '4-3*5', '-11', 3, 'f(x) = −3x + 4, also f(5) = −15 + 4 = −11'),
+  N('N88', Z, 'Terme – Klammern auflösen', 'Vereinfache: −2(3a − 4b) + 5(a − 2b)', 'term', '-2*(3*a-4*b)+5*(a-2*b)', '-a-2b', 3, '−6a + 8b + 5a − 10b = −a − 2b'),
+  N('N89', Z, 'Terme – vereinfachen mit Brüchen', 'Vereinfache: (2x + 3)/2 + (x − 1)/3', 'term', '(2*x+3)/2+(x-1)/3', '4/3*x+7/6', 3, 'Gemeinsamer Nenner 6: (6x + 9 + 2x − 2)/6 = (8x + 7)/6 = 4/3 x + 7/6'),
+  N('N90', Z, 'Terme – vereinfachen mit Ausklammern', 'Vereinfache den Bruch: (6x² − 9x) : 3x', 'term', '(6*x^2-9*x)/(3*x)', '2x-3', 3, '(6x² − 9x) : 3x = 2x − 3 (für x ≠ 0)'),
+  N('N91', R, 'Flächeninhalt von Dreieck und Viereck', 'Ein Dreieck hat die Grundseite (2a + 4) und die Höhe 3a. Stelle einen Term für den Flächeninhalt auf und vereinfache ihn.', 'term', '(2*a+4)*3*a/2', '3a^2+6a', 3, 'A = (2a + 4) · 3a : 2 = 3a² + 6a'),
+  N('N92', Z, 'Lineare Gleichungen', 'Löse die Gleichung: 5 − 2(x − 3) = 3x − 1', 'rechnen', '(5+6+1)/5', '12/5', 3, '5 − 2x + 6 = 3x − 1, also 12 = 5x und x = 12/5'),
+  N('N93', Z, 'Rationale Zahlen – Potenzen und Rechenreihenfolge', 'Berechne: 2 − 3 · (−2)² + (−1)³', 'rechnen', '2-3*(-2)^2+(-1)^3', '-11', 3, '2 − 3 · 4 + (−1) = 2 − 12 − 1 = −11'),
+  N('N94', Z, 'Rationale Zahlen – Brüche und Dezimalzahlen', 'Berechne: 1,5 : (3/4) − 0,8 · 2/5', 'rechnen', '1.5/(3/4)-0.8*2/5', '1.68', 3, '1,5 : 0,75 = 2; 0,8 · 0,4 = 0,32; 2 − 0,32 = 1,68'),
+  N('N95', D, 'Wahrscheinlichkeit – Laplace', 'In einer Urne liegen 4 rote und 6 blaue Kugeln. Wie groß ist die Wahrscheinlichkeit, eine rote Kugel zu ziehen?', 'rechnen', '4/10', '2/5', 2, '4 von 10 Kugeln: P = 4/10 = 2/5'),
+  N('N96', F, 'Proportionale Zuordnungen', 'Ein Fahrzeug fährt mit konstant 80 km/h. Welche Strecke legt es in 2,5 Stunden zurück?', 'rechnen', '80*2.5', '200', 1, 's = v · t = 80 · 2,5 = 200 km'),
 ]
 
 def main():
     items = from_presentation() + NEW
+    # Präsentationsaufgaben nach Rechenaufwand in drei gleich große Stufen teilen
+    pres = sorted([a for a in items if a['id'].startswith('P')], key=lambda a: (a['_score'], a['id']))
+    for i, a in enumerate(pres):
+        a['schwierigkeit'] = 1 if i < len(pres) / 3 else (2 if i < 2 * len(pres) / 3 else 3)
+    for a in items:
+        a.pop('_score', None)
     fehlend = sorted({a['thema'] for a in items} - set(KAPITEL_OF))
     assert not fehlend, f'Thema ohne Kapitel: {fehlend}'
     for a in items:

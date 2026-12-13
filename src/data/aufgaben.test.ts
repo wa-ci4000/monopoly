@@ -18,8 +18,8 @@ type Aufgabe = {
 const aufgaben = (sammlung as { aufgaben: Aufgabe[] }).aufgaben;
 
 describe('Aufgabensammlung Klasse 7', () => {
-  it('hat 144 Aufgaben mit eindeutigen IDs', () => {
-    expect(aufgaben.length).toBe(144);
+  it("hat 195 Spielaufgaben und 198 insgesamt, IDs eindeutig", () => {
+    expect(aufgaben.length).toBe(198);
     expect(new Set(aufgaben.map((a) => a.id)).size).toBe(aufgaben.length);
   });
 

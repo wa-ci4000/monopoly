@@ -20,6 +20,17 @@ export function ThemenAuswahl({ value, onChange }: { value: string[]; onChange: 
             <summary>
               {kap} <small className="muted">({gewaehlt}/{liste.length})</small>
             </summary>
+            <button
+              type="button"
+              className="btn btn-ghost btn-small kapitel-toggle"
+              onClick={() => {
+                const ganz = gewaehlt === liste.length;
+                const ohne = value.filter((x) => !liste.some((t) => t.thema === x));
+                onChange(ganz ? ohne : [...ohne, ...liste.map((t) => t.thema)]);
+              }}
+            >
+              {gewaehlt === liste.length ? 'Kapitel abwählen' : 'Ganzes Kapitel wählen'}
+            </button>
             {liste.map((t) => (
               <label key={t.thema} className="check">
                 <input

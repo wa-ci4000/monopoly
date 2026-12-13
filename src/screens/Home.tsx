@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Rules } from '../components/Rules';
+import { Tutorial } from '../components/Tutorial';
 
 interface Props {
   onNew: () => void;
@@ -11,6 +12,7 @@ interface Props {
 
 export function Home({ onNew, onLeague, onOnline, onResume, leagueName }: Props) {
   const [rules, setRules] = useState(false);
+  const [tutorial, setTutorial] = useState(false);
   return (
     <div className="home">
       <div className="home-hero">
@@ -27,10 +29,12 @@ export function Home({ onNew, onLeague, onOnline, onResume, leagueName }: Props)
           Liga{leagueName ? `: ${leagueName}` : ''}
         </button>
         <button className="btn btn-secondary btn-big" onClick={onOnline}>Online-Liga (geschlossen)</button>
+        <button className="btn btn-secondary btn-big" onClick={() => setTutorial(true)}>📖 Anleitung (Tutorial)</button>
         <button className="btn btn-ghost" onClick={() => setRules(true)}>Spielregeln</button>
       </div>
       <footer className="muted small">Pass-and-Play auf einem Gerät · 2 bis 4 Spieler</footer>
       {rules && <Rules onClose={() => setRules(false)} />}
+      {tutorial && <Tutorial onClose={() => setTutorial(false)} />}
     </div>
   );
 }
