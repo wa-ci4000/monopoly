@@ -10,16 +10,21 @@ export function MathLines({ lines, className }: { lines: string[]; className?: s
     <div className={className ?? 'math-lines'}>
       {lines.map((l, i) => (
         <div key={i} className="math-line">
-          {splitLine(l).map((part, k) => (
-            <span key={k}>
-              {part.t === 'text' ? (
-                <span className="seg-text">{part.v}</span>
-              ) : (
-                <span className="seg-math" dangerouslySetInnerHTML={{ __html: renderTex(part.v) }} />
-              )}
-              {' '}
-            </span>
-          ))}
+          {splitLine(l).map((part, k, all) => {
+            // Kein Leerzeichen vor Satzzeichen: "6 ." wird zu "6."
+            const next = all[k + 1];
+            const space = next && !/^[.,;:!?…)]/.test(next.v) ? ' ' : '';
+            return (
+              <span key={k}>
+                {part.t === 'text' ? (
+                  <span className="seg-text">{part.v}</span>
+                ) : (
+                  <span className="seg-math" dangerouslySetInnerHTML={{ __html: renderTex(part.v) }} />
+                )}
+                {space}
+              </span>
+            );
+          })}
         </div>
       ))}
     </div>

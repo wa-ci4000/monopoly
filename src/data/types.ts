@@ -37,12 +37,17 @@ export interface QuestionData {
   umformuliert?: string | null; // ursprünglicher Aufgabentext, wenn für eindeutige Eingabe umformuliert
 }
 
-export interface EventEffect {
-  type: 'back' | 'goto' | 'jail' | 'life';
-  steps?: number;
-  target?: string;
-  amount?: number;
-}
+export type EventEffect =
+  | { type: 'back'; steps: number }
+  | { type: 'forward'; steps: number }
+  | { type: 'goto'; target: string }
+  | { type: 'gotoBack'; target: string }
+  | { type: 'jail' }
+  | { type: 'life'; amount: number }
+  | { type: 'lifeLoss'; amount: number }
+  | { type: 'lifeFromRichest' }
+  | { type: 'lifeFromAll' }
+  | { type: 'nothing' };
 
 export interface EventData {
   slide: number;

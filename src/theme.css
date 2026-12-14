@@ -246,3 +246,58 @@ h1 { text-shadow: 0 4px 0 var(--outline), 0 0 18px rgba(255,255,255,.35); }
 @media (prefers-reduced-motion: reduce) {
   .floaters, .home-mascot .figure-svg, .cell-event, .kap-emoji { animation: none !important; }
 }
+
+/* ---------- Kontrast: Knöpfe sind immer gut lesbar ---------- */
+.btn:disabled {
+  opacity: 1 !important; filter: none !important;
+  background: #e4dcf5 !important; color: #5f5390 !important;
+  border-color: #b9aed6 !important; box-shadow: 0 6px 0 #b9aed6 !important;
+  text-shadow: none !important;
+}
+.btn-primary { text-shadow: 0 1px 0 rgba(255,255,255,.7); }
+.btn-good, .btn-bad, .btn-secondary { text-shadow: 0 2px 0 rgba(36,26,77,.45) !important; }
+.mkb-enter {
+  background: linear-gradient(180deg, #14b35c, #0b7a3f) !important;
+  color: #ffffff !important; text-shadow: 0 2px 0 #053d1d !important;
+  border-color: var(--outline) !important;
+}
+.mkb-enter:disabled {
+  background: #d9eee1 !important; color: #1f5a36 !important; text-shadow: none !important;
+  box-shadow: 0 4px 0 #9cc7ab !important; opacity: 1 !important;
+}
+
+/* ---------- Abstand zwischen Eingabe und Knöpfen ---------- */
+.answer-box { margin-bottom: 22px !important; }
+.answer-box + .mkb { margin-top: 0 !important; }
+.panel .btn-big, .panel > .stack .btn-big { margin-top: 20px; }
+.panel input + .btn, .panel textarea + .btn { margin-top: 14px; }
+.mkb { gap: 8px !important; }
+.mkb-row { gap: 6px !important; }
+.mkb-actions { margin-top: 6px; }
+
+/* ---------- Szenen: Gefängnis und Frei Parken ---------- */
+.scene { position: fixed; inset: 0; z-index: 70; display: flex; align-items: center; justify-content: center; pointer-events: none; overflow: hidden; }
+.scene-jail { animation: jail-flash 1.9s ease-in-out forwards; }
+.scene-lights { position: absolute; inset: 0; background: radial-gradient(circle at 20% 50%, rgba(255,40,70,.75), transparent 45%), radial-gradient(circle at 80% 50%, rgba(40,120,255,.75), transparent 45%); animation: lights-swap .4s steps(2) infinite; }
+.scene-card { position: relative; background: #fffdf7; border: 5px solid var(--outline); border-radius: 30px; padding: 22px 26px; text-align: center; box-shadow: 0 14px 0 var(--outline); animation: scene-pop .6s cubic-bezier(.3,1.6,.6,1) both; min-width: 240px; }
+.scene-siren { font-size: 3.6rem; animation: siren-shake .25s linear infinite; display: inline-block; }
+.scene-title { font-size: 1.9rem; font-weight: 700; color: var(--red-dark); text-shadow: 0 3px 0 rgba(36,26,77,.25); margin-top: 4px; }
+.scene-sub { font-size: 1rem; color: var(--ink-soft); margin-top: 6px; font-weight: 600; }
+.scene-bars { display: flex; justify-content: center; gap: 6px; margin: 10px 0 0; }
+.scene-bars i { width: 14px; height: 14px; border-radius: 50%; background: #ff3b5c; border: 2px solid var(--outline); animation: bar-blink .4s steps(2) infinite; }
+.scene-bars i:nth-child(even) { background: #3b82f6; }
+
+.scene-free { background: radial-gradient(circle at 50% 40%, rgba(46,224,122,.35), rgba(36,26,77,.2)); animation: free-fade 1.9s ease forwards; }
+.scene-road { position: absolute; left: -10%; right: -10%; bottom: 30%; height: 70px; background: repeating-linear-gradient(90deg, #3a2a5a 0 40px, #4b3a72 40px 80px); border-top: 4px solid var(--outline); border-bottom: 4px solid var(--outline); transform: skewY(-3deg); }
+.scene-car { position: absolute; bottom: calc(30% + 10px); left: 50%; transform: translateX(-50%); animation: car-drive 1.4s cubic-bezier(.2,.8,.3,1) both; }
+.scene-car .figure-svg { filter: drop-shadow(0 6px 0 rgba(36,26,77,.5)); }
+.scene-card-free { position: absolute; top: 22%; background: linear-gradient(180deg, #ffffff, #d9ffe9); border-color: var(--outline); animation-delay: .7s; }
+.scene-card-free .scene-title { color: #0b7a3f; }
+
+@keyframes jail-flash { 0% { background: rgba(255,59,92,.0); } 10%, 90% { background: rgba(36,26,77,.35); } 100% { background: rgba(36,26,77,0); opacity: 0; } }
+@keyframes lights-swap { 0% { filter: hue-rotate(0deg); } 100% { filter: hue-rotate(90deg); } }
+@keyframes siren-shake { 0% { transform: rotate(-12deg) scale(1); } 100% { transform: rotate(12deg) scale(1.08); } }
+@keyframes bar-blink { 0% { opacity: 1; } 50% { opacity: .15; } 100% { opacity: 1; } }
+@keyframes scene-pop { 0% { transform: scale(.4) rotate(-6deg); opacity: 0; } 70% { transform: scale(1.08) rotate(2deg); opacity: 1; } 100% { transform: scale(1) rotate(0); } }
+@keyframes car-drive { 0% { transform: translateX(-160vw) scale(1); } 75% { transform: translateX(-46%) scale(1.04); } 85% { transform: translateX(-50%) scale(.98) rotate(-2deg); } 100% { transform: translateX(-50%) scale(1); } }
+@keyframes free-fade { 0% { opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; } }

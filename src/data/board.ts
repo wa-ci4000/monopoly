@@ -1,13 +1,13 @@
 import boardJson from './board.json';
 import questionsJson from './questions.json';
-import eventsJson from './events.json';
+import { ereignisFor } from './ereignisse';
 import type { BoardData, EventData, QuestionData, TownData, RingField } from './types';
 
 export const board = boardJson as unknown as BoardData;
 export const ring: RingField[] = board.ring;
 export const towns: TownData[] = board.towns;
 export const questions: QuestionData[] = questionsJson as QuestionData[];
-export const events: EventData[] = eventsJson as EventData[];
+export const events: EventData[] = [];
 
 export const RING_SIZE = ring.length; // 22
 export const JAIL_INDEX = ring.findIndex((f) => f.type === 'jail');
@@ -58,9 +58,8 @@ export function questionFor(townId: string, die: number): QuestionData {
 
 /** Ereignis für einen Würfelwert von 1-12 (Ereignisfeld). */
 export function eventFor(die12: number): EventData {
-  const e = events.find((x) => x.dice.includes(die12));
-  if (!e) throw new Error(`Kein Ereignis für ${die12}`);
-  return e;
+  const e = ereignisFor(die12);
+  return { slide: e.die, text: `${e.icon} ${e.titel} ${e.text}`, effect: e.effect, dice: [e.die] };
 }
 
 /** Grid-Position (Zeile, Spalte) eines Feldes am Spielbrett (8 Spalten x 5 Zeilen, Rand). */

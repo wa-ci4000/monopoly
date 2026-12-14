@@ -50,6 +50,21 @@ export function drawCandidates(
   return pick.slice(0, n);
 }
 
+/**
+ * Nächste Aufgabe für ein Feld: die erste noch nicht gestellte Aufgabe der Stufe in
+ * Katalogreihenfolge. Ist der Vorrat der Stufe leer, kommen Nachbarstufen, zuletzt Wiederholungen.
+ */
+export function nextAufgabe(tier: 1 | 2 | 3, themen: string[] | null, used: string[]): string {
+  const selected = spielAufgaben.filter((a) => themen === null || themen.includes(a.thema));
+  if (selected.length === 0) throw new Error('Keine Aufgaben für die Themenauswahl');
+  const order = [tier, ...([1, 2, 3] as const).filter((t) => t !== tier).sort((a, b) => Math.abs(a - tier) - Math.abs(b - tier))];
+  for (const t of order) {
+    const next = selected.find((a) => a.schwierigkeit === t && !used.includes(a.id));
+    if (next) return next.id;
+  }
+  return (selected.find((a) => a.schwierigkeit === tier) ?? selected[0]).id;
+}
+
 export function shuffle<T>(items: T[], rng: () => number = Math.random): T[] {
   const a = [...items];
   for (let i = a.length - 1; i > 0; i--) {

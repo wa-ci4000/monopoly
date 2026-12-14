@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { questions, towns, events, ring } from './board';
+import { questions, towns, ring } from './board';
+import { EREIGNISSE } from './ereignisse';
 import { checkNumeric, checkTerm, evalNumber } from '../engine/expr';
 
 /* Prüft die Datenbasis: jede Aufgabe muss eine zur Formel passende Lösung haben. */
@@ -10,7 +11,7 @@ describe('Fragenbank', () => {
       const qs = questions.filter((q) => q.town === t.id);
       expect(qs.map((q) => q.dice).sort()).toEqual([1, 2, 3, 4, 5, 6]);
     }
-    expect(events.length).toBe(6);
+    expect(EREIGNISSE.length).toBe(12);
   });
 
   it('Brettfelder: 22 Felder, je Farbe passende Orte', () => {
@@ -107,5 +108,13 @@ describe('Umformulierte Aufgaben mit eindeutiger Antwort', () => {
     for (const [slide, ans] of Object.entries(expected)) {
       expect(get(Number(slide)).answer).toBe(ans);
     }
+  });
+});
+
+describe('Ereignisfeld', () => {
+  it('zwölf Ereignisse, je Würfelwert eines, alle mit eigener Wirkung', () => {
+    expect(EREIGNISSE.map((e) => e.die)).toEqual([1,2,3,4,5,6,7,8,9,10,11,12]);
+    // zehn verschiedene Wirkungsarten; "forward" und "goto" kommen mit anderen Schritten/Zielen je zweimal vor
+    expect(new Set(EREIGNISSE.map((e) => e.effect.type)).size).toBe(10);
   });
 });

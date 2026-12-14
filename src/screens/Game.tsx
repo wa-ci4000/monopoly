@@ -1,8 +1,9 @@
 import { useEffect, useReducer, useRef, useState } from 'react';
-import { ring, townById } from '../data/board';
+import { ring, townById, JAIL_INDEX } from '../data/board';
 import { aufgabeById } from '../data/aufgaben';
 import { reduce, initialState, type GameState } from '../engine/game';
-import { drawCandidates, tierOf } from '../engine/pool';
+import { nextAufgabe, tierOf } from '../engine/pool';
+import { Scene } from '../components/Scene';
 import { Board } from '../components/Board';
 import { PlayerPanel } from '../components/PlayerPanel';
 import { QuestionModal, type AnswerResult } from '../components/QuestionModal';
@@ -42,10 +43,18 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
   const [centerDie, setCenterDie] = useState<{ value: number; caption: string } | null>(null);
   const reported = useRef(false);
   const started = useRef(false);
-  const questionRolling = useRef(false);
   const prevState = useRef<GameState | null>(null);
   const [fx, setFx] = useState<{ text: string; tone: 'good' | 'bad' | 'info'; key: number } | null>(null);
   const [burst, setBurst] = useState<number>(0);
+  const [scene, setScene] = useState<{ kind: 'jail' | 'free'; key: number } | null>(null);
+  const FREE_INDEX = ring.findIndex((f) => f.type === 'free');
+
+  // Szene verschwindet nach kurzer Zeit
+  useEffect(() => {
+    if (!scene) return;
+    const t = window.setTimeout(() => setScene(null), 1900);
+    return () => window.clearTimeout(t);
+  }, [scene]);
 
   // Rückmeldung für Leben und Kauf: schwebender Text und Konfetti
   useEffect(() => {
@@ -60,6 +69,8 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
         setFx({ text: `${d > 0 ? '+' : ''}${d} ❤ ${p.name}`, tone: d > 0 ? 'good' : 'bad', key: Date.now() + i });
       }
       if (p.cards.length > q.cards.length) setBurst(Date.now());
+      if (p.pos !== q.pos && p.pos === JAIL_INDEX) setScene({ kind: 'jail', key: Date.now() });
+      if (p.pos !== q.pos && p.pos === FREE_INDEX) setScene({ kind: 'free', key: Date.now() });
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state]);
@@ -134,28 +145,14 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.phase]);
 
-  // Fragen-Kandidaten ziehen: sechs Aufgaben der Stufe des Feldes, ohne bereits gestellte
+  // Nächste Aufgabe: ohne Würfel, in Katalogreihenfolge (Aufgabe 1, dann 2, …)
   useEffect(() => {
     const ph = state.phase;
     if (ph.k !== 'question' || ph.q.cands !== null) return;
     const idx = ring.findIndex((f) => f.id === ph.q.townId);
-    const tier = tierOf(idx) ?? 1;
-    const cands = drawCandidates(tier, state.themen, state.used);
-    dispatch({ type: 'setCands', cands });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state.phase]);
-
-  // Fragenwürfel werfen: wählt eine der sechs Aufgaben
-  useEffect(() => {
-    if (state.phase.k !== 'question') return;
-    const q = state.phase.q;
-    if (q.die !== null || q.cands === null || questionRolling.current) return;
-    questionRolling.current = true;
-    die.roll(6, (v) => {
-      questionRolling.current = false;
-      setCenterDie({ value: v, caption: `Aufgabe Nr. ${v}` });
-      dispatch({ type: 'setDie', value: v });
-    });
+    const id = nextAufgabe(tierOf(idx) ?? 1, state.themen, state.used);
+    dispatch({ type: 'setCands', cands: [id] });
+    dispatch({ type: 'setDie', value: 1 });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.phase]);
 
@@ -280,6 +277,7 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
         </section>
       </main>
 
+      {scene && <Scene key={scene.key} kind={scene.kind} />}
       {tutorial && <Tutorial onClose={closeTutorial} />}
 
       {phase.k === 'ask_buy' && !aiTurn && (
@@ -306,15 +304,6 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
           playerName={cur.name}
           onResult={(r: AnswerResult) => dispatch({ type: 'answer', result: r })}
         />
-      )}
-
-      {phase.k === 'question' && phase.q.die === null && !aiTurn && (
-        <Overlay label="Fragenwürfel">
-          <span className="eyebrow">Fragenwürfel</span>
-          <h2 className="title-sm">Welche Aufgabe?</h2>
-          <Dice3D value={die.face} rolling={die.busy} size={84} />
-          <p className="muted small">Der Würfel wählt eine von sechs Aufgaben.</p>
-        </Overlay>
       )}
 
       {phase.k === 'event_draw' && !aiTurn && (

@@ -3416,10 +3416,10 @@
    "kapitel": "VI. Lineare Funktionen",
    "typ": "rechnen",
    "schwierigkeit": 1,
-   "aufgabe": "Die Folge 3, 7, 11, 15, … hat das Bildungsgesetz a(n) = 4n − 1. Welches Glied steht an 6. Stelle?",
+   "aufgabe": "Die Folge 3, 7, 11, 15, … hat das Bildungsgesetz a(n) = 4n − 1. Welches Glied steht an der 6. Stelle?",
    "aufgabeTex": [
     "\\text{Die Folge} 3 \\text{,} 7 \\text{,} 11 \\text{,} 15 \\text{, … hat das Bildungsgesetz a(n)} = 4n - 1 \\text{.}",
-    "\\text{Welches Glied steht an} 6 \\text{.}",
+    "\\text{Welches Glied steht an der} 6 \\text{.}",
     "\\text{Stelle?}"
    ],
    "figur": null,

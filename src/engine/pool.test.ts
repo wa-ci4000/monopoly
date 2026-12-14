@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { drawCandidates, tierOf } from './pool';
+import { drawCandidates, nextAufgabe, tierOf } from './pool';
 import { spielAufgaben, themen } from '../data/aufgaben';
 import { ring } from '../data/board';
 
@@ -67,5 +67,20 @@ describe('drawCandidates', () => {
 
   it('unbekannte Themenauswahl wirft einen Fehler', () => {
     expect(() => drawCandidates(1, ['gibt es nicht'], [])).toThrow();
+  });
+});
+
+describe('nextAufgabe: Aufgaben in Reihenfolge', () => {
+  it('erste Frage ist die erste Aufgabe der Stufe, danach die nächste', () => {
+    const erste = nextAufgabe(1, null, []);
+    expect(spielAufgaben.find((a) => a.id === erste)!.schwierigkeit).toBe(1);
+    const zweite = nextAufgabe(1, null, [erste]);
+    expect(zweite).not.toBe(erste);
+    expect(spielAufgaben.find((a) => a.id === zweite)!.schwierigkeit).toBe(1);
+  });
+  it('gestellte Aufgaben kommen nicht wieder', () => {
+    const used: string[] = [];
+    for (let i = 0; i < 5; i++) used.push(nextAufgabe(2, null, used));
+    expect(new Set(used).size).toBe(5);
   });
 });

@@ -273,7 +273,7 @@ NEW = [
   N('N49', R, 'Winkel an Geraden und Dreiecken', 'Ein Dreieck hat die Winkel 60° und 70°. Wie groß ist der dritte Winkel?', 'rechnen', '180-60-70', '50', 1, '180° − 60° − 70° = 50°'),
   N('N50', D, 'Wahrscheinlichkeit – Laplace', 'Ein Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für eine 2?', 'rechnen', '1/6', '1/6', 1, '1 günstiges Ergebnis von 6 gleich wahrscheinlichen: P = 1/6'),
   N('N51', Z, 'Lineare Gleichungen', 'Löse die Gleichung: 2x = 14', 'rechnen', '14/2', '7', 1, 'x = 14 : 2 = 7'),
-  N('N52', F, 'Zahlenfolgen – Bildungsgesetz finden', 'Die Folge 3, 7, 11, 15, … hat das Bildungsgesetz a(n) = 4n − 1. Welches Glied steht an 6. Stelle?', 'rechnen', '4*6-1', '23', 1, 'a(6) = 4 · 6 − 1 = 23'),
+  N('N52', F, 'Zahlenfolgen – Bildungsgesetz finden', 'Die Folge 3, 7, 11, 15, … hat das Bildungsgesetz a(n) = 4n − 1. Welches Glied steht an der 6. Stelle?', 'rechnen', '4*6-1', '23', 1, 'a(6) = 4 · 6 − 1 = 23'),
   # ---- Stufe 2 (mittlere Felder) ----
   N('N53', Z, 'Zinsrechnung', 'Ein Kapital von 2500 € wird 2 Jahre lang mit 4 % verzinst (einfache Zinsen). Wie hoch sind die Zinsen?', 'rechnen', '2500*0.04*2', '200', 2, '2500 · 0,04 · 2 = 200 €'),
   N('N54', Z, 'Prozentrechnung – Grundaufgaben', 'Ein Artikel kostet 65 €. Er wird um 30 % reduziert. Wie viel kostet er jetzt?', 'rechnen', '65*0.7', '45.5', 2, '65 · 0,70 = 45,50 €'),

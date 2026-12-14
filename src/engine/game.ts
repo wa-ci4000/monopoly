@@ -313,6 +313,47 @@ export function reduce(s: GameState, a: Action): GameState {
         const { path } = walk(cur.pos, steps, -1);
         return startMoving(addLog(s, `${cur.name} geht ${steps} Felder zurück.`, 'bad'), path, false, 'land_noevent');
       }
+      if (eff.type === 'forward') {
+        const { path, passLos } = walk(cur.pos, eff.steps, 1);
+        return startMoving(addLog(s, `${cur.name} geht ${eff.steps} Felder vor.`), path, passLos, 'land_noevent');
+      }
+      if (eff.type === 'gotoBack') {
+        const target = ring.findIndex((f) => f.id === eff.target);
+        const steps = (cur.pos - target + RING_SIZE) % RING_SIZE;
+        const { path } = walk(cur.pos, steps, -1);
+        return startMoving(addLog(s, `${cur.name} geht zurück zu ${ring[target].name}.`), path, false, 'land_noevent');
+      }
+      if (eff.type === 'lifeLoss') {
+        const st = patchPlayer(s, idx, { lives: Math.max(0, cur.lives - eff.amount) });
+        return endTurn(addLog(st, `${cur.name} zahlt ${eff.amount} Leben an die Bank.`, 'bad'));
+      }
+      if (eff.type === 'lifeFromRichest') {
+        let st = s;
+        const others = s.players.filter((p) => p.id !== idx && p.lives > 0);
+        if (others.length > 0) {
+          const richest = others.reduce((a, b) => (b.lives > a.lives ? b : a));
+          st = patchPlayer(st, richest.id, { lives: richest.lives - 1 });
+          st = patchPlayer(st, idx, { lives: cur.lives + 1 });
+          st = addLog(st, `${richest.name} schenkt ${cur.name} 1 Leben.`, 'good');
+        } else {
+          st = addLog(st, 'Kein Mitspieler hat ein Leben zum Schenken.', 'info');
+        }
+        return endTurn(st);
+      }
+      if (eff.type === 'lifeFromAll') {
+        let st = s;
+        let gained = 0;
+        for (const p of s.players) {
+          if (p.id === idx || p.lives <= 0) continue;
+          st = patchPlayer(st, p.id, { lives: p.lives - 1 });
+          gained++;
+        }
+        st = patchPlayer(st, idx, { lives: st.players[idx].lives + gained });
+        return endTurn(addLog(st, `${cur.name} bekommt ${gained} Leben von den Mitspielern.`, gained > 0 ? 'good' : 'info'));
+      }
+      if (eff.type === 'nothing') {
+        return endTurn(addLog(s, `${cur.name}: Ruhetag, nichts passiert.`));
+      }
       // goto: vorrücken bis zu einem Zielfeld
       const target = ring.findIndex((f) => f.id === eff.target);
       const steps = (target - cur.pos + RING_SIZE) % RING_SIZE;
