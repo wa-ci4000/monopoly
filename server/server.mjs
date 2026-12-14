@@ -132,9 +132,11 @@ export function createApp({ dataFile = null, basePath = '' } = {}) {
 
   const routes = [
     ['POST', /^\/api\/register$/, async (_m, body) => {
-      const name = String(body.name || '').trim();
+      // Leerzeichen wie im Client bereinigen, damit gleiche Namen erkannt werden
+      const name = String(body.name || '').trim().replace(/\s+/g, ' ');
       const password = String(body.password || '');
       if (name.length < 2 || name.length > 16) throw new HttpError(400, 'Name: 2 bis 16 Zeichen.');
+      if (!/^[\p{L}\p{N} .'-]+$/u.test(name)) throw new HttpError(400, 'Im Namen sind nur Buchstaben, Zahlen, Leerzeichen, Punkt, Bindestrich und Apostroph erlaubt.');
       if (password.length < 6) throw new HttpError(400, 'Passwort: mindestens 6 Zeichen.');
       if (db.users.some((u) => u.name.toLowerCase() === name.toLowerCase())) throw new HttpError(409, 'Dieser Name ist schon vergeben.');
       const { salt, hash } = hashPassword(password);

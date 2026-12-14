@@ -177,3 +177,15 @@ test('beschädigte Datendatei verhindert den Start statt Daten zu löschen', asy
   assert.throws(() => createApp({ dataFile: file }), /beschädigt/);
   assert.equal(readFileSync(file, 'utf8'), '{"users": [kaputt');
 });
+
+test('Name: Zeichen- und Doppelungsregeln', async () => {
+  const { server, call } = await start();
+  try {
+    assert.equal((await call('POST', '/api/register', { name: 'Max<b>', password: 'geheim123' })).status, 400);
+    assert.equal((await call('POST', '/api/register', { name: 'Lena Maier', password: 'geheim123' })).status, 201);
+    // gleicher Name, andere Schreibweise: Doppelung
+    assert.equal((await call('POST', '/api/register', { name: 'lena  maier', password: 'anderes1' })).status, 409);
+  } finally {
+    server.close();
+  }
+});

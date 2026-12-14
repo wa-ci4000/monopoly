@@ -36,7 +36,6 @@ function Head({ onBack, title }: { onBack: () => void; title: string }) {
 }
 
 function AuthForm({ onDone, onBack }: { onDone: (s: Session) => void; onBack: () => void }) {
-  const [mode, setMode] = useState<'login' | 'register'>('login');
   const [name, setName] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
@@ -45,8 +44,7 @@ function AuthForm({ onDone, onBack }: { onDone: (s: Session) => void; onBack: ()
     setBusy(true);
     setError(null);
     try {
-      const s = mode === 'login' ? await api.login(name, password) : await api.register(name, password);
-      onDone(s);
+      onDone(await api.login(name.trim(), password));
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -55,18 +53,13 @@ function AuthForm({ onDone, onBack }: { onDone: (s: Session) => void; onBack: ()
   };
   return (
     <div className="screen">
-      <Head onBack={onBack} title="Online-Liga" />
+      <Head onBack={onBack} title="Anmelden" />
       <section className="panel">
-        <div className="segmented">
-          <button className={mode === 'login' ? 'seg seg-on' : 'seg'} onClick={() => setMode('login')}>Anmelden</button>
-          <button className={mode === 'register' ? 'seg seg-on' : 'seg'} onClick={() => setMode('register')}>Neu registrieren</button>
-        </div>
+        <p>Melde dich mit deinem Namen und deinem Passwort an, z. B. auf einem anderen Gerät.</p>
         <label className="stack"><span>Name</span><input value={name} maxLength={16} onChange={(e) => setName(e.target.value)} /></label>
-        <label className="stack"><span>Passwort (mind. 6 Zeichen)</span><input type="password" value={password} onChange={(e) => setPassword(e.target.value)} /></label>
+        <label className="stack"><span>Passwort</span><input type="password" value={password} onChange={(e) => setPassword(e.target.value)} /></label>
         {error && <p className="bad">{error}</p>}
-        <button className="btn btn-primary btn-big" disabled={busy || !name.trim() || !password} onClick={submit}>
-          {mode === 'login' ? 'Anmelden' : 'Registrieren'}
-        </button>
+        <button className="btn btn-primary btn-big" disabled={busy || !name.trim() || !password} onClick={submit}>Anmelden</button>
         <p className="muted small">Ligen sind geschlossen: Du siehst nur Ligen, in die du eingeladen wurdest.</p>
       </section>
     </div>

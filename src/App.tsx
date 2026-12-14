@@ -6,6 +6,8 @@ import { Game } from './screens/Game';
 import { load, save, remove, KEY_LEAGUE, KEY_ACTIVE, PLAYER_COLORS, type ActiveGame, type GameSetup } from './lib/store';
 import { OnlineScreen } from './screens/Online';
 import { api, type OnlineLeague } from './lib/api';
+import { getProfile, type Profile } from './lib/profile';
+import { ProfileSetup } from './screens/ProfileSetup';
 import type { League, Match } from './engine/league';
 import type { GameState } from './engine/game';
 
@@ -20,6 +22,10 @@ export default function App() {
   const [screen, setScreen] = useState<Screen>({ k: 'home' });
   const [league, setLeagueState] = useState<League | null>(() => load<League | null>(KEY_LEAGUE, null));
   const [active, setActive] = useState<ActiveGame | null>(() => load<ActiveGame | null>(KEY_ACTIVE, null));
+  const [profile, setProfile] = useState<Profile | null>(() => getProfile());
+
+  // Erster Start: Name festlegen, bevor etwas anderes angezeigt wird
+  if (!profile) return <ProfileSetup onDone={setProfile} />;
 
   const setLeague = (l: League | null) => {
     setLeagueState(l);

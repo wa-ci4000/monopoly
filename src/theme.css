@@ -301,3 +301,24 @@ h1 { text-shadow: 0 4px 0 var(--outline), 0 0 18px rgba(255,255,255,.35); }
 @keyframes scene-pop { 0% { transform: scale(.4) rotate(-6deg); opacity: 0; } 70% { transform: scale(1.08) rotate(2deg); opacity: 1; } 100% { transform: scale(1) rotate(0); } }
 @keyframes car-drive { 0% { transform: translateX(-160vw) scale(1); } 75% { transform: translateX(-46%) scale(1.04); } 85% { transform: translateX(-50%) scale(.98) rotate(-2deg); } 100% { transform: translateX(-50%) scale(1); } }
 @keyframes free-fade { 0% { opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; } }
+
+/* "Prüfen": dunkle, gut lesbare Schrift auf hellem Grün (nie weiß) */
+.mkb-enter, .mkb-enter:hover, .mkb-enter:active {
+  background: linear-gradient(180deg, #b8ffd2, #55e895) !important;
+  color: #0d3b22 !important;
+  text-shadow: 0 1px 0 rgba(255,255,255,.55) !important;
+  border-color: var(--outline) !important;
+}
+.mkb-enter:disabled {
+  background: #e6e1f2 !important;
+  color: #5f5390 !important;
+  text-shadow: none !important;
+}
+
+/* Willkommen beim ersten Start */
+.profile-screen { padding-top: 36px; }
+.profile-hero { text-align: center; color: #fff; margin-bottom: 16px; }
+.profile-hero h1 { font-size: 2.3rem; color: #fff; margin: 6px 0 6px; }
+.profile-hero p { font-weight: 600; text-shadow: 0 2px 0 rgba(36,26,77,.5); }
+.profile-hat { font-size: 4.2rem; line-height: 1; animation: logo-bob 3s ease-in-out infinite; }
+.profile-screen .panel input { font-size: 1.2rem; }

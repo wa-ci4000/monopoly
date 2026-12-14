@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { PLAYER_COLORS, type GameSetup } from '../lib/store';
 import { themen as alleThemen } from '../data/aufgaben';
 import { ThemenAuswahl } from '../components/ThemenAuswahl';
+import { getProfile } from '../lib/profile';
 
 interface Props {
   onStart: (setup: GameSetup) => void;
@@ -13,7 +14,7 @@ const QUESTION_SECONDS = [30, 45, 60, 90];
 
 export function NewGame({ onStart, onBack }: Props) {
   const [count, setCount] = useState(2);
-  const [names, setNames] = useState(['Spieler 1', 'Computer', 'Spieler 3', 'Spieler 4']);
+  const [names, setNames] = useState([getProfile()?.name ?? 'Spieler 1', 'Computer', 'Spieler 3', 'Spieler 4']);
   const [ai, setAi] = useState([false, true, false, false]);
   const [minutes, setMinutes] = useState(25);
   const [seconds, setSeconds] = useState(60);
