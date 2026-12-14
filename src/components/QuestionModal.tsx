@@ -9,7 +9,7 @@ import { Overlay } from './Overlay';
 import { Confetti, Sparkles } from './Fx';
 import { MathKeyboard } from './MathKeyboard';
 
-export type AnswerResult = 'correct' | 'wrong';
+export type AnswerResult = 'correct' | 'wrong' | 'timeout';
 
 interface Props {
   q: QCtx;
@@ -42,7 +42,7 @@ export function QuestionModal({ q, aufgabe, questionMs, playerName, onResult }: 
         window.clearInterval(iv);
         setRemaining(0);
         frozen.current = true;
-        setVerdict('wrong');
+        setVerdict('timeout');
         setStage('feedback');
       } else {
         setRemaining(left);
@@ -107,7 +107,7 @@ export function QuestionModal({ q, aufgabe, questionMs, playerName, onResult }: 
           {verdict === 'correct' && <Confetti burst={`ok-${finished.current}`} count={70} />}
           {verdict === 'correct' && <Sparkles burst="ok" />}
           <div className={`verdict verdict-${verdict}`}>
-            {verdict === 'correct' ? '✓ Richtig!' : remaining <= 0 ? '⏱ Zeit abgelaufen' : '✗ Leider falsch'}
+            {verdict === 'correct' ? '✓ Richtig!' : verdict === 'timeout' ? '⏱ Zeit abgelaufen – Runde ausgesetzt' : '✗ Leider falsch'}
           </div>
           {verdict !== 'correct' && input && (
             <p className="small muted">Deine Eingabe: <strong>{input}</strong></p>

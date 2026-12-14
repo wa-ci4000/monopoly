@@ -16,14 +16,13 @@ const FLOATERS: { e: string; left: number; delay: number; dur: number; size: num
 ];
 
 interface Props {
-  onNew: () => void;
-  onLeague: () => void;
+  onCpu: () => void;
+  onPvp: () => void;
   onOnline: () => void;
   onResume?: () => void;
-  leagueName?: string;
 }
 
-export function Home({ onNew, onLeague, onOnline, onResume, leagueName }: Props) {
+export function Home({ onCpu, onPvp, onOnline, onResume }: Props) {
   const [rules, setRules] = useState(false);
   const [tutorial, setTutorial] = useState(false);
   return (
@@ -45,15 +44,13 @@ export function Home({ onNew, onLeague, onOnline, onResume, leagueName }: Props)
         {onResume && (
           <button className="btn btn-primary btn-big" onClick={onResume}>▶ Laufendes Spiel fortsetzen</button>
         )}
-        <button className="btn btn-primary btn-big" onClick={onNew}>Neues Spiel</button>
-        <button className="btn btn-secondary btn-big" onClick={onLeague}>
-          Liga{leagueName ? `: ${leagueName}` : ''}
-        </button>
+        <button className="btn btn-primary btn-big" onClick={onCpu}>🤖 CPU-Spiel</button>
+        <button className="btn btn-secondary btn-big" onClick={onPvp}>🌐 PvP-Spiel</button>
         <button className="btn btn-secondary btn-big" onClick={onOnline}>Online-Liga (geschlossen)</button>
         <button className="btn btn-secondary btn-big" onClick={() => setTutorial(true)}>📖 Anleitung (Tutorial)</button>
         <button className="btn btn-ghost" onClick={() => setRules(true)}>Spielregeln</button>
       </div>
-      <footer className="muted small">Pass-and-Play auf einem Gerät · 2 bis 4 Spieler</footer>
+      <footer className="muted small">Gegen den Computer oder online gegen andere Spieler</footer>
       {rules && <Rules onClose={() => setRules(false)} />}
       {tutorial && <Tutorial onClose={() => setTutorial(false)} />}
     </div>

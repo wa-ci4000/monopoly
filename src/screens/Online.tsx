@@ -1,16 +1,15 @@
 import { useEffect, useMemo, useState } from 'react';
 import { api, getSession, onlineConfigured, type OnlineLeague, type Session } from '../lib/api';
-import { table, outcome, type Match } from '../engine/league';
+import { table, outcome } from '../engine/league';
 import { themen as alleThemen } from '../data/aufgaben';
 import { ThemenAuswahl } from '../components/ThemenAuswahl';
 
 interface Props {
   focusLeagueId?: string | null;
-  onPlay: (league: OnlineLeague, match: Match) => void;
   onBack: () => void;
 }
 
-export function OnlineScreen({ focusLeagueId, onPlay, onBack }: Props) {
+export function OnlineScreen({ focusLeagueId, onBack }: Props) {
   if (!onlineConfigured) {
     return (
       <div className="screen">
@@ -23,7 +22,7 @@ export function OnlineScreen({ focusLeagueId, onPlay, onBack }: Props) {
   }
   const [session, setSession] = useState<Session | null>(getSession());
   if (!session) return <AuthForm onDone={setSession} onBack={onBack} />;
-  return <Dashboard session={session} onLogout={() => { void api.logout().finally(() => setSession(null)); }} focusLeagueId={focusLeagueId} onPlay={onPlay} onBack={onBack} />;
+  return <Dashboard session={session} onLogout={() => { void api.logout().finally(() => setSession(null)); }} focusLeagueId={focusLeagueId} onBack={onBack} />;
 }
 
 function Head({ onBack, title }: { onBack: () => void; title: string }) {
@@ -66,7 +65,7 @@ function AuthForm({ onDone, onBack }: { onDone: (s: Session) => void; onBack: ()
   );
 }
 
-function Dashboard({ session, onLogout, focusLeagueId, onPlay, onBack }: { session: Session; onLogout: () => void; focusLeagueId?: string | null; onPlay: Props['onPlay']; onBack: () => void }) {
+function Dashboard({ session, onLogout, focusLeagueId, onBack }: { session: Session; onLogout: () => void; focusLeagueId?: string | null; onBack: () => void }) {
   const [leagues, setLeagues] = useState<OnlineLeague[] | null>(null);
   const [openId, setOpenId] = useState<string | null>(focusLeagueId ?? null);
   const [error, setError] = useState<string | null>(null);
@@ -83,7 +82,7 @@ function Dashboard({ session, onLogout, focusLeagueId, onPlay, onBack }: { sessi
   useEffect(() => { void reload(); }, []);
 
   if (openId) {
-    return <LeagueDetail id={openId} session={session} onBack={() => { setOpenId(null); void reload(); }} onPlay={onPlay} />;
+    return <LeagueDetail id={openId} session={session} onBack={() => { setOpenId(null); void reload(); }} />;
   }
 
   return (
@@ -188,7 +187,7 @@ function CreateLeague({ onCreated, onCancel, onError }: { onCreated: (l: OnlineL
   );
 }
 
-function LeagueDetail({ id, session, onBack, onPlay }: { id: string; session: Session; onBack: () => void; onPlay: Props['onPlay'] }) {
+function LeagueDetail({ id, session, onBack }: { id: string; session: Session; onBack: () => void }) {
   const [league, setLeague] = useState<OnlineLeague | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -289,7 +288,6 @@ function LeagueDetail({ id, session, onBack, onPlay }: { id: string; session: Se
           <h3>Spielplan</h3>
           {league.matches.map((m) => {
             const o = m.result ? outcome(m.result.lives, m.home, m.away) : null;
-            const mine = m.home === session.user.id || m.away === session.user.id;
             return (
               <div key={m.id} className="match">
                 <span className={o === 'home' ? 'win' : o === 'away' ? 'lose' : ''}>{nameOf(m.home)}</span>
@@ -298,12 +296,12 @@ function LeagueDetail({ id, session, onBack, onPlay }: { id: string; session: Se
                 {m.result ? (
                   <small className="muted">Eingetragen von {nameOf(m.result.reportedBy ?? '')}</small>
                 ) : (
-                  <button className="btn btn-primary btn-small" onClick={() => onPlay(league, m)} title={mine ? '' : 'Du bist nicht beteiligt, du kannst das Spiel trotzdem austragen.'}>Spielen</button>
+                  <span className="muted small">Im PvP-Modus</span>
                 )}
               </div>
             );
           })}
-          <p className="muted small">Gespielt wird auf einem Gerät. Nach dem Spiel wird das Ergebnis automatisch in die Liga eingetragen.</p>
+          <p className="muted small">Spiele werden künftig im PvP-Modus gespielt, jeder auf seinem eigenen Gerät. Gegen die Liga-Gegner an einem Gerät zu spielen ist nicht mehr möglich.</p>
         </section>
       )}
     </div>

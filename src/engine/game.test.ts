@@ -117,3 +117,25 @@ describe('Zeit und Sieger', () => {
     expect(s.winnerIds).toEqual([1]);
   });
 });
+
+describe('Zeitlimits', () => {
+  it('Würfelzeit abgelaufen: Runde ausgesetzt, Gegner am Zug, keine Leben verloren', () => {
+    const s = reduce(start(), { type: 'timeout' });
+    expect(s.current).toBe(1);
+    expect(s.players.map((p) => p.lives)).toEqual([3, 3]);
+    expect(s.players[0].pos).toBe(0);
+  });
+
+  it('Aufgabe zu spät: Runde ausgesetzt, kein Kauf und keine Miete', () => {
+    let s = run(start(), { type: 'roll', value: 1 }, { type: 'arrive' }, { type: 'chooseBuy', accept: true }, { type: 'setDie', value: 1 });
+    s = reduce(s, { type: 'timeout' });
+    expect(s.owners['zimmern']).toBeNull();
+    expect(s.players[0].lives).toBe(3);
+    expect(s.current).toBe(1);
+  });
+
+  it('während einer Bewegung hat der Zeitablauf keine Wirkung', () => {
+    const s = run(start(), { type: 'roll', value: 1 });
+    expect(reduce(s, { type: 'timeout' })).toBe(s);
+  });
+});

@@ -74,6 +74,7 @@ export type Action =
   | { type: 'eventDraw'; die12: number }
   | { type: 'applyEvent' }
   | { type: 'tick'; now: number }
+  | { type: 'timeout' }
   | { type: 'finish' };
 
 export function initialState(): GameState {
@@ -365,6 +366,13 @@ export function reduce(s: GameState, a: Action): GameState {
       if (s.endsAt === null || s.phase.k === 'over') return s;
       if (a.now >= s.endsAt) return { ...s, phase: { k: 'over' }, winnerIds: winnersOf(s.players) };
       return s;
+    }
+
+    case 'timeout': {
+      // Zeit für Würfeln oder Aufgabe abgelaufen: Runde ausgesetzt, ohne Folgen für Leben
+      if (s.phase.k !== 'await_roll' && s.phase.k !== 'question') return s;
+      const cur = s.players[s.current];
+      return endTurn(addLog(s, `${cur.name}: Zeit abgelaufen, die Runde wird ausgesetzt.`, 'bad'));
     }
 
     case 'finish':

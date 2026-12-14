@@ -12,6 +12,7 @@ import { Overlay } from '../components/Overlay';
 import { Dice3D } from '../components/Dice3D';
 import { Tutorial } from '../components/Tutorial';
 import { Confetti, FloatText } from '../components/Fx';
+import { Timer } from '../components/Timer';
 import { useDie } from '../components/useDie';
 import { save, remove, KEY_ACTIVE, type GameSetup } from '../lib/store';
 
@@ -172,6 +173,29 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
   };
   const rollEvent = () => die.roll(12, (v) => dispatch({ type: 'eventDraw', die12: v }));
 
+  // Würfel-Countdown: 15 Sekunden. Läuft die Zeit ab, setzt der Spieler die Runde aus.
+  const ROLL_MS = 15000;
+  const rollStart = useRef<number>(Date.now());
+  const [rollLeft, setRollLeft] = useState(ROLL_MS);
+  useEffect(() => {
+    const humanRoll = phase.k === 'await_roll' && !aiTurn && !die.busy;
+    if (!humanRoll) return;
+    rollStart.current = Date.now();
+    setRollLeft(ROLL_MS);
+    const iv = window.setInterval(() => {
+      const left = ROLL_MS - (Date.now() - rollStart.current);
+      if (left <= 0) {
+        window.clearInterval(iv);
+        setRollLeft(0);
+        dispatch({ type: 'timeout' });
+      } else {
+        setRollLeft(left);
+      }
+    }, 100);
+    return () => window.clearInterval(iv);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state.turn, phase.k, aiTurn, die.busy]);
+
   // Computer-Spieler: handelt automatisch mit kurzen Pausen
   useEffect(() => {
     if (!aiTurn || die.busy) return;
@@ -212,7 +236,6 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
       <header className="game-top">
         <div className="game-title">
           <strong>Mathe-Monopoly</strong>
-          {setup.matchId && <span className="badge">Ligaspiel</span>}
         </div>
         <div className={`game-clock ${remainingGame < 60000 ? 'clock-urgent' : ''}`} aria-label="Restzeit des Spiels">
           ⏱ {state.endsAt !== null ? fmt(remainingGame) : '--:--'}
@@ -252,8 +275,9 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
           {phase.k === 'await_roll' && !aiTurn && (
             <div className="roll-area">
               <Dice3D value={die.face} rolling={die.busy} size={64} />
+              <Timer remaining={rollLeft} total={ROLL_MS} />
               <button className="btn btn-primary btn-big" onClick={rollMove} disabled={die.busy}>
-                {die.busy ? 'Würfelt …' : 'Würfeln'}
+                {die.busy ? 'Würfelt …' : `Würfeln (${Math.ceil(rollLeft / 1000)} s)`}
               </button>
             </div>
           )}
@@ -302,7 +326,7 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
           aufgabe={aufgabeById(phase.q.aufgabeId!)}
           questionMs={state.questionMs}
           playerName={cur.name}
-          onResult={(r: AnswerResult) => dispatch({ type: 'answer', result: r })}
+          onResult={(r: AnswerResult) => (r === 'timeout' ? dispatch({ type: 'timeout' }) : dispatch({ type: 'answer', result: r }))}
         />
       )}
 
@@ -317,7 +341,7 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
       {confirmExit && (
         <Overlay label="Spiel beenden">
           <h2 className="title-sm">Spiel abbrechen?</h2>
-          <p>{setup.matchId ? 'Das Ligaspiel bleibt offen und kann später neu gestartet werden.' : 'Der Spielstand geht verloren.'}</p>
+          <p>Der Spielstand geht verloren.</p>
           <div className="btn-row">
             <button className="btn btn-bad" onClick={() => { remove(KEY_ACTIVE); onExit(); }}>Abbrechen</button>
             <button className="btn btn-ghost" onClick={() => setConfirmExit(false)}>Weiterspielen</button>
@@ -325,7 +349,7 @@ export function Game({ setup, resume, onFinish, onExit }: Props) {
         </Overlay>
       )}
 
-      {phase.k === 'over' && <EndScreen state={state} isMatch={!!setup.matchId} onExit={onExit} />}
+      {phase.k === 'over' && <EndScreen state={state} onExit={onExit} />}
     </div>
   );
 }
@@ -354,7 +378,7 @@ function statusText(s: GameState, aiTurn: boolean): string {
   }
 }
 
-function EndScreen({ state, isMatch, onExit }: { state: GameState; isMatch: boolean; onExit: () => void }) {
+function EndScreen({ state, onExit }: { state: GameState; onExit: () => void }) {
   const ranking = [...state.players].sort((a, b) => b.lives - a.lives || b.correct - a.correct);
   const winners = state.winnerIds.map((id) => state.players[id]);
   const draw = winners.length > 1;
@@ -379,9 +403,8 @@ function EndScreen({ state, isMatch, onExit }: { state: GameState; isMatch: bool
       </table>
       <p className="muted">
         Gewonnen hat, wer am Ende die meisten Leben besitzt.
-        {isMatch && ' Das Ergebnis wurde in die Liga übernommen.'}
       </p>
-      <button className="btn btn-primary" onClick={onExit}>{isMatch ? 'Zur Liga' : 'Zum Start'}</button>
+      <button className="btn btn-primary" onClick={onExit}>Zum Start</button>
     </Overlay>
   );
 }
