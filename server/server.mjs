@@ -13,6 +13,7 @@ import { randomBytes, randomUUID, scryptSync, timingSafeEqual } from 'node:crypt
 import { closeSync, existsSync, fsyncSync, mkdirSync, openSync, readFileSync, renameSync, writeSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createPvpRoutes } from './pvp.mjs';
 
 const CODE_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const GAME_MINUTES = [10, 15, 20, 25];
@@ -76,7 +77,7 @@ function load(file) {
 }
 
 /** Erzeugt den Server. `dataFile` ist optional (null = nur im Speicher, für Tests). */
-export function createApp({ dataFile = null, basePath = '' } = {}) {
+export function createApp({ dataFile = null, basePath = '', now = () => Date.now() } = {}) {
   const prefix = basePath.replace(/\/$/, '');
   const db = load(dataFile);
   // Atomar speichern: erst in eine temporäre Datei schreiben, auf die Platte bringen und
@@ -268,6 +269,8 @@ export function createApp({ dataFile = null, basePath = '' } = {}) {
       return [200, { league: view(league, user.id) }];
     }],
   ];
+
+  routes.push(...createPvpRoutes({ db, persist, requireUser, HttpError, now }));
 
   function readBody(req) {
     return new Promise((resolve, reject) => {

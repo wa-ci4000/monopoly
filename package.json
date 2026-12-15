@@ -7,11 +7,12 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run && node --test server/server.test.mjs",
+    "test": "vitest run && node --test server/server.test.mjs server/pvp.test.mjs",
     "build": "vite build",
     "cap:sync": "npm run build && cap sync android",
     "check": "npm run typecheck && npm run test && npm run build",
-    "server": "node server/server.mjs"
+    "server": "node server/server.mjs",
+    "build:server": "esbuild src/engine/server-entry.ts --bundle --platform=node --format=esm --outfile=server/engine/rules.mjs --log-level=warning"
   },
   "dependencies": {
     "@capacitor/android": "^8.0.0",
