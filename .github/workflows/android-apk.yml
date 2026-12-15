@@ -1,12 +1,12 @@
 name: Android-APK bauen
 
-# Baut bei jedem Push auf main ein Debug-APK zum Testen und veröffentlicht es als
-# GitHub-Release (Reiter "Releases" im Repo und in der GitHub-App). Pull Requests bauen
-# nur das APK, veröffentlichen aber nichts.
+# Baut ein Debug-APK zum Testen und veröffentlicht es als GitHub-Release. Start: bei einem
+# Versions-Tag (v…) oder manuell. Ein Push auf main startet keinen Build.
 on:
+  # Läuft nur bei einem Versions-Tag (z. B. v1.2) oder manuell über "Run workflow".
+  # Pushes auf main und Pull Requests starten keinen Build, damit Actions-Minuten gespart werden.
   push:
-    branches: [main]
-  pull_request:
+    tags: ['v*']
   workflow_dispatch:
 
 permissions:
@@ -76,7 +76,7 @@ jobs:
         if: github.event_name != 'pull_request'
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: build-${{ github.run_number }}
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || format('build-{0}', github.run_number) }}
           name: "Debug-Build #${{ github.run_number }} (Mathe-Monopoly)"
           body: |
             Test-Version (Debug-APK) des Commits ${{ github.sha }}.
