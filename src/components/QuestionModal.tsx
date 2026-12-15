@@ -16,7 +16,7 @@ interface Props {
   aufgabe: Aufgabe;
   questionMs: number;
   playerName: string;
-  onResult: (r: AnswerResult) => void;
+  onResult: (r: AnswerResult, text: string) => void;
 }
 
 /**
@@ -62,7 +62,7 @@ export function QuestionModal({ q, aufgabe, questionMs, playerName, onResult }: 
   const finish = (r: AnswerResult) => {
     if (finished.current) return;
     finished.current = true;
-    onResult(r);
+    onResult(r, input);
   };
 
   const korrigiert = /korrigiert|nachgerechnet/.test(aufgabe.status);

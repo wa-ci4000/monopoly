@@ -863,7 +863,15 @@ function startMoving(s, path, passLos, then) {
 }
 function endTurn(s) {
   if (s.players.length === 0) return s;
-  return { ...s, current: (s.current + 1) % s.players.length, turn: s.turn + 1, phase: { k: "await_roll" } };
+  let next = s.current;
+  for (let k = 1; k <= s.players.length; k++) {
+    const c = (s.current + k) % s.players.length;
+    if (!s.players[c].out) {
+      next = c;
+      break;
+    }
+  }
+  return { ...s, current: next, turn: s.turn + 1, phase: { k: "await_roll" } };
 }
 function ownsWholeGroup(s, ownerId, color) {
   return groupOf(color).every((t) => s.owners[t.id] === ownerId);
@@ -1085,6 +1093,17 @@ function reduce(s, a) {
       if (s.phase.k !== "await_roll" && s.phase.k !== "question") return s;
       const cur = s.players[s.current];
       return endTurn(addLog(s, `${cur.name}: Zeit abgelaufen, die Runde wird ausgesetzt.`, "bad"));
+    }
+    case "leave": {
+      const p = s.players[a.player];
+      if (!p || p.out || s.phase.k === "over") return s;
+      let st = patchPlayer(s, a.player, { out: true, lives: 0 });
+      st = addLog(st, `${p.name} hat das Spiel verlassen.`, "bad");
+      const active = st.players.filter((x) => !x.out);
+      if (active.length <= 1) {
+        return { ...st, phase: { k: "over" }, winnerIds: active.map((x) => x.id) };
+      }
+      return st.current === a.player ? endTurn(st) : st;
     }
     case "finish":
       return { ...s, phase: { k: "over" }, winnerIds: winnersOf(s.players) };

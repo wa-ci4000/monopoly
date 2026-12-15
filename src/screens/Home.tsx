@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { Rules } from '../components/Rules';
 import { Tutorial } from '../components/Tutorial';
 import { Figure } from '../components/Board';
+import { getSession, onlineConfigured, pvp } from '../lib/api';
+import { useEffect } from 'react';
 
 /* Schwebende Symbole im Hintergrund (feste Positionen, damit sie nicht springen) */
 const FLOATERS: { e: string; left: number; delay: number; dur: number; size: number }[] = [
@@ -25,6 +27,25 @@ interface Props {
 export function Home({ onCpu, onPvp, onOnline, onResume }: Props) {
   const [rules, setRules] = useState(false);
   const [tutorial, setTutorial] = useState(false);
+  const [invites, setInvites] = useState(0);
+
+  // Einladungen zu PvP-Spielen erscheinen auf der Startseite
+  useEffect(() => {
+    if (!onlineConfigured || !getSession()) return;
+    const check = async () => {
+      try {
+        const me = getSession()?.user.id;
+        const { matches } = await pvp.list();
+        setInvites(matches.filter((x) => x.status === 'lobby' && x.invites.some((i) => i.userId === me && i.status === 'pending')).length);
+      } catch {
+        setInvites(0);
+      }
+    };
+    void check();
+    const iv = window.setInterval(() => void check(), 4000);
+    return () => window.clearInterval(iv);
+  }, []);
+
   return (
     <div className="home">
       <div className="floaters" aria-hidden="true">
@@ -45,6 +66,9 @@ export function Home({ onCpu, onPvp, onOnline, onResume }: Props) {
           <button className="btn btn-primary btn-big" onClick={onResume}>▶ Laufendes Spiel fortsetzen</button>
         )}
         <button className="btn btn-primary btn-big" onClick={onCpu}>🤖 CPU-Spiel</button>
+        {invites > 0 && (
+          <button className="btn btn-good btn-big invite-banner" onClick={onPvp}>📨 {invites} Einladung{invites > 1 ? 'en' : ''} zu einem Spiel</button>
+        )}
         <button className="btn btn-secondary btn-big" onClick={onPvp}>🌐 PvP-Spiel</button>
         <button className="btn btn-secondary btn-big" onClick={onOnline}>Online-Liga (geschlossen)</button>
         <button className="btn btn-secondary btn-big" onClick={() => setTutorial(true)}>📖 Anleitung (Tutorial)</button>

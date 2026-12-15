@@ -14,6 +14,7 @@ export interface PlayerState {
   name: string;
   color: string;
   ai: boolean; // Computer-Spieler
+  out?: boolean; // hat das Spiel verlassen (wird übersprungen)
   lives: number;
   pos: number;
   correct: number;
@@ -75,6 +76,7 @@ export type Action =
   | { type: 'applyEvent' }
   | { type: 'tick'; now: number }
   | { type: 'timeout' }
+  | { type: 'leave'; player: number }
   | { type: 'finish' };
 
 export function initialState(): GameState {
@@ -127,7 +129,16 @@ function startMoving(s: GameState, path: number[], passLos: boolean, then: 'land
 
 function endTurn(s: GameState): GameState {
   if (s.players.length === 0) return s;
-  return { ...s, current: (s.current + 1) % s.players.length, turn: s.turn + 1, phase: { k: 'await_roll' } };
+  // Nächster Spieler, der noch im Spiel ist
+  let next = s.current;
+  for (let k = 1; k <= s.players.length; k++) {
+    const c = (s.current + k) % s.players.length;
+    if (!s.players[c].out) {
+      next = c;
+      break;
+    }
+  }
+  return { ...s, current: next, turn: s.turn + 1, phase: { k: 'await_roll' } };
 }
 
 function ownsWholeGroup(s: GameState, ownerId: number, color: string): boolean {
@@ -373,6 +384,19 @@ export function reduce(s: GameState, a: Action): GameState {
       if (s.phase.k !== 'await_roll' && s.phase.k !== 'question') return s;
       const cur = s.players[s.current];
       return endTurn(addLog(s, `${cur.name}: Zeit abgelaufen, die Runde wird ausgesetzt.`, 'bad'));
+    }
+
+    case 'leave': {
+      // Spieler verlässt das Spiel: verliert, wird übersprungen, das Spiel läuft weiter
+      const p = s.players[a.player];
+      if (!p || p.out || s.phase.k === 'over') return s;
+      let st = patchPlayer(s, a.player, { out: true, lives: 0 });
+      st = addLog(st, `${p.name} hat das Spiel verlassen.`, 'bad');
+      const active = st.players.filter((x) => !x.out);
+      if (active.length <= 1) {
+        return { ...st, phase: { k: 'over' }, winnerIds: active.map((x) => x.id) };
+      }
+      return st.current === a.player ? endTurn(st) : st;
     }
 
     case 'finish':

@@ -1,7 +1,9 @@
 import { useState } from 'react';
 import { Home } from './screens/Home';
 import { NewGame } from './screens/NewGame';
-import { PvpScreen } from './screens/Pvp';
+import { PvpScreen, PvpLobby } from './screens/Pvp';
+import { PvpGame } from './screens/PvpGame';
+import { getSession } from './lib/api';
 import { OnlineScreen } from './screens/Online';
 import { Game } from './screens/Game';
 import { load, remove, KEY_ACTIVE, type ActiveGame, type GameSetup } from './lib/store';
@@ -13,6 +15,8 @@ type Screen =
   | { k: 'home' }
   | { k: 'cpu' }
   | { k: 'pvp' }
+  | { k: 'pvpLobby'; id: string }
+  | { k: 'pvpGame'; id: string }
   | { k: 'online' }
   | { k: 'game'; setup: GameSetup; resume?: GameState };
 
@@ -57,7 +61,29 @@ export default function App() {
     case 'cpu':
       return <NewGame onStart={startGame} onBack={() => setScreen({ k: 'home' })} />;
     case 'pvp':
-      return <PvpScreen onBack={() => setScreen({ k: 'home' })} />;
+      return (
+        <PvpScreen
+          onBack={() => setScreen({ k: 'home' })}
+          onOpen={(id, status) => setScreen(status === 'lobby' ? { k: 'pvpLobby', id } : { k: 'pvpGame', id })}
+        />
+      );
+    case 'pvpLobby': {
+      const session = getSession();
+      if (!session) return <PvpScreen onBack={() => setScreen({ k: 'home' })} onOpen={() => undefined} />;
+      return (
+        <PvpLobby
+          id={screen.id}
+          session={session}
+          onBack={() => setScreen({ k: 'pvp' })}
+          onStarted={() => setScreen({ k: 'pvpGame', id: screen.id })}
+        />
+      );
+    }
+    case 'pvpGame': {
+      const session = getSession();
+      if (!session) return <PvpScreen onBack={() => setScreen({ k: 'home' })} onOpen={() => undefined} />;
+      return <PvpGame id={screen.id} session={session} onExit={() => setScreen({ k: 'pvp' })} />;
+    }
     case 'online':
       return <OnlineScreen onBack={() => setScreen({ k: 'home' })} />;
     case 'game':

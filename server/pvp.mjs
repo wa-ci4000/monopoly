@@ -342,17 +342,24 @@ export function createPvpRoutes({ db, persist, requireUser, HttpError, now }) {
         }
       } else if (m.status === 'running') {
         advance(m, t);
-        const rest = m.seats.filter((s) => s.userId !== user.id);
-        m.status = 'over';
-        const score = rest.length === 1 ? 3 : 0; // 2 Spieler: 3:0 für den Gegner
-        m.result = {
-          reason: `${user.name} hat das Spiel verlassen. Gewertet als 3:0 für die Gegner.`,
-          winnerIds: rest.map((s) => s.userId),
-          lives: [
-            ...rest.map((s) => ({ userId: s.userId, name: s.name, lives: score })),
-            { userId: user.id, name: user.name, lives: 0 },
-          ],
-        };
+        const seat = seatIndex(m, user.id);
+        m.engine = reduce(m.engine, { type: 'leave', player: seat });
+        m.pause = null;
+        m.pauseRequest = null;
+        if (m.engine.phase.k === 'over') {
+          finish(m);
+          // Zwei Spieler: der Verbleibende gewinnt 3:0. Bei mehr Spielern gewinnt, wer am Ende noch übrig ist.
+          const twoPlayers = m.seats.length === 2;
+          m.result.reason = twoPlayers
+            ? `${user.name} hat das Spiel verlassen. Gewertet als 3:0 für den Gegner.`
+            : `${user.name} hat das Spiel verlassen.`;
+          if (twoPlayers) {
+            m.result.lives = m.result.lives.map((x) => (x.userId === m.result.winnerIds[0] ? { ...x, lives: 3 } : x));
+          }
+        } else {
+          m.deadlineKey = null;
+          advance(m, t);
+        }
       }
       persist();
       return [200, { ok: true }];

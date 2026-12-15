@@ -219,6 +219,37 @@ test('Verlassen während des Spiels: 3:0 für den Gegner', async () => {
   }
 });
 
+test('Drei Spieler: wer geht, verliert; das Spiel läuft für die anderen weiter', async () => {
+  const env = setup();
+  await env.open();
+  try {
+    const u = await users(env.call, ['Anna', 'Ben', 'Clara']);
+    const created = await env.call('POST', '/api/pvp/matches', { maxPlayers: 3, minutes: 10, questionSec: 60 }, u.Anna.token);
+    const id = created.data.match.id;
+    await env.call('POST', `/api/pvp/matches/${id}/invite`, { userIds: [u.Ben.id, u.Clara.id] }, u.Anna.token);
+    await env.call('POST', `/api/pvp/matches/${id}/respond`, { accept: true }, u.Ben.token);
+    await env.call('POST', `/api/pvp/matches/${id}/respond`, { accept: true }, u.Clara.token);
+    await env.call('POST', `/api/pvp/matches/${id}/start`, null, u.Anna.token);
+    await env.call('POST', `/api/pvp/matches/${id}/leave`, null, u.Ben.token);
+    const g = (await env.call('GET', `/api/pvp/matches/${id}`, null, u.Anna.token)).data.match;
+    assert.equal(g.status, 'running', 'Spiel läuft weiter');
+    assert.equal(g.engine.players[1].out, true);
+    // Ben wird beim Weiterspielen übersprungen: nach Anna kommt Clara
+    for (let i = 0; i < 2; i++) {
+      const cur = (await env.call('GET', `/api/pvp/matches/${id}`, null, u.Anna.token)).data.match.engine.current;
+      assert.notEqual(cur, 1, 'Ben wird übersprungen');
+      env.clock.advance(15001);
+    }
+    // Clara geht ebenfalls: Anna bleibt und gewinnt
+    await env.call('POST', `/api/pvp/matches/${id}/leave`, null, u.Clara.token);
+    const end = (await env.call('GET', `/api/pvp/matches/${id}`, null, u.Anna.token)).data.match;
+    assert.equal(end.status, 'over');
+    assert.deepEqual(end.result.winnerIds, [u.Anna.id]);
+  } finally {
+    env.server.close();
+  }
+});
+
 test('Lobby verlassen ist frei, Gastgeber verlässt die Lobby beendet sie', async () => {
   const env = setup();
   await env.open();

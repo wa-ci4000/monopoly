@@ -98,3 +98,41 @@ export const api = {
     return (await request<{ league: OnlineLeague }>('POST', `/api/leagues/${leagueId}/matches/${match.id}/result`, r)).league;
   },
 };
+
+/* ---------- PvP-Spiele auf dem Server ---------- */
+export interface PvpSeat { userId: string; name: string }
+export interface PvpInvite { userId: string; name: string; status: 'pending' | 'accepted' | 'declined' }
+export interface PvpView {
+  id: string;
+  status: 'lobby' | 'running' | 'over';
+  hostId: string;
+  maxPlayers: number;
+  questionMs: number;
+  seats: PvpSeat[];
+  invites: PvpInvite[];
+  engine: GameStateLike | null;
+  deadline: number | null;
+  pause: { until: number; resumeAt: number; minutes: number; start: number } | null;
+  pauseRequest: { id: string; from: string; minutes: number; pending: string[]; accepted: string[] } | null;
+  result: { reason: string; winnerIds: string[]; lives: { userId: string; name: string; lives: number }[] } | null;
+  you: number | null;
+  serverNow: number;
+}
+/* Form des Spielstands, den der Server schickt (wie in src/engine/game.ts) */
+export type GameStateLike = import('../engine/game').GameState;
+
+export const pvp = {
+  users: (q: string) => request<{ users: { id: string; name: string }[] }>('GET', `/api/users?q=${encodeURIComponent(q)}`),
+  list: () => request<{ matches: PvpView[] }>('GET', '/api/pvp/matches'),
+  get: (id: string) => request<{ match: PvpView }>('GET', `/api/pvp/matches/${id}`),
+  create: (input: { maxPlayers: number; minutes: number; questionSec: number }) =>
+    request<{ match: PvpView }>('POST', '/api/pvp/matches', input),
+  invite: (id: string, userIds: string[]) => request<{ match: PvpView }>('POST', `/api/pvp/matches/${id}/invite`, { userIds }),
+  respond: (id: string, accept: boolean) => request<{ match: PvpView }>('POST', `/api/pvp/matches/${id}/respond`, { accept }),
+  start: (id: string) => request<{ match: PvpView }>('POST', `/api/pvp/matches/${id}/start`),
+  action: (id: string, body: { type: string; accept?: boolean; text?: string }) =>
+    request<{ match: PvpView }>('POST', `/api/pvp/matches/${id}/action`, body),
+  pauseRequest: (id: string, minutes: number) => request<{ match: PvpView }>('POST', `/api/pvp/matches/${id}/pause-request`, { minutes }),
+  pauseRespond: (id: string, accept: boolean) => request<{ match: PvpView }>('POST', `/api/pvp/matches/${id}/pause-respond`, { accept }),
+  leave: (id: string) => request<{ ok: boolean }>('POST', `/api/pvp/matches/${id}/leave`),
+};
