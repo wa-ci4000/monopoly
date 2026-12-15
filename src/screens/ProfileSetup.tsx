@@ -57,7 +57,7 @@ export function ProfileSetup({ onDone }: { onDone: (p: Profile) => void }) {
             <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} />
           </label>
         )}
-        <p className="muted small">Der Name kann später nicht mehr geändert werden. Jeder Name gibt es nur einmal.</p>
+        <p className="muted small">Der Name kann später nicht mehr geändert werden. Jeden Namen gibt es nur einmal.</p>
         {error && <p className="bad">{error}</p>}
         <button className="btn btn-primary btn-big" disabled={busy || !name.trim()} onClick={submit}>
           {busy ? 'Einen Moment …' : 'Los geht’s!'}
